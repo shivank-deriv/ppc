@@ -1,0 +1,558 @@
+<title>Leakwater</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a surveyor's chart. The live valley map leads, a field-notes card sits beside it, the public noticeboard and town crier run below. */
+:root{
+  --bg:#e6edee; --panel:#f3f7f7; --ink:#14283a; --muted:#5b7183; --line:#c3d0d4;
+  --water:#2c8c9c; --land:#d3e1d4; --stone:#b9c6c4; --accent:#b97f00; --bad:#bf3b34; --good:#2f7d4c;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0e1a24; --panel:#152532; --ink:#dbe7ea; --muted:#8aa0ae; --line:#27404f;
+  --water:#38a8b8; --land:#19302c; --stone:#34504f; --accent:#f0b429; --bad:#e8675f; --good:#5cc083; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#0e1a24; --panel:#152532; --ink:#dbe7ea; --muted:#8aa0ae; --line:#27404f;
+  --water:#38a8b8; --land:#19302c; --stone:#34504f; --accent:#f0b429; --bad:#e8675f; --good:#5cc083; color-scheme:dark }
+
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
+.wrap{max-width:1180px;margin:0 auto;padding-block:20px 40px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-direction:column;gap:16px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,44px);line-height:1;margin:0;letter-spacing:-.02em}
+h2{font-family:var(--display);font-weight:500;font-size:19px;margin:0;text-wrap:balance}
+p{margin:0}
+.top{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end;justify-content:space-between}
+.top .lede{max-width:56ch;color:var(--muted);margin-top:6px}
+.speed{display:flex;gap:6px;flex-wrap:wrap}
+button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:7px 11px;cursor:pointer;min-height:36px}
+button:hover:not(:disabled){border-color:var(--ink)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button:disabled{opacity:.45;cursor:not-allowed}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button.warn{border-color:var(--bad);color:var(--bad)}
+.hud{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.hud div{background:var(--panel);padding:8px 12px;min-width:0}
+.hud dt,.lab{font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted)}
+.hud dd{margin:2px 0 0;font-family:var(--mono);font-weight:600;font-size:15px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.hud{margin:0}
+.meter{height:6px;background:var(--line);margin-top:5px}
+.meter i{display:block;height:100%;background:var(--accent)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}
+@media (max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}}
+.mapbox{border:1px solid var(--line);background:var(--land);min-width:0;line-height:0}
+canvas{display:block;width:100%;touch-action:manipulation;cursor:pointer}
+#card{background:var(--panel);border:1px solid var(--line);padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+#card .sub{color:var(--muted);font-size:14px}
+.traits{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;align-items:center;margin:0}
+.traits dt{min-width:0}
+.traits dt b{display:block;font-family:var(--mono);font-weight:600;font-size:14px;overflow-wrap:anywhere}
+.traits dd{margin:0}
+.traits button{padding:4px 8px;min-height:32px;font-size:13px;white-space:nowrap}
+.unk{color:var(--muted);font-weight:400}
+.sendlist{display:flex;flex-direction:column;gap:6px}
+.sendlist button{display:flex;justify-content:space-between;gap:10px;text-align:left}
+.sendlist span{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+.facts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
+.facts b{font-family:var(--mono);font-weight:600}
+.lower{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.lower section{display:flex;flex-direction:column;gap:8px;min-width:0}
+.scroll{overflow-x:auto;border:1px solid var(--line);background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 9px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:400}
+td{font-family:var(--mono);font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+td button{padding:2px 6px;min-height:28px;font-family:var(--body);font-weight:700;border-color:transparent;background:none}
+td .sw{display:inline-block;width:9px;height:9px;margin-right:6px}
+.stale{opacity:.5;font-style:italic}
+tr.sel td{background:color-mix(in srgb,var(--accent) 16%,transparent)}
+.bad{color:var(--bad)} .good{color:var(--good)}
+#crier{list-style:none;margin:0;padding:0;border:1px solid var(--line);background:var(--panel);max-height:240px;overflow-y:auto}
+#crier li{padding:7px 11px;border-bottom:1px solid var(--line);font-size:13.5px}
+#crier li:last-child{border-bottom:0}
+#crier time{font-family:var(--mono);font-size:11px;color:var(--muted);margin-right:6px}
+details{border-top:1px solid var(--line);padding-top:12px;max-width:70ch}
+summary{cursor:pointer;font-family:var(--display);font-size:17px}
+details p{margin-top:8px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Leakwater</h1>
+      <p class="lede">Savers cross this valley by canal house, carrying everything they have. Every canal leaks a little. One of them is a sinkhole. You are the town surveyor, and nobody can see the leaks until you measure them.</p>
+    </div>
+    <div class="speed" role="group" aria-label="Time">
+      <button id="sp0" data-act="speed" data-v="0" aria-pressed="false">Pause</button>
+      <button id="sp1" data-act="speed" data-v="1" aria-pressed="true">Flow</button>
+      <button id="sp3" data-act="speed" data-v="3" aria-pressed="false">Rush</button>
+      <button id="restart" data-act="restart">New valley</button>
+    </div>
+  </div>
+
+  <dl class="hud">
+    <div><dt>Date</dt><dd id="hDate">Year 1</dd></div>
+    <div><dt>Town trust in you</dt><dd id="hTrust">0</dd><div class="meter"><i id="hTrustBar" style="width:0%"></i></div></div>
+    <div><dt>Surveyor's ink</dt><dd id="hInk">0</dd><div class="meter"><i id="hInkBar" style="width:0%"></i></div></div>
+    <div><dt>Dreams paid for</dt><dd id="hTrees">0 of 0</dd></div>
+    <div><dt>Leaked to fees</dt><dd id="hLeak">0 fl</dd></div>
+    <div><dt>Lost to sinkholes</dt><dd id="hSunk">0 fl</dd></div>
+  </dl>
+
+  <div class="stage">
+    <div class="mapbox"><canvas id="map" role="img" aria-label="Map of the valley: savers gather in the square on the left, sail through six canal houses, and land in the orchard on the right. Use the noticeboard table below to select a canal house."></canvas></div>
+    <aside id="card" aria-live="off"></aside>
+  </div>
+
+  <div class="lower">
+    <section>
+      <h2>The noticeboard</h2>
+      <p class="lab">What you have measured, posted in the square. Savers read it as much as they trust you.</p>
+      <div class="scroll"><table>
+        <thead><tr><th>Canal house</th><th>Yearly leak</th><th>Exit toll</th><th>Licence</th><th>Carries</th><th>Ease</th><th>Minimum</th><th>Boats</th></tr></thead>
+        <tbody id="board"></tbody>
+      </table></div>
+    </section>
+    <section>
+      <h2>Town crier</h2>
+      <p class="lab">What became of them</p>
+      <ol id="crier"></ol>
+    </section>
+  </div>
+
+  <details>
+    <summary>How the valley works</summary>
+    <p>Each saver arrives with a sum, a dream with a price, and one thing they want to hold: stocks, funds, bonds, forex, crypto or options. They wait in the square, then pick a canal house. With little trust in you they follow whoever shouts loudest. As trust grows they read your noticeboard.</p>
+    <p>A canal house leaks a share of every boat each year, may charge a toll at the far dock, may not carry what the saver wanted, and may be too fiddly for a beginner. The market wind lifts or drags every boat alike. A small yearly leak compounds into a large hole over a long crossing.</p>
+    <p>Spend ink to survey one fact at a time. Facts go stale: houses that grow popular tend to raise their prices quietly. A sinkhole looks cheap and loud until the night it vanishes with every boat inside. Raise the alarm on one and it closes, and its boats are saved. Raise it on an honest house and the town stops listening to you.</p>
+    <p>You can also take any waiting saver by the hand and send them yourself. There is no ending. The orchard on the right is the score: one tree for each dream paid for, one stump for each that fell short.</p>
+  </details>
+</div>
+
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id), R=Math.random;
+const rnd=(a,b)=>a+R()*(b-a), pick=a=>a[Math.floor(R()*a.length)], clamp=(v,a,b)=>Math.max(a,Math.min(b,v)), lerp=(a,b,t)=>a+(b-a)*t;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=n=>Math.round(n).toLocaleString("en-US")+" fl", pct=v=>(v*100).toFixed(1)+"%";
+
+const LANES=6, DPS=40, STALE=900;
+const ASSETS=["stocks","funds","bonds","forex","crypto","options"];
+const WANTW=[30,30,10,8,14,8];
+const VOL={stocks:1,funds:.8,bonds:.35,forex:1.3,crypto:2.4,options:1.8};
+const DRIFT={stocks:.07,funds:.065,bonds:.035,forex:.03,crypto:.09,options:.05};
+const HUES=["#c8553d","#3b7dd8","#8a5cc2","#2f9e77","#c98a12","#c2478f"];
+const HONEST=["Marrow & Finch","Quillbank","Tidewell","Ospreyhouse","Lumen Direct","Brassgate","Pennywhistle","Hartsease","Saltmarsh Mutual","Kestrel & Vane","Oxbow","Thimble Street","Greywether","Candlewick","Fennimore","Longreach"];
+const SHADY=["Zenithra Prime","GoldRush Nine","Apex Infinite","MoonVault","TurboYield","Sure Thing Capital","Midas Express"];
+const SLOG=["Steady as the tide","Low tolls, plain terms","Here since the old bridge","Your money, your pace","Everything under one roof","Trade like the professionals","Ask us anything","The clever choice"];
+const SLOGX=["Double it by spring!","Guaranteed 40% a year","Riches without risk","Last places, act tonight","Secret method, sure profit"];
+const NAMES=["Ilse","Tomasz","Amara","Kenji","Leila","Mateo","Sunniva","Obi","Priya","Callum","Noor","Yara","Dmitri","Wen","Aroha","Luca","Farah","Jonas","Thandi","Ines","Ravi","Maeve","Emeka","Sofia","Hoang","Greta","Samir","Tala","Bram","Zuri"];
+const DREAMS=["a bakery","a small boat","a house on the ridge","a workshop","a quiet retirement","a bookshop","a plot of vines","two children's schooling","a year of travel","a market stall","a cottage by the weir","a loom and a studio"];
+const LIC={top:"Top-tier licence",offshore:"Offshore licence",none:"No licence found"};
+const TRAITS=[["fee","Yearly leak"],["toll","Exit toll"],["safety","Licence"],["assets","Carries"],["ease","Ease of use"],["min","Minimum to board"]];
+
+let S, dirty=true, quiet=false, drops=[], restartArmed=0;
+
+function say(t,c){ if(quiet&&!c) return; S.log.unshift({d:S.day,t:t,c:c||""}); if(S.log.length>40) S.log.pop(); dirty=true; }
+function bump(d){ S.trust=clamp(S.trust+d,0,100); }
+const maxInk=()=>10+Math.floor(S.trust/20);
+const openB=()=>S.brokers.filter(b=>!b.closed);
+const fleet=b=>S.boats.filter(o=>o.st==="sail"&&o.lane===b.lane).length;
+
+function makeBroker(lane,scam){
+  const used=S.brokers.filter(b=>b&&!b.closed).map(b=>b.name);
+  let name; do{ name=pick(scam&&R()<.5?SHADY:HONEST); }while(used.includes(name));
+  const fee=scam? rnd(.003,.008) : .002+Math.pow(R(),1.5)*.024;
+  let assets;
+  if(scam) assets=["stocks","forex","crypto","options"];
+  else { assets=[pick(["stocks","funds"])]; ASSETS.forEach(a=>{ if(!assets.includes(a)&&R()<.5) assets.push(a); }); }
+  return {id:S.nid++,lane:lane,name:name,scam:scam,color:HUES[lane],fee:fee,
+    toll:scam?0:pick([0,0,0,.005,.01,.03]),
+    safety:scam?(R()<.5?"none":"offshore"):(R()<.72?"top":"offshore"),
+    assets:assets, ease:scam?5:1+Math.floor(R()*5), min:scam?0:pick([0,0,0,100,500,2000,10000]),
+    ads:scam?rnd(.75,1):clamp(.12+fee*18+rnd(0,.3),0,.9),
+    slogan:pick(scam&&R()<.5?SLOGX:SLOG), greed:R(), opened:S.day,
+    collapseAt:scam?S.day+rnd(1500,2600):1e12, known:{}};
+}
+function newState(){
+  S={day:0,trust:12,ink:6,speed:1,brokers:[],boats:[],trees:[],log:[],
+     stats:{leaked:0,swallowed:0,arrived:0,thrived:0},
+     nextSpawn:10,nextAdapt:180,nextHist:0,moodHist:[],mood:0,gust:0,ph1:rnd(0,6.28),ph2:rnd(0,6.28),sel:null,nid:1};
+  const bad=Math.floor(R()*LANES);
+  for(let i=0;i<LANES;i++) S.brokers[i]=makeBroker(i,i===bad);
+  quiet=true;
+  for(let i=0;i<70;i++) step(10);
+  quiet=false;
+  // two facts left on the board by the last surveyor
+  const hon=S.brokers.filter(b=>!b.scam);
+  know(hon[0],"fee"); know(hon[1],"assets");
+  S.ink=6;
+  say("You take up the surveyor's post. The last one left two notes on the board and no forwarding address.","good");
+  drops=[]; dirty=true;
+}
+
+function val(b,k){ return k==="assets"?b.assets.slice():k==="books"?(b.scam?"missing":"clean"):b[k]; }
+function know(b,k){ b.known[k]={v:val(b,k),day:S.day}; dirty=true; }
+
+function spawn(){
+  if(S.boats.length>=46) return;
+  let r=R()*100, want="stocks";
+  for(let i=0;i<ASSETS.length;i++){ r-=WANTW[i]; if(r<0){ want=ASSETS[i]; break; } }
+  const water=Math.round(Math.exp(rnd(Math.log(300),Math.log(30000)))/50)*50;
+  const years=Math.round(rnd(3,8));
+  S.boats.push({id:S.nid++,name:pick(NAMES),st:"walk",t:0,wait:rnd(200,300),water:water,start:water,want:want,
+    novice:R()<.55,fear:rnd(.5,1.5),years:years,dream:pick(DREAMS),
+    target:water*Math.pow(1+DRIFT[want]-.012,years),leaked:0,fumbled:0,rejected:[],
+    jx:rnd(-1,1),jy:rnd(-1,1),via:null,lane:-1,p:0,sx:0,sy:0});
+}
+function knownScore(o,b){
+  let s=0; const k=b.known;
+  if(k.fee) s+=(1.3-k.fee.v*100)*.6;
+  if(k.toll) s-=k.toll.v*100*.2;
+  if(k.safety) s+=k.safety.v==="top"?.8*o.fear:k.safety.v==="offshore"?-.4*o.fear:-2.5;
+  if(k.books) s+=k.books.v==="missing"?-6:.4;
+  if(k.assets) s+=k.assets.v.includes(o.want)?.9:-1.3;
+  if(k.ease&&o.novice) s+=(k.ease.v-3)*.3;
+  if(k.min&&k.min.v>o.water) s-=4;
+  return s;
+}
+function choose(o){
+  const c=openB().filter(b=>!o.rejected.includes(b.id));
+  if(!c.length){ o.rejected=[]; o.t=0; return; }
+  const T=S.trust/100; let best=null,bs=-1e9,via="ads";
+  c.forEach(b=>{
+    const ad=b.ads*rnd(.6,1.4)*(1-.85*T)*1.6, kn=knownScore(o,b)*(.2+1.6*T), sc=ad+kn+rnd(0,.3);
+    if(sc>bs){ bs=sc; best=b; via=kn>ad?"board":"ads"; }
+  });
+  enter(o,best,via);
+}
+function enter(o,b,via){
+  if(b.min>o.water){
+    o.rejected.push(b.id); know(b,"min"); o.t=0; o.wait=70;
+    say(o.name+" was turned away at "+b.name+": the minimum to board is "+fmt(b.min)+".");
+    return;
+  }
+  const p=pos(o); o.sx=p.x/G.W; o.sy=p.y/G.H;
+  o.st="sail"; o.lane=b.lane; o.p=0; o.via=via; dirty=true;
+}
+function arrive(o,b){
+  const toll=o.water*b.toll; o.water-=toll; o.leaked+=toll; S.stats.leaked+=toll;
+  const ratio=o.water/o.target, mine=o.via!=="ads";
+  let kind;
+  if(ratio>=1){ kind="tree"; S.stats.thrived++; bump(mine?1.5:.2);
+    say(o.name+" landed with "+fmt(o.water)+" and paid for "+o.dream+". "+b.name+" kept "+fmt(o.leaked)+" on the way.","good"); }
+  else if(ratio>=.8){ kind="bush"; bump(mine?.3:0);
+    say(o.name+" landed a little short of "+o.dream+" and made do. "+b.name+" kept "+fmt(o.leaked)+"."); }
+  else { kind="stump"; bump(mine?-2:0);
+    say(o.name+" wanted "+o.dream+" but landed with "+fmt(o.water)+" of the "+fmt(o.target)+" it costs. "+b.name+" kept "+fmt(o.leaked)+(o.fumbled>1?", and "+fmt(o.fumbled)+" went on beginner's mistakes":"")+".","bad"); }
+  S.stats.arrived++;
+  S.trees.push({fx:R(),fy:R(),k:kind}); if(S.trees.length>150) S.trees.shift();
+  o.gone=true;
+}
+function closeLane(b){
+  S.brokers[b.lane]={closed:true,lane:b.lane,reopen:S.day+rnd(200,420)};
+  if(S.sel&&S.sel.t==="b"&&S.sel.id===b.id) S.sel=null;
+  dirty=true;
+}
+function collapse(b){
+  let n=0,sum=0;
+  S.boats.forEach(o=>{ if(o.st==="sail"&&o.lane===b.lane){ n++; sum+=o.water; o.gone=true; bump(o.via==="you"?-6:o.via==="board"?-4:-.5); } });
+  S.stats.swallowed+=sum;
+  say(b.name+" vanished overnight. "+(n?n+" boat"+(n>1?"s":"")+" went down with "+fmt(sum)+".":"Mercifully the canal was empty."),"bad");
+  closeLane(b);
+}
+function alarm(b){
+  S.ink-=3;
+  if(b.scam){
+    let n=0;
+    S.boats.forEach(o=>{ if(o.st==="sail"&&o.lane===b.lane){ n++; o.st="decide"; o.t=0; o.wait=200; o.rejected=[]; o.years=Math.max(1,o.years*(1-o.p)); o.jx=rnd(-1,1); o.jy=rnd(-1,1); } });
+    bump(8);
+    say("You rang the bell on "+b.name+". The vault was empty. "+n+" boat"+(n===1?"":"s")+" towed back to the square with every florin.","good");
+    closeLane(b);
+  } else { bump(-10); say("False alarm at "+b.name+". Their books were in order, and the town heard you cry wolf.","bad"); }
+  dirty=true;
+}
+function adapt(){
+  const tot=Math.max(1,S.boats.filter(o=>o.st==="sail").length); let changed=false;
+  openB().forEach(b=>{
+    if(b.scam) return;
+    const sh=fleet(b)/tot;
+    if(sh>1.6/LANES&&b.greed>.4&&b.fee<.03){ b.fee*=1.12; changed=true; }
+    else if(sh<.5/LANES){ if(R()<.5){ b.fee=Math.max(.0015,b.fee*.88); changed=true; } else b.ads=Math.min(1,b.ads+.12); }
+  });
+  if(changed&&R()<.6) say("Rumour in the square: one of the canal houses has changed its prices.");
+}
+function openLane(i){
+  S.brokers[i]=makeBroker(i,R()<.3);
+  say("A new canal house opens: "+S.brokers[i].name+'. Its banner reads "'+S.brokers[i].slogan+'"');
+  dirty=true;
+}
+
+function step(dt){
+  S.day+=dt;
+  S.gust=clamp(S.gust+(R()-.5)*.05*Math.sqrt(dt),-.35,.35);
+  S.mood=clamp(.62*Math.sin(S.day/410+S.ph1)+.38*Math.sin(S.day/131+S.ph2)+S.gust,-1,1);
+  S.ink=Math.min(maxInk(),S.ink+dt/75);
+  if(S.day>=S.nextHist){ S.moodHist.push(S.mood); if(S.moodHist.length>72) S.moodHist.shift(); S.nextHist+=30; }
+  if(S.day>=S.nextSpawn){ spawn(); S.nextSpawn=S.day+rnd(.7,1.3)*(130-S.trust*.55); }
+  for(let i=0;i<LANES;i++){ const b=S.brokers[i];
+    if(b.closed){ if(S.day>=b.reopen) openLane(i); }
+    else if(b.scam&&S.day>=b.collapseAt) collapse(b); }
+  if(S.day>=S.nextAdapt){ adapt(); S.nextAdapt+=180; }
+  const yrs=dt/365;
+  for(const o of S.boats){
+    if(o.gone) continue;
+    if(o.st==="walk"){ o.t+=dt; if(o.t>=40){ o.st="decide"; o.t=0; } }
+    else if(o.st==="decide"){ o.t+=dt; if(o.t>=o.wait) choose(o); }
+    else {
+      const b=S.brokers[o.lane];
+      const r=b.assets.includes(o.want)?DRIFT[o.want]+VOL[o.want]*.13*S.mood:.01;
+      o.water*=Math.exp(r*yrs);
+      const leak=o.water*(1-Math.exp(-b.fee*yrs));
+      const fum=(o.novice&&b.ease<=2)?o.water*(1-Math.exp(-(3-b.ease)*.012*yrs)):0;
+      o.water-=leak+fum; o.leaked+=leak; o.fumbled+=fum; S.stats.leaked+=leak;
+      o.p+=dt/(o.years*365);
+      if(o.p>=1) arrive(o,b);
+    }
+  }
+  if(S.boats.some(o=>o.gone)){
+    if(S.sel&&S.sel.t==="o"){ const s=S.boats.find(o=>o.id===S.sel.id); if(!s||s.gone){ S.sel=null; dirty=true; } }
+    S.boats=S.boats.filter(o=>!o.gone);
+  }
+}
+
+/* ---------- geometry and drawing ---------- */
+const cv=$("map"), cx=cv.getContext("2d");
+const G={W:800,H:480,top:40};
+let C={}, frame=0;
+const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function readColors(){ const cs=getComputedStyle(document.documentElement);
+  ["bg","panel","ink","muted","line","water","land","stone","accent","bad","good"].forEach(k=>C[k]=cs.getPropertyValue("--"+k).trim()||"#888"); }
+function resize(){
+  const w=cv.parentElement.clientWidth||800, dpr=window.devicePixelRatio||1;
+  G.W=w; G.H=w<560?430:clamp(w*.6,440,600);
+  cv.style.height=G.H+"px"; cv.width=Math.round(w*dpr); cv.height=Math.round(G.H*dpr);
+  cx.setTransform(dpr,0,0,dpr,0,0);
+}
+const x1=()=>G.W*.3, x2=()=>G.W*.76, sqx=()=>G.W*.19, sqy=()=>(G.H+G.top)/2;
+const laneY=i=>G.top+(i+.5)*(G.H-G.top-8)/LANES;
+function pos(o){
+  const dx=sqx()+o.jx*G.W*.045, dy=sqy()+o.jy*Math.min(70,G.H*.16);
+  if(o.st==="walk"){ const u=o.t/40; return {x:lerp(G.W*.05,dx,u),y:lerp(sqy()+o.jy*30,dy,u)}; }
+  if(o.st==="decide") return {x:dx,y:dy};
+  const ly=laneY(o.lane);
+  if(o.p<.1){ const u=o.p/.1; return {x:lerp(o.sx*G.W,x1(),u),y:lerp(o.sy*G.H,ly,u*u)}; }
+  return {x:lerp(x1(),x2(),(o.p-.1)/.9),y:ly};
+}
+function draw(now){
+  const W=G.W,H=G.H; frame++;
+  if(frame%45===1) readColors();
+  const small=W<620, f=small?10:11.5;
+  cx.clearRect(0,0,W,H);
+  cx.fillStyle=C.land; cx.fillRect(0,0,W,H);
+  // village
+  const nh=4+Math.floor(S.trust/7);
+  for(let i=0;i<nh;i++){
+    const x=(.015+((i*37)%100)/100*.1)*W, y=G.top+18+((i*53+17)%100)/100*(H-G.top-40);
+    cx.fillStyle=C.panel; cx.fillRect(x,y,11,9);
+    cx.fillStyle=C.muted; cx.beginPath(); cx.moveTo(x-2,y); cx.lineTo(x+5.5,y-6); cx.lineTo(x+13,y); cx.fill();
+  }
+  // square
+  cx.fillStyle=C.stone; cx.beginPath(); cx.ellipse(sqx(),sqy(),W*.065,Math.min(95,H*.22),0,0,6.3); cx.fill();
+  cx.fillStyle=C.ink; cx.fillRect(sqx()-1,sqy()-Math.min(95,H*.22)-12,2,14);
+  cx.fillStyle=C.panel; cx.strokeStyle=C.ink; cx.lineWidth=1;
+  cx.fillRect(sqx()-9,sqy()-Math.min(95,H*.22)-22,18,12); cx.strokeRect(sqx()-9,sqy()-Math.min(95,H*.22)-22,18,12);
+  // canals
+  cx.lineCap="round";
+  for(let i=0;i<LANES;i++){
+    const b=S.brokers[i], y=laneY(i), sel=S.sel&&S.sel.t==="b"&&!b.closed&&S.sel.id===b.id;
+    cx.strokeStyle=C.water; cx.globalAlpha=b.closed?.25:.55; cx.lineWidth=6;
+    cx.beginPath(); cx.moveTo(sqx()+W*.05,sqy()); cx.quadraticCurveTo(x1()-W*.03,y,x1(),y); cx.stroke();
+    cx.globalAlpha=b.closed?.25:1; cx.lineWidth=small?10:13;
+    if(b.closed) cx.setLineDash([4,10]);
+    cx.beginPath(); cx.moveTo(x1(),y); cx.lineTo(x2(),y); cx.stroke(); cx.setLineDash([]);
+    cx.globalAlpha=1;
+    cx.font=(b.closed?"400 ":"700 ")+f+"px 'Atkinson Hyperlegible',system-ui,sans-serif"; cx.textBaseline="alphabetic"; cx.textAlign="left";
+    if(b.closed){ cx.fillStyle=C.muted; cx.fillText("Canal house to let",x1()+4,y-11); continue; }
+    if(sel){ cx.strokeStyle=C.accent; cx.lineWidth=2; cx.strokeRect(x1()-6,y-23,x2()-x1()+12,39); }
+    cx.fillStyle=C.ink; cx.fillText(b.name,x1()+4,y-11);
+    const hx=lerp(x1(),x2(),small?.62:.44);
+    cx.fillStyle=b.color; cx.fillRect(hx-12,y-9,24,18);
+    cx.beginPath(); cx.moveTo(hx-15,y-9); cx.lineTo(hx,y-19); cx.lineTo(hx+15,y-9); cx.fill();
+    cx.fillStyle=C.panel; cx.fillRect(hx-3,y-1,6,10);
+    if(b.known.books&&b.known.books.v==="missing"){ cx.fillStyle=C.bad; cx.font="700 15px 'IBM Plex Mono',monospace"; cx.fillText("!",hx-4,y-22); }
+    // advertising: louder houses throw more rings and bigger words
+    const pulse=reduce?.6:.5+.4*Math.sin(now/260+i);
+    cx.strokeStyle=b.color; cx.lineWidth=1.5;
+    for(let k=1;k<=Math.ceil(b.ads*3);k++){ cx.globalAlpha=pulse*(1-k*.2); cx.beginPath(); cx.arc(hx+16,y-12,4+k*4,-1.1,.5); cx.stroke(); }
+    cx.globalAlpha=1;
+    if(!small){ cx.fillStyle=b.color; cx.font="700 "+(9+b.ads*5).toFixed(1)+"px 'Atkinson Hyperlegible',system-ui,sans-serif"; cx.globalAlpha=.55+.45*b.ads;
+      cx.fillText(b.slogan,hx+34,y-11,x2()-hx-38); cx.globalAlpha=1; }
+  }
+  // orchard
+  const ox=W*.8, ow=W*.18;
+  S.trees.map(t=>({x:ox+t.fx*ow,y:G.top+14+t.fy*(H-G.top-26),k:t.k})).sort((a,b)=>a.y-b.y).forEach(t=>{
+    if(t.k==="stump"){ cx.fillStyle=C.muted; cx.fillRect(t.x-2.5,t.y-3,5,4); return; }
+    cx.fillStyle=C.muted; cx.fillRect(t.x-1,t.y-5,2,6);
+    cx.fillStyle=C.good; cx.beginPath(); cx.arc(t.x,t.y-(t.k==="tree"?10:6),t.k==="tree"?6.5:3.5,0,6.3); cx.fill();
+  });
+  // boats and savers
+  for(const o of S.boats){
+    const p=pos(o), sel=S.sel&&S.sel.t==="o"&&S.sel.id===o.id;
+    if(o.st==="sail"){
+      const b=S.brokers[o.lane], s=clamp(3+2.6*Math.log10(Math.max(100,o.water)/100),3,12);
+      if(S.speed>0&&R()<b.fee*14*S.speed&&drops.length<400) drops.push({x:p.x-4,y:p.y+3,l:1});
+      cx.fillStyle=C.ink; cx.beginPath(); cx.moveTo(p.x-6,p.y); cx.lineTo(p.x+6,p.y); cx.lineTo(p.x+3,p.y+4); cx.lineTo(p.x-4,p.y+4); cx.fill();
+      cx.fillStyle=o.via==="you"?C.accent:o.via==="board"?C.panel:C.muted;
+      cx.strokeStyle=C.ink; cx.lineWidth=.8;
+      cx.beginPath(); cx.moveTo(p.x-1,p.y-1); cx.lineTo(p.x-1,p.y-1-s*1.5); cx.lineTo(p.x-1+s,p.y-1); cx.closePath(); cx.fill(); cx.stroke();
+    } else {
+      cx.fillStyle=C.ink; cx.beginPath(); cx.arc(p.x,p.y,4.5,0,6.3); cx.fill();
+      if(o.st==="decide"){ cx.fillStyle=C.accent; cx.font="700 11px 'IBM Plex Mono',monospace"; cx.textAlign="center";
+        cx.fillText("?",p.x,p.y-8-(reduce?0:Math.sin(now/300+o.id)*1.5)); cx.textAlign="left"; }
+    }
+    if(sel){ cx.strokeStyle=C.accent; cx.lineWidth=2; cx.beginPath(); cx.arc(p.x,p.y-2,15,0,6.3); cx.stroke(); }
+  }
+  // leaks
+  cx.fillStyle=C.bad;
+  drops=drops.filter(d=>d.l>0);
+  for(const d of drops){ if(S.speed>0){ d.y+=.45; d.l-=.03; } cx.globalAlpha=Math.max(0,d.l); cx.beginPath(); cx.arc(d.x,d.y,1.6,0,6.3); cx.fill(); }
+  cx.globalAlpha=1;
+  // market wind strip
+  cx.fillStyle=C.panel; cx.fillRect(0,0,W,30); cx.fillStyle=C.line; cx.fillRect(0,30,W,1);
+  cx.font="400 "+f+"px 'Atkinson Hyperlegible',system-ui,sans-serif"; cx.textBaseline="middle";
+  const m=S.mood, word=m>.35?"fair, every boat gains":m<-.35?"squalls, every boat loses":"calm";
+  cx.fillStyle=C.muted; cx.fillText(small?"Wind: "+word:"Market wind: "+word,10,15);
+  const sw=small?90:150, sx0=W-sw-10; cx.strokeStyle=C.line; cx.lineWidth=1;
+  cx.beginPath(); cx.moveTo(sx0,15); cx.lineTo(sx0+sw,15); cx.stroke();
+  cx.strokeStyle=m<-.35?C.bad:C.water; cx.lineWidth=1.6; cx.beginPath();
+  S.moodHist.forEach((v,i)=>{ const x=sx0+i/71*sw, y=15-v*10; i?cx.lineTo(x,y):cx.moveTo(x,y); }); cx.stroke();
+  cx.textBaseline="alphabetic";
+  cx.fillStyle=C.muted; cx.font="400 10px 'Atkinson Hyperlegible',system-ui,sans-serif";
+  cx.textAlign="center"; cx.fillText("the square",sqx(),H-6); cx.fillText("the orchard",ox+ow/2,H-6); cx.textAlign="left";
+}
+
+/* ---------- panels ---------- */
+function shown(b,k){
+  const e=b.known[k]; if(!e) return null; const v=e.v;
+  return k==="fee"?pct(v)+" a year":k==="toll"?(v?pct(v):"none"):k==="safety"?LIC[v]:k==="assets"?v.join(", "):
+         k==="ease"?"●".repeat(v)+"○".repeat(5-v):k==="min"?(v?fmt(v):"none"):v==="clean"?"Client money all there":"Client money missing";
+}
+const isStale=(b,k)=>b.known[k]&&S.day-b.known[k].day>STALE;
+function renderCard(){
+  const el=$("card"), s=S.sel; let h="";
+  if(!s){
+    h='<span class="lab">Field notes</span><h2>Nothing selected</h2>'+
+      '<p class="sub">Tap a canal house on the map to survey it. Tap a saver in the square, the dots with a question mark, to send them yourself.</p>'+
+      '<p class="sub">Red drops trailing a boat are fees leaking out. A tall sail is a large sum. Gold sails are savers you guided, pale sails read your noticeboard, grey sails followed the advertising.</p>';
+  } else if(s.t==="b"){
+    const b=S.brokers.find(x=>!x.closed&&x.id===s.id);
+    h='<span class="lab">Canal house, open since year '+(1+Math.floor(b.opened/365))+'</span><h2>'+esc(b.name)+'</h2>'+
+      '<p class="sub">Banner: "'+esc(b.slogan)+'". '+(b.ads>.7?"You can hear it from the far bank.":b.ads>.4?"A steady drumbeat of advertising.":"It barely advertises.")+'</p><dl class="traits">';
+    TRAITS.forEach(t=>{ const v=shown(b,t[0]);
+      h+='<dt><span class="lab">'+t[1]+'</span><b'+(v?(isStale(b,t[0])?' class="stale"':''):' class="unk"')+'>'+(v?esc(v)+(isStale(b,t[0])?" (old)":""):"not measured")+'</b></dt>'+
+         '<dd><button data-act="survey" data-k="'+t[0]+'" data-cost="2">'+(v?"Re-check":"Survey")+' · 2</button></dd>'; });
+    if(b.known.safety){ const v=shown(b,"books");
+      h+='<dt><span class="lab">The books</span><b class="'+(v?(b.known.books.v==="missing"?"bad":"good"):"unk")+'">'+(v?esc(v):"not audited")+'</b></dt>'+
+         '<dd><button data-act="survey" data-k="books" data-cost="4">Audit · 4</button></dd>'; }
+    h+='</dl><button class="warn" data-act="alarm" data-cost="3">Raise the alarm · 3 ink</button>'+
+       '<p class="sub">Closes the house and saves its boats if it is a sinkhole. A false alarm costs you the town\'s trust.</p>';
+  } else {
+    const o=S.boats.find(x=>x.id===s.id);
+    h='<span class="lab">'+(o.novice?"First-time saver":"Seasoned saver")+'</span><h2>'+esc(o.name)+' wants '+esc(o.dream)+'</h2><ul class="facts">'+
+      '<li>Carrying <b data-live="water">'+fmt(o.water)+'</b></li><li>The dream costs <b>'+fmt(o.target)+'</b></li>'+
+      '<li>Wants to hold <b>'+o.want+'</b></li><li>Crossing takes <b>'+Math.round(o.years)+' years</b></li>'+
+      '<li>'+(o.novice?"New to this. A fiddly house will cost them in mistakes.":"Knows the ropes. Any house will do.")+'</li></ul>';
+    if(o.st==="sail"){
+      h+='<p class="sub">Sailing with '+esc(S.brokers[o.lane].name)+(o.via==="you"?" on your word":o.via==="board"?" after reading the noticeboard":" after hearing the advertising")+
+         '. Leaked so far: <b data-live="leak">'+fmt(o.leaked)+'</b></p>';
+    } else {
+      h+='<span class="lab">Send them to</span><div class="sendlist">';
+      openB().forEach(b=>{ h+='<button data-act="send" data-b="'+b.id+'"><b>'+esc(b.name)+'</b><span>'+(b.known.fee?pct(b.known.fee.v)+"/yr":"leak unknown")+
+        (b.known.assets?(b.known.assets.v.includes(o.want)?" · has "+o.want:" · no "+o.want):"")+'</span></button>'; });
+      h+='</div>';
+    }
+  }
+  el.innerHTML=h; costs();
+}
+function costs(){ document.querySelectorAll("#card [data-cost]").forEach(b=>{ b.disabled=S.ink<+b.dataset.cost; }); }
+function renderBoard(){
+  let h="";
+  S.brokers.forEach(b=>{
+    if(b.closed){ h+='<tr><td colspan="8" class="stale">To let</td></tr>'; return; }
+    const c=k=>{ const v=shown(b,k); return '<td'+(v?(isStale(b,k)?' class="stale" title="Measured long ago"':''):' class="unk"')+'>'+(v?esc(k==="fee"?pct(b.known.fee.v):v):"?")+'</td>'; };
+    let lic=shown(b,"safety"); const bk=b.known.books;
+    h+='<tr'+(S.sel&&S.sel.t==="b"&&S.sel.id===b.id?' class="sel"':'')+'><td><button data-act="selb" data-b="'+b.id+'"><i class="sw" style="background:'+b.color+'"></i>'+esc(b.name)+'</button></td>'+
+       c("fee")+c("toll")+'<td class="'+(bk?(bk.v==="missing"?"bad":"good"):lic?"":"unk")+'">'+(lic?esc(lic)+(bk?(bk.v==="missing"?", money missing":", audited"):""):"?")+'</td>'+
+       c("assets")+c("ease")+c("min")+'<td id="fl'+b.id+'">'+fleet(b)+'</td></tr>';
+  });
+  $("board").innerHTML=h;
+}
+function renderLog(){
+  $("crier").innerHTML=S.log.map(e=>'<li'+(e.c?' class="'+e.c+'"':'')+'><time>Y'+(1+Math.floor(e.d/365))+'</time>'+esc(e.t)+'</li>').join("");
+}
+function hud(){
+  const y=1+Math.floor(S.day/365);
+  $("hDate").textContent="Year "+y+", "+["spring","summer","autumn","winter"][Math.floor((S.day%365)/91.26)];
+  $("hTrust").textContent=Math.round(S.trust)+" / 100"; $("hTrustBar").style.width=S.trust+"%";
+  $("hInk").textContent=Math.floor(S.ink)+" / "+maxInk(); $("hInkBar").style.width=(S.ink/maxInk()*100)+"%";
+  $("hTrees").textContent=S.stats.thrived+" of "+S.stats.arrived;
+  $("hLeak").textContent=fmt(S.stats.leaked); $("hSunk").textContent=fmt(S.stats.swallowed);
+  openB().forEach(b=>{ const e=$("fl"+b.id); if(e) e.textContent=fleet(b); });
+  if(S.sel&&S.sel.t==="o"){ const o=S.boats.find(x=>x.id===S.sel.id); if(o){
+    const a=document.querySelector('#card [data-live="water"]'), l=document.querySelector('#card [data-live="leak"]');
+    if(a) a.textContent=fmt(o.water); if(l) l.textContent=fmt(o.leaked); } }
+  costs();
+  if(restartArmed&&Date.now()>restartArmed){ restartArmed=0; $("restart").textContent="New valley"; }
+}
+function setSpeed(v){ S.speed=v; [0,1,3].forEach(n=>$("sp"+n).setAttribute("aria-pressed",String(n===v))); }
+
+/* ---------- input ---------- */
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-act]"); if(!t) return;
+  const a=t.dataset.act, selB=()=>S.sel&&S.sel.t==="b"?S.brokers.find(x=>!x.closed&&x.id===S.sel.id):null;
+  if(a==="speed") setSpeed(+t.dataset.v);
+  else if(a==="restart"){ if(restartArmed){ restartArmed=0; t.textContent="New valley"; newState(); setSpeed(1); }
+    else { restartArmed=Date.now()+3500; t.textContent="Wipe this valley?"; } }
+  else if(a==="selb"){ S.sel={t:"b",id:+t.dataset.b}; dirty=true; }
+  else if(a==="survey"){ const b=selB(), k=t.dataset.k, cost=k==="books"?4:2; if(b&&S.ink>=cost){ S.ink-=cost; know(b,k);
+      if(k==="books"&&b.scam) say("Your audit of "+b.name+" finds the client vault empty. It is posted on the board.","bad"); } }
+  else if(a==="alarm"){ const b=selB(); if(b&&S.ink>=3) alarm(b); }
+  else if(a==="send"){ const o=S.sel&&S.boats.find(x=>x.id===S.sel.id), b=S.brokers.find(x=>!x.closed&&x.id===+t.dataset.b);
+    if(o&&b&&o.st!=="sail"){ if(o.st==="walk"){ o.st="decide"; o.t=0; } enter(o,b,"you"); dirty=true; } }
+});
+cv.addEventListener("click",e=>{
+  const r=cv.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+  let best=null,bd=18;
+  S.boats.forEach(o=>{ const p=pos(o), d=Math.hypot(p.x-x,p.y-2-y)-(o.st==="sail"?0:4); if(d<bd){ bd=d; best=o; } });
+  if(best){ S.sel={t:"o",id:best.id}; dirty=true; return; }
+  if(x>x1()-10&&x<x2()+10) for(let i=0;i<LANES;i++){ const b=S.brokers[i];
+    if(!b.closed&&Math.abs(y-(laneY(i)-3))<(G.H-G.top)/LANES/2){ S.sel={t:"b",id:b.id}; dirty=true; return; } }
+});
+
+/* ---------- loop ---------- */
+let last=0, uiAt=0;
+function loop(now){
+  const dt=Math.min(.1,(now-last)/1000||0); last=now;
+  if(S.speed>0) step(dt*DPS*S.speed);
+  draw(now);
+  if(now-uiAt>250||dirty){ uiAt=now; if(dirty){ dirty=false; renderCard(); renderBoard(); renderLog(); } hud(); }
+  requestAnimationFrame(loop);
+}
+function start(data){
+  readColors(); resize();
+  if(data&&data.S&&data.S.brokers) S=data.S; else newState();
+  setSpeed(S.speed); dirty=true;
+  window.addEventListener("resize",resize);
+  if(window.ResizeObserver) new ResizeObserver(resize).observe(cv.parentElement);
+  requestAnimationFrame(loop);
+}
+const hot=window.claude&&window.claude.hot;
+try{ if(hot&&hot.snapshot) hot.snapshot(()=>({S:S})); }catch(e){}
+if(hot&&hot.ready) hot.ready(start); else start((hot&&hot.data)||{});
+})();
+</script>
