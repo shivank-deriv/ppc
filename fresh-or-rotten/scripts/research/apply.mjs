@@ -39,6 +39,7 @@ for (const id of ids) {
     acc++;
   }
   for (const u of f.unresolved || []) { const st = (L.fields[u.path] ||= { attempts: 0 }); if (st.state !== 'filled') { st.state = 'unresolved'; st.attempts++; st.last = TODAY; st.reason = u.reason; } }
+  for (const h of f.fetch_next || []) if (h && /^https:\/\//.test(h.url || '')) { (L.hints ||= []); if (!L.hints.some((z) => z.url === h.url)) L.hints.push({ url: h.url, topic: h.topic || 'payments', why: String(h.why || '').slice(0, 160), from: TODAY }); }
   b.observed = TODAY; writeJSON(brokerFile(id), b);
   fs.renameSync(path.join(dir, id + '.json'), path.join(dir, id + '.applied.json'));
 }

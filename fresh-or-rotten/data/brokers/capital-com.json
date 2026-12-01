@@ -1,293 +1,310 @@
 {
-  "id": "capital-com",
-  "name": "Capital.com",
-  "listing_name": "Capital.com",
-  "group_parent": "Capital.com group (privately held)",
-  "domains": [
-    "capital.com"
-  ],
-  "founded": 2016,
-  "parent_status": {
-    "value": "none",
-    "detail": "Privately held group; no listed or bank parent established",
+ "id": "capital-com",
+ "name": "Capital.com",
+ "listing_name": "Capital.com",
+ "group_parent": "Capital.com group (privately held)",
+ "domains": [
+  "capital.com"
+ ],
+ "founded": 2016,
+ "parent_status": {
+  "value": "none",
+  "detail": "Privately held group; no listed or bank parent established",
+  "source": null
+ },
+ "entities": [
+  {
+   "id": "capital-bs",
+   "legal_name": "Capital Com Online Investments Ltd",
+   "regulator": "SCB",
+   "licence_no": "SIA-F245",
+   "register_url": "https://www.scb.gov.bs/",
+   "segregation": true,
+   "negative_balance_protection": true,
+   "compensation": {
+    "value": null,
+    "detail": null,
     "source": null
+   },
+   "confidence": "high"
   },
-  "entities": [
-    {
-      "id": "capital-bs",
-      "legal_name": "Capital Com Online Investments Ltd",
-      "regulator": "SCB",
-      "licence_no": "SIA-F245",
-      "register_url": "https://www.scb.gov.bs/",
-      "segregation": null,
-      "negative_balance_protection": null,
-      "compensation": {
-        "value": null,
-        "detail": null,
-        "source": null
-      },
-      "confidence": "high"
-    },
-    {
-      "id": "capital-ke",
-      "legal_name": "CC Kenya Securities Limited",
-      "regulator": "CMA_KE",
-      "licence_no": "244",
-      "register_url": "https://www.cma.or.ke/licensees-market-players/",
-      "segregation": null,
-      "negative_balance_protection": null,
-      "compensation": {
-        "value": null,
-        "detail": null,
-        "source": null
-      },
-      "confidence": "medium"
-    },
-    {
-      "id": "capital-za",
-      "legal_name": "Capital Com South Africa (Pty) Ltd",
-      "regulator": "FSCA",
-      "licence_no": null,
-      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
-      "segregation": null,
-      "negative_balance_protection": null,
-      "compensation": {
-        "value": null,
-        "detail": null,
-        "source": null
-      },
-      "confidence": "low"
-    },
-    {
-      "id": "capital-cy",
-      "legal_name": "Capital Com SV Investments Limited",
-      "regulator": "CYSEC",
-      "licence_no": "319/17",
-      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
-      "segregation": true,
-      "negative_balance_protection": true,
-      "compensation": {
-        "value": true,
-        "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
-        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
-      },
-      "confidence": "high"
-    },
-    {
-      "id": "capital-uk",
-      "legal_name": "Capital Com (UK) Limited",
-      "regulator": "FCA",
-      "licence_no": "793714",
-      "register_url": "https://register.fca.org.uk/s/search?q=793714&type=Companies",
-      "segregation": true,
-      "negative_balance_protection": true,
-      "compensation": {
-        "value": true,
-        "detail": "FSCS, up to GBP 85,000",
-        "source": "https://www.fscs.org.uk/"
-      },
-      "confidence": "high"
-    },
-    {
-      "id": "capital-au",
-      "legal_name": "Capital Com Australia Pty Ltd",
-      "regulator": "ASIC",
-      "licence_no": "513393",
-      "register_url": "https://connectonline.asic.gov.au/",
-      "segregation": true,
-      "negative_balance_protection": true,
-      "compensation": {
-        "value": false,
-        "detail": "No statutory compensation scheme in Australia",
-        "source": null
-      },
-      "confidence": "high"
-    },
-    {
-      "id": "capital-ae",
-      "legal_name": "Capital Com MENA Securities Trading LLC",
-      "regulator": "SCA_UAE",
-      "licence_no": "20200000176",
-      "register_url": "https://www.sca.gov.ae/",
-      "segregation": null,
-      "negative_balance_protection": null,
-      "compensation": {
-        "value": null,
-        "detail": null,
-        "source": null
-      },
-      "confidence": "high"
-    }
-  ],
-  "serves": {
-    "NG": {
-      "entity": "capital-bs",
-      "confidence": "low",
-      "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
-      "note": "Capital.com's Jan 2025 country list assigns 'other countries of the world' to the Bahamas entity with named exclusions; the part of the exclusion list seen did not include this country, but the list was only partly visible and may have changed. Confirm against the current Bahamas terms."
-    },
-    "KE": {
-      "entity": "capital-ke",
-      "confidence": "low",
-      "evidence": "https://capital.com/en-gb/press/global-fintech-group-capital-com-receives-cma-licence-in-kenya",
-      "note": "CC Kenya Securities Limited t/a Capital.com licensed by CMA Kenya as a Dealing Online Foreign Exchange Broker (licence 244, announced Jan 2026). Not confirmed from the client agreement that new Kenyan clients are already onboarded by this entity rather than the Bahamas entity."
-    },
-    "ZA": {
-      "entity": "capital-za",
-      "confidence": "low",
-      "evidence": "https://capital.com/en-gb/press/capital-com-enters-south-africa-under-dual-fsca-regulatory-licence",
-      "note": "Press release of 23 June 2026: FSCA authorisation as OTC Derivatives Provider and Category I FSP. Legal entity name taken from a third-party table and FSP number not established; client-agreement routing not confirmed."
-    },
-    "IN": {
-      "entity": null,
-      "confidence": "high",
-      "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
-      "note": "India is on Capital.com's excluded-countries list (Jan 2025 list)."
-    },
-    "ID": {
-      "entity": null,
-      "confidence": "high",
-      "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
-      "note": "Indonesia is on Capital.com's excluded-countries list (Jan 2025 list)."
-    },
-    "MY": {
-      "entity": "capital-bs",
-      "confidence": "low",
-      "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
-      "note": "Capital.com's Jan 2025 country list assigns 'other countries of the world' to the Bahamas entity with named exclusions; the part of the exclusion list seen did not include this country, but the list was only partly visible and may have changed. Confirm against the current Bahamas terms. Note the SC Malaysia Investor Alert List entry for Capital.com (see signals)."
-    },
-    "VN": {
-      "entity": "capital-bs",
-      "confidence": "low",
-      "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
-      "note": "Capital.com's Jan 2025 country list assigns 'other countries of the world' to the Bahamas entity with named exclusions; the part of the exclusion list seen did not include this country, but the list was only partly visible and may have changed. Confirm against the current Bahamas terms."
-    },
-    "BR": {
-      "entity": "capital-bs",
-      "confidence": "low",
-      "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
-      "note": "Brazil does not appear in the alphabetical exclusion list seen (Jan 2025), so it falls under 'other countries' served by the Bahamas entity. Not confirmed against current terms."
-    },
-    "MX": {
-      "entity": "capital-bs",
-      "confidence": "low",
-      "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
-      "note": "Capital.com's Jan 2025 country list assigns 'other countries of the world' to the Bahamas entity with named exclusions; the part of the exclusion list seen did not include this country, but the list was only partly visible and may have changed. Confirm against the current Bahamas terms."
-    },
-    "CO": {
-      "entity": "capital-bs",
-      "confidence": "low",
-      "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
-      "note": "Colombia does not appear in the alphabetical exclusion list seen (Jan 2025), so it falls under 'other countries' served by the Bahamas entity. Not confirmed against current terms."
-    }
+  {
+   "id": "capital-ke",
+   "legal_name": "CC Kenya Securities Limited",
+   "regulator": "CMA_KE",
+   "licence_no": "244",
+   "register_url": "https://www.cma.or.ke/licensees-market-players/",
+   "segregation": null,
+   "negative_balance_protection": null,
+   "compensation": {
+    "value": null,
+    "detail": null,
+    "source": null
+   },
+   "confidence": "medium"
   },
-  "offer": {
-    "default": {
-      "account_name": "Standard (CFD account)",
-      "min_deposit_usd": 10,
-      "eurusd_allin_pips": 0.6,
-      "swap_free": null,
-      "withdrawal_fee": false,
-      "deposit_fee": false,
-      "inactivity_fee_first_12m": false,
-      "withdrawal_processing_hours": 24,
-      "min_withdrawal_usd": null,
-      "platforms": [
-        "Proprietary",
-        "MT4",
-        "TradingView"
-      ],
-      "ios_app_id": "1230088754",
-      "android_package": "com.capital.trading",
-      "demo_free": true,
-      "products": {
-        "fx_majors": true,
-        "indices": true,
-        "gold": true
-      },
-      "execution_policy_published": true,
-      "deposit_bonus_lockin": false,
-      "live_chat": true,
-      "digital_onboarding": true,
-      "support_languages": [
-        "en",
-        "es",
-        "de",
-        "fr",
-        "it",
-        "pl",
-        "ar",
-        "zh"
-      ]
-    },
-    "by_entity": {},
-    "by_country": {
-      "NG": {
-        "local_methods": null,
-        "local_currency_account": false,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "KE": {
-        "local_methods": null,
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "ZA": {
-        "local_methods": null,
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "MY": {
-        "local_methods": null,
-        "local_currency_account": false,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "VN": {
-        "local_methods": null,
-        "local_currency_account": false,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "BR": {
-        "local_methods": null,
-        "local_currency_account": false,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "MX": {
-        "local_methods": null,
-        "local_currency_account": false,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "CO": {
-        "local_methods": null,
-        "local_currency_account": false,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      }
-    },
-    "sources": {
-      "fees": "https://capital.com/en-int/ways-to-trade/fees-and-charges",
-      "payments": "https://help.capital.com/hc/en-us/articles/360016568179-What-is-the-minimum-deposit",
-      "accounts": "https://capital.com/en-int/ways-to-trade/fees-and-charges"
-    }
+  {
+   "id": "capital-za",
+   "legal_name": "Capital Com South Africa (Pty) Ltd",
+   "regulator": "FSCA",
+   "licence_no": null,
+   "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+   "segregation": null,
+   "negative_balance_protection": null,
+   "compensation": {
+    "value": null,
+    "detail": null,
+    "source": null
+   },
+   "confidence": "low"
   },
-  "signals": [
-    {
-      "type": "warning_not_authorised",
-      "regulator": "SC Malaysia",
-      "country": "MY",
-      "date": "2022-03-21",
-      "target": "Capital.com",
-      "summary": "Capital.com appears in the Securities Commission Malaysia Investor Alert List update as at 21 March 2022 (unauthorised entity); current status on the live list not re-checked.",
-      "url": "https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-2132022"
-    }
-  ],
-  "notes": "Offer values: min deposit 10 USD is the card minimum on the international fees page (wire minimum higher, about 50 EUR); EURUSD 0.6 pips is the commonly displayed spread, spread-only pricing, not independently measured. Swap-free availability under the Bahamas entity not established. Leads not recorded as signals: (1) CySEC fined Capital Com SV Investments EUR 10,000 in March 2022 for late suspicious-transaction reporting (older than 36 months); (2) Capital Com (UK) paused onboarding new UK clients from March 2024 for about a year; a trade newsletter ('Capital.com gets REQ'd', tradeinformer.com) suggests an FCA requirement but this was not confirmed; licence stayed active. KE and ZA local entities are new (2026): verify the FSCA FSP number and whether onboarding is live. Group founded 2016, app launched 2017. Second pass (no web search was available; search budget exhausted): offer fields from prior knowledge rather than a source seen: platforms, app identifiers, demo, products, execution policy, no-deposit-bonus policy, live chat, digital onboarding, languages, 24h withdrawal processing, EURUSD 0.6, and local_currency_account=false for the Bahamas-served countries (account currencies are majors such as USD/EUR/GBP). Seen on capital.com in pass one: 10 USD card minimum, no deposit/withdrawal/inactivity fees. Local payment methods and local-ID acceptance not established.",
-  "observed": "2026-12-01"
+  {
+   "id": "capital-cy",
+   "legal_name": "Capital Com SV Investments Limited",
+   "regulator": "CYSEC",
+   "licence_no": "319/17",
+   "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+   "segregation": true,
+   "negative_balance_protection": true,
+   "compensation": {
+    "value": true,
+    "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
+    "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "capital-uk",
+   "legal_name": "Capital Com (UK) Limited",
+   "regulator": "FCA",
+   "licence_no": "793714",
+   "register_url": "https://register.fca.org.uk/s/search?q=793714&type=Companies",
+   "segregation": true,
+   "negative_balance_protection": true,
+   "compensation": {
+    "value": true,
+    "detail": "FSCS, up to GBP 85,000",
+    "source": "https://www.fscs.org.uk/"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "capital-au",
+   "legal_name": "Capital Com Australia Pty Ltd",
+   "regulator": "ASIC",
+   "licence_no": "513393",
+   "register_url": "https://connectonline.asic.gov.au/",
+   "segregation": true,
+   "negative_balance_protection": true,
+   "compensation": {
+    "value": false,
+    "detail": "No statutory compensation scheme in Australia",
+    "source": null
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "capital-ae",
+   "legal_name": "Capital Com MENA Securities Trading LLC",
+   "regulator": "SCA_UAE",
+   "licence_no": "20200000176",
+   "register_url": "https://www.sca.gov.ae/",
+   "segregation": null,
+   "negative_balance_protection": null,
+   "compensation": {
+    "value": null,
+    "detail": null,
+    "source": null
+   },
+   "confidence": "high"
+  }
+ ],
+ "serves": {
+  "NG": {
+   "entity": "capital-bs",
+   "confidence": "low",
+   "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
+   "note": "Capital.com's Jan 2025 country list assigns 'other countries of the world' to the Bahamas entity with named exclusions; the part of the exclusion list seen did not include this country, but the list was only partly visible and may have changed. Confirm against the current Bahamas terms."
+  },
+  "KE": {
+   "entity": "capital-ke",
+   "confidence": "low",
+   "evidence": "https://capital.com/en-gb/press/global-fintech-group-capital-com-receives-cma-licence-in-kenya",
+   "note": "CC Kenya Securities Limited t/a Capital.com licensed by CMA Kenya as a Dealing Online Foreign Exchange Broker (licence 244, announced Jan 2026). Not confirmed from the client agreement that new Kenyan clients are already onboarded by this entity rather than the Bahamas entity."
+  },
+  "ZA": {
+   "entity": "capital-za",
+   "confidence": "low",
+   "evidence": "https://capital.com/en-gb/press/capital-com-enters-south-africa-under-dual-fsca-regulatory-licence",
+   "note": "Press release of 23 June 2026: FSCA authorisation as OTC Derivatives Provider and Category I FSP. Legal entity name taken from a third-party table and FSP number not established; client-agreement routing not confirmed."
+  },
+  "IN": {
+   "entity": null,
+   "confidence": "high",
+   "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
+   "note": "India is on Capital.com's excluded-countries list (Jan 2025 list)."
+  },
+  "ID": {
+   "entity": null,
+   "confidence": "high",
+   "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
+   "note": "Indonesia is on Capital.com's excluded-countries list (Jan 2025 list)."
+  },
+  "MY": {
+   "entity": "capital-bs",
+   "confidence": "low",
+   "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
+   "note": "Capital.com's Jan 2025 country list assigns 'other countries of the world' to the Bahamas entity with named exclusions; the part of the exclusion list seen did not include this country, but the list was only partly visible and may have changed. Confirm against the current Bahamas terms. Note the SC Malaysia Investor Alert List entry for Capital.com (see signals)."
+  },
+  "VN": {
+   "entity": "capital-bs",
+   "confidence": "low",
+   "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
+   "note": "Capital.com's Jan 2025 country list assigns 'other countries of the world' to the Bahamas entity with named exclusions; the part of the exclusion list seen did not include this country, but the list was only partly visible and may have changed. Confirm against the current Bahamas terms."
+  },
+  "BR": {
+   "entity": "capital-bs",
+   "confidence": "low",
+   "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
+   "note": "Brazil does not appear in the alphabetical exclusion list seen (Jan 2025), so it falls under 'other countries' served by the Bahamas entity. Not confirmed against current terms."
+  },
+  "MX": {
+   "entity": "capital-bs",
+   "confidence": "low",
+   "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
+   "note": "Capital.com's Jan 2025 country list assigns 'other countries of the world' to the Bahamas entity with named exclusions; the part of the exclusion list seen did not include this country, but the list was only partly visible and may have changed. Confirm against the current Bahamas terms."
+  },
+  "CO": {
+   "entity": "capital-bs",
+   "confidence": "low",
+   "evidence": "https://img.capital.com/docs/Countries-List-to-Affiliate-Agreement-by-CCLT-Jan-2025.pdf",
+   "note": "Colombia does not appear in the alphabetical exclusion list seen (Jan 2025), so it falls under 'other countries' served by the Bahamas entity. Not confirmed against current terms."
+  }
+ },
+ "offer": {
+  "default": {
+   "account_name": "Standard (CFD account)",
+   "min_deposit_usd": 10,
+   "eurusd_allin_pips": 0.6,
+   "swap_free": null,
+   "withdrawal_fee": false,
+   "deposit_fee": false,
+   "inactivity_fee_first_12m": false,
+   "withdrawal_processing_hours": 24,
+   "min_withdrawal_usd": 20,
+   "platforms": [
+    "Proprietary",
+    "MT4",
+    "TradingView"
+   ],
+   "ios_app_id": "1230088754",
+   "android_package": "com.capital.trading",
+   "demo_free": true,
+   "products": {
+    "fx_majors": true,
+    "indices": true,
+    "gold": true
+   },
+   "execution_policy_published": true,
+   "deposit_bonus_lockin": false,
+   "live_chat": true,
+   "digital_onboarding": true,
+   "support_languages": [
+    "en",
+    "es",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "ar",
+    "zh"
+   ]
+  },
+  "by_entity": {},
+  "by_country": {
+   "NG": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "KE": {
+    "local_methods": null,
+    "local_currency_account": null,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "ZA": {
+    "local_methods": null,
+    "local_currency_account": null,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "MY": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "VN": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "BR": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "MX": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "CO": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   }
+  },
+  "sources": {
+   "fees": "https://capital.com/en-int/ways-to-trade/fees-and-charges",
+   "payments": "https://help.capital.com/hc/en-us/articles/360016568179-What-is-the-minimum-deposit",
+   "accounts": "https://capital.com/en-int/ways-to-trade/fees-and-charges"
+  },
+  "field_sources": {
+   "entities.capital-bs.segregation": {
+    "url": "https://capital.com/en-int/security-measures",
+    "quote": "Your funds are held in segregated accounts at regulated banks, kept separate from company funds and not used in our operations.",
+    "observed": "2026-12-01"
+   },
+   "entities.capital-bs.negative_balance_protection": {
+    "url": "https://capital.com/en-int/security-measures",
+    "quote": "As a retail client, your account balance cannot fall below zero. Losses are capped at the funds available in your account.",
+    "observed": "2026-12-01"
+   },
+   "offer.default.min_withdrawal_usd": {
+    "url": "https://capital.com/en-int/ways-to-trade/fees-and-charges",
+    "quote": "20 USD/EUR/GBP for bank cards*",
+    "observed": "2026-12-01"
+   }
+  }
+ },
+ "signals": [
+  {
+   "type": "warning_not_authorised",
+   "regulator": "SC Malaysia",
+   "country": "MY",
+   "date": "2022-03-21",
+   "target": "Capital.com",
+   "summary": "Capital.com appears in the Securities Commission Malaysia Investor Alert List update as at 21 March 2022 (unauthorised entity); current status on the live list not re-checked.",
+   "url": "https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-2132022"
+  }
+ ],
+ "notes": "Offer values: min deposit 10 USD is the card minimum on the international fees page (wire minimum higher, about 50 EUR); EURUSD 0.6 pips is the commonly displayed spread, spread-only pricing, not independently measured. Swap-free availability under the Bahamas entity not established. Leads not recorded as signals: (1) CySEC fined Capital Com SV Investments EUR 10,000 in March 2022 for late suspicious-transaction reporting (older than 36 months); (2) Capital Com (UK) paused onboarding new UK clients from March 2024 for about a year; a trade newsletter ('Capital.com gets REQ'd', tradeinformer.com) suggests an FCA requirement but this was not confirmed; licence stayed active. KE and ZA local entities are new (2026): verify the FSCA FSP number and whether onboarding is live. Group founded 2016, app launched 2017. Second pass (no web search was available; search budget exhausted): offer fields from prior knowledge rather than a source seen: platforms, app identifiers, demo, products, execution policy, no-deposit-bonus policy, live chat, digital onboarding, languages, 24h withdrawal processing, EURUSD 0.6, and local_currency_account=false for the Bahamas-served countries (account currencies are majors such as USD/EUR/GBP). Seen on capital.com in pass one: 10 USD card minimum, no deposit/withdrawal/inactivity fees. Local payment methods and local-ID acceptance not established.",
+ "observed": "2026-12-01"
 }

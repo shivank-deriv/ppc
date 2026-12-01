@@ -8,14 +8,15 @@ import { createRequire } from 'node:module';
 import { CACHE, TOPICS, B, hash, loadLedger, saveLedger, readJSON, brokerFile } from './lib.mjs';
 const { chromium } = createRequire(import.meta.url)('playwright');
 
-const MAX_PAGES = 12, PER_TOPIC = 3, TODAY = new Date().toISOString().slice(0, 10);
-const KEY = /deposit|withdraw|fee|spread|minimum|inactiv|dormant|swap|islamic|bonus|processing|business day|hours|segregat|negative balance|compensation|execution policy|m-pesa|mpesa|bank transfer|pix|upi|spei|pse|e-wallet|local|pips|commission/i;
+const MAX_PAGES = 16, PER_TOPIC = 3, TODAY = new Date().toISOString().slice(0, 10);
+const KEY = /image labels on this page|deposit|withdraw|fee|spread|minimum|inactiv|dormant|swap|islamic|bonus|processing|business day|hours|segregat|negative balance|compensation|execution policy|m-pesa|mpesa|bank transfer|pix|upi|spei|pse|e-wallet|local|pips|commission/i;
 const FORCE = process.argv.includes('--force');
 const ids = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const ledger = loadLedger();
 const site = (h) => h.replace(/^www\./, '');
-const core = (name) => name.toLowerCase().replace(/\(.*?\)/g, ' ').replace(/\b(ltd|limited|llc|pty|plc|inc|sa|gmbh|ag)\b\.?/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
-export const mentions = (text, e) => { const t = ' ' + text.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ') + ' '; return t.includes(' ' + core(e.legal_name) + ' ') && (!/\(.+\)/.test(e.legal_name) || text.toLowerCase().includes(e.legal_name.toLowerCase().match(/\(.+?\)/)[0])) ; };
+// Exact legal-name match, so "X Markets Limited" does not match inside "X Markets Kenya Limited".
+const canon = (t) => ' ' + t.toLowerCase().replace(/\blimited\b/g, 'ltd').replace(/\bproprietary\b/g, 'pty').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim() + ' ';
+export const mentions = (text, e) => canon(text).includes(canon(e.legal_name));
 const NOISE = /insight|blog|news|analysis|learn|education|academy|glossary|press|career|webinar|market-|markets\/|instrument|symbols?\//i;
 const browser = await chromium.launch();
 
@@ -25,12 +26,15 @@ async function grab(ctx, url) {
   p.on('requestfailed', (r) => { try { const u = new URL(r.url()); if (r.isNavigationRequest()) blocked.add(u.hostname); } catch {} });
   try {
     const r = await p.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
-    await p.waitForTimeout(2500);
+    await p.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
+    // Open accordions and FAQs: the fee and payment answers usually sit inside them.
+    await p.evaluate(() => { document.querySelectorAll('details').forEach((d) => (d.open = true)); [...document.querySelectorAll('[aria-expanded="false"]')].filter((el) => !el.closest('nav, header') && el.tagName !== 'A').slice(0, 60).forEach((el) => { try { el.click(); } catch {} }); }).catch(() => {});
+    await p.waitForTimeout(1500);
     const title = await p.title();
     const status = r ? r.status() : 0;
     if (/just a moment|attention required|access denied|are you a robot/i.test(title) || status === 403 || status === 429) return { state: 'blocked', status, final: p.url() };
     if (status >= 400) return { state: 'error', status, final: p.url() };
-    const text = await p.evaluate(() => document.body.innerText);
+    const text = await p.evaluate(() => { const alts = [...new Set([...document.images].map((i) => (i.alt || '').trim()).filter((a) => a.length > 2 && a.length < 60))]; return document.body.innerText + (alts.length ? '\n\nImage labels on this page: ' + alts.join(' | ') : ''); });
     const links = await p.$$eval('a[href]', (as) => as.map((a) => ({ href: a.href, text: (a.innerText || a.getAttribute('aria-label') || '').trim().slice(0, 80) })));
     const alts = await p.$$eval('link[rel="alternate"][hreflang]', (ls) => ls.map((l) => ({ href: l.href, text: l.hreflang })));
     return { state: 'ok', status, final: p.url(), title, text, links, alts };
@@ -55,6 +59,8 @@ for (const id of ids) {
     if (res.state !== 'ok' || res.text.length < 400) { L.pages[url] = { ...prev, topic, state: res.state === 'ok' ? 'thin' : res.state, status: res.status, error: res.error, fails: prev.fails + 1, at: TODAY }; return false; }
     const file = hash(url) + '.txt';
     fs.writeFileSync(path.join(dir, file), res.text);
+    // Links seen on the page, so an extractor can name real addresses for the next crawl.
+    fs.writeFileSync(path.join(dir, file.replace('.txt', '.links.txt')), [...new Map((res.links || []).filter((l) => /^https:/.test(l.href)).map((l) => [l.href.split('#')[0], l.text.replace(/\s+/g, ' ')])).entries()].map(([h, t]) => `${t} -> ${h}`).join('\n'));
     L.pages[url] = { ...prev, topic, state: 'ok', status: res.status, bytes: res.text.length, file, title: res.title, entities: serving.filter((e) => mentions(res.text, e)).map((e) => e.id), fails: 0, at: TODAY };
     return true;
   };
@@ -83,9 +89,12 @@ for (const id of ids) {
     if (found) { L.entry[main.id] = found.final; home = found; save(found.final, 'home', found); }
     else L.entryMissing = { entity: main.id, at: TODAY, note: `No site variant names ${main.legal_name}. Pages fetched describe another entity and will be rejected by apply.` };
   } else if (home && main) { L.entry[main.id] = home.final; delete L.entryMissing; }
+  // 1c. A hinted entry page (topic 'home') is another way in: fetch it and follow its links too.
+  for (const h of (L.hints || []).filter((z) => z.topic === 'home')) { const res = await grab(ctx, h.url); if (res.state === 'ok') { save(res.final, 'home', res); home = home ? { ...home, links: [...res.links, ...home.links] } : res; } }
   // 2. Candidates: pages that paid off before, then scored links.
   const cand = new Map();
   for (const [u, pg] of Object.entries(L.pages)) if (pg.yielded?.length && pg.topic !== 'home') cand.set(u, { topic: pg.topic, score: 100 + pg.yielded.length });
+  for (const h of L.hints || []) if ((L.pages[h.url]?.fails || 0) < 2 && L.pages[h.url]?.at !== TODAY) cand.set(h.url, { topic: h.topic || 'payments', score: 90 });
   for (const l of home?.links || []) {
     let u; try { u = new URL(l.href); } catch { continue; }
     if (!/^https?:$/.test(u.protocol) || /\.(pdf|zip|apk|exe)$/i.test(u.pathname) || NOISE.test(u.pathname)) continue;
@@ -106,11 +115,11 @@ for (const id of ids) {
   // 3. Digest: only the lines an extractor needs, each under its source URL.
   let digest = `# ${b.name} — first-party pages fetched ${TODAY}\n`;
   for (const [u, pg] of Object.entries(L.pages)) {
-    if (pg.state !== 'ok' || pg.at !== TODAY) continue;
+    if (pg.state !== 'ok' || pg.at !== TODAY || !(pg.entities || []).length) continue;
     const lines = fs.readFileSync(path.join(dir, pg.file), 'utf8').split('\n').map((s) => s.trim()).filter(Boolean);
     const keep = new Set(); lines.forEach((s, i) => { if (KEY.test(s) && s.length < 600) { keep.add(i); if (i) keep.add(i - 1); if (i + 1 < lines.length) keep.add(i + 1); } });
     let body = [...keep].sort((x, y) => x - y).map((i) => lines[i]).join('\n'); if (body.length > 7000) body = body.slice(0, 7000) + '\n[cut; full text in ' + pg.file + ']';
-    if (body) digest += `\n## ${pg.topic} | ${u}\n(names entity: ${(pg.entities || []).join(', ') || 'NONE of the serving entities'})\n(full text: research/cache/${id}/${pg.file})\n${body}\n`;
+    if (body) digest += `\n## ${pg.topic} | ${u}\n(names entity: ${(pg.entities || []).join(', ') || 'NONE of the serving entities'})\n(full text: research/cache/${id}/${pg.file}; links on this page: research/cache/${id}/${pg.file.replace('.txt', '.links.txt')})\n${body}\n`;
   }
   fs.writeFileSync(path.join(dir, 'digest.md'), digest);
   L.homeFails = home ? 0 : (L.homeFails || 0) + 1;

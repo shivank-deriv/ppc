@@ -1,281 +1,333 @@
 {
-  "id": "tickmill",
-  "name": "Tickmill",
-  "listing_name": "Tickmill",
-  "group_parent": "Tickmill Group",
-  "domains": [
-    "tickmill.com"
-  ],
-  "founded": 2014,
-  "parent_status": {
-    "value": "none",
-    "detail": "Privately held",
+ "id": "tickmill",
+ "name": "Tickmill",
+ "listing_name": "Tickmill",
+ "group_parent": "Tickmill Group",
+ "domains": [
+  "tickmill.com"
+ ],
+ "founded": 2014,
+ "parent_status": {
+  "value": "none",
+  "detail": "Privately held",
+  "source": null
+ },
+ "entities": [
+  {
+   "id": "tickmill-sc",
+   "legal_name": "Tickmill Ltd",
+   "regulator": "FSA_SC",
+   "licence_no": "SD008",
+   "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+   "segregation": true,
+   "negative_balance_protection": true,
+   "compensation": {
+    "value": null,
+    "detail": "",
     "source": null
+   },
+   "confidence": "high"
   },
-  "entities": [
-    {
-      "id": "tickmill-sc",
-      "legal_name": "Tickmill Ltd",
-      "regulator": "FSA_SC",
-      "licence_no": "SD008",
-      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
-      "segregation": true,
-      "negative_balance_protection": true,
-      "compensation": {
-        "value": null,
-        "detail": "",
-        "source": null
-      },
-      "confidence": "high"
-    },
-    {
-      "id": "tickmill-za",
-      "legal_name": "Tickmill South Africa (Pty) Ltd",
-      "regulator": "FSCA",
-      "licence_no": "49464",
-      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
-      "segregation": null,
-      "negative_balance_protection": null,
-      "compensation": {
-        "value": null,
-        "detail": "",
-        "source": null
-      },
-      "confidence": "high"
-    },
-    {
-      "id": "tickmill-my",
-      "legal_name": "Tickmill Asia Ltd",
-      "regulator": "LFSA",
-      "licence_no": "MB/18/0028",
-      "register_url": "https://www.labuanfsa.gov.my/",
-      "segregation": null,
-      "negative_balance_protection": null,
-      "compensation": {
-        "value": null,
-        "detail": "",
-        "source": null
-      },
-      "confidence": "high"
-    },
-    {
-      "id": "tickmill-uk",
-      "legal_name": "Tickmill UK Ltd",
-      "regulator": "FCA",
-      "licence_no": "717270",
-      "register_url": "https://register.fca.org.uk/",
-      "segregation": true,
-      "negative_balance_protection": true,
-      "compensation": {
-        "value": true,
-        "detail": "FSCS, up to GBP 85,000",
-        "source": "https://www.fscs.org.uk/"
-      },
-      "confidence": "high"
-    },
-    {
-      "id": "tickmill-cy",
-      "legal_name": "Tickmill Europe Ltd",
-      "regulator": "CYSEC",
-      "licence_no": "278/15",
-      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
-      "segregation": true,
-      "negative_balance_protection": true,
-      "compensation": {
-        "value": true,
-        "detail": "Cyprus Investor Compensation Fund, up to EUR 20,000",
-        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
-      },
-      "confidence": "high"
-    }
-  ],
-  "serves": {
-    "NG": {
-      "entity": "tickmill-sc",
-      "confidence": "low",
-      "evidence": "https://www.tickmill.com/about/licences-and-regulation",
-      "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
-    },
-    "KE": {
-      "entity": "tickmill-sc",
-      "confidence": "low",
-      "evidence": "https://www.tickmill.com/about/licences-and-regulation",
-      "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
-    },
-    "ZA": {
-      "entity": "tickmill-za",
-      "confidence": "low",
-      "evidence": "https://www.tickmill.com/about/licences-and-regulation",
-      "note": "Tickmill South Africa (Pty) Ltd holds FSCA FSP 49464; not verified that South African clients contract with it rather than Tickmill Ltd (Seychelles)."
-    },
-    "IN": {
-      "entity": "tickmill-sc",
-      "confidence": "low",
-      "evidence": "https://www.tickmill.com/about/licences-and-regulation",
-      "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country. Tickmill is on the RBI Alert List."
-    },
-    "ID": {
-      "entity": "tickmill-sc",
-      "confidence": "low",
-      "evidence": "https://www.tickmill.com/about/licences-and-regulation",
-      "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
-    },
-    "MY": {
-      "entity": "tickmill-sc",
-      "confidence": "low",
-      "evidence": "https://www.tickmill.com/about/licences-and-regulation",
-      "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country. Tickmill Asia Ltd (Labuan FSA, MB/18/0028) also exists and may serve some Asian clients."
-    },
-    "VN": {
-      "entity": "tickmill-sc",
-      "confidence": "low",
-      "evidence": "https://www.tickmill.com/about/licences-and-regulation",
-      "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
-    },
-    "BR": {
-      "entity": "tickmill-sc",
-      "confidence": "low",
-      "evidence": "https://www.tickmill.com/about/licences-and-regulation",
-      "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
-    },
-    "MX": {
-      "entity": "tickmill-sc",
-      "confidence": "low",
-      "evidence": "https://www.tickmill.com/about/licences-and-regulation",
-      "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
-    },
-    "CO": {
-      "entity": "tickmill-sc",
-      "confidence": "low",
-      "evidence": "https://www.tickmill.com/about/licences-and-regulation",
-      "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
-    }
+  {
+   "id": "tickmill-za",
+   "legal_name": "Tickmill South Africa (Pty) Ltd",
+   "regulator": "FSCA",
+   "licence_no": "49464",
+   "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+   "segregation": null,
+   "negative_balance_protection": null,
+   "compensation": {
+    "value": null,
+    "detail": "",
+    "source": null
+   },
+   "confidence": "high"
   },
-  "offer": {
-    "default": {
-      "account_name": "Classic",
-      "min_deposit_usd": 100,
-      "eurusd_allin_pips": null,
-      "swap_free": true,
-      "withdrawal_fee": false,
-      "deposit_fee": false,
-      "inactivity_fee_first_12m": false,
-      "withdrawal_processing_hours": 24,
-      "min_withdrawal_usd": 25,
-      "platforms": [
-        "MT4",
-        "MT5"
-      ],
-      "ios_app_id": null,
-      "android_package": null,
-      "demo_free": true,
-      "products": {
-        "fx_majors": true,
-        "indices": true,
-        "gold": true
-      },
-      "execution_policy_published": true,
-      "deposit_bonus_lockin": false,
-      "live_chat": true,
-      "digital_onboarding": true,
-      "support_languages": [
-        "en",
-        "id",
-        "vi",
-        "ms",
-        "pt",
-        "es",
-        "ar",
-        "zh",
-        "th"
-      ]
-    },
-    "by_entity": {},
-    "by_country": {
-      "NG": {
-        "local_methods": null,
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "KE": {
-        "local_methods": null,
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "ZA": {
-        "local_methods": null,
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "IN": {
-        "local_methods": null,
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "ID": {
-        "local_methods": [
-          "Local bank transfer (IDR)"
-        ],
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "MY": {
-        "local_methods": [
-          "Local bank transfer (MYR)"
-        ],
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "VN": {
-        "local_methods": [
-          "Local bank transfer (VND)"
-        ],
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "BR": {
-        "local_methods": null,
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "MX": {
-        "local_methods": null,
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      },
-      "CO": {
-        "local_methods": null,
-        "local_currency_account": null,
-        "conversion_markup_pct": null,
-        "accepts_local_id": null
-      }
-    },
-    "sources": {
-      "fees": "https://www.tickmill.com/about/licences-and-regulation",
-      "payments": null,
-      "accounts": "https://www.tickmill.com/about/licences-and-regulation"
-    }
+  {
+   "id": "tickmill-my",
+   "legal_name": "Tickmill Asia Ltd",
+   "regulator": "LFSA",
+   "licence_no": "MB/18/0028",
+   "register_url": "https://www.labuanfsa.gov.my/",
+   "segregation": null,
+   "negative_balance_protection": null,
+   "compensation": {
+    "value": null,
+    "detail": "",
+    "source": null
+   },
+   "confidence": "high"
   },
-  "signals": [
-    {
-      "type": "warning_not_authorised",
-      "regulator": "Reserve Bank of India",
-      "country": "IN",
-      "date": "2024-10-22",
-      "target": "Tickmill",
-      "summary": "Named on the RBI Alert List of entities not authorised to deal in forex or operate electronic forex trading platforms in India. Appears in the list version updated 22 October 2024; the exact date it was first added was not confirmed.",
-      "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
-    }
-  ],
-  "notes": "FCA number 717270 is from prior knowledge (a search snippet confused it with the UK company number 09592225). eurusd_allin_pips null: only the advertised 'from 1.6' Classic figure is known. Offer details (fees, 1 working day withdrawal processing, USD 25 minimum withdrawal, no inactivity fee) are from prior knowledge of tickmill.com and were not re-confirmed (search budget ran out). The no-deposit welcome account is not a deposit bonus. Tickmill may also offer TradingView and its own app; not confirmed so not listed. No SC Malaysia, CVM, CNBV or SFC Colombia entries found in search results (not proof of absence). App identifiers not confirmed. Pass 2 (offer fill, no web searches available: budget exhausted): offer fields from prior knowledge rather than a source seen in this pass: all filled offer.default fields and by_country local_methods.",
-  "observed": "2026-12-01"
+  {
+   "id": "tickmill-uk",
+   "legal_name": "Tickmill UK Ltd",
+   "regulator": "FCA",
+   "licence_no": "717270",
+   "register_url": "https://register.fca.org.uk/",
+   "segregation": true,
+   "negative_balance_protection": true,
+   "compensation": {
+    "value": true,
+    "detail": "FSCS, up to GBP 85,000",
+    "source": "https://www.fscs.org.uk/"
+   },
+   "confidence": "high"
+  },
+  {
+   "id": "tickmill-cy",
+   "legal_name": "Tickmill Europe Ltd",
+   "regulator": "CYSEC",
+   "licence_no": "278/15",
+   "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+   "segregation": true,
+   "negative_balance_protection": true,
+   "compensation": {
+    "value": true,
+    "detail": "Cyprus Investor Compensation Fund, up to EUR 20,000",
+    "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+   },
+   "confidence": "high"
+  }
+ ],
+ "serves": {
+  "NG": {
+   "entity": "tickmill-sc",
+   "confidence": "low",
+   "evidence": "https://www.tickmill.com/about/licences-and-regulation",
+   "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
+  },
+  "KE": {
+   "entity": "tickmill-sc",
+   "confidence": "low",
+   "evidence": "https://www.tickmill.com/about/licences-and-regulation",
+   "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
+  },
+  "ZA": {
+   "entity": "tickmill-za",
+   "confidence": "low",
+   "evidence": "https://www.tickmill.com/about/licences-and-regulation",
+   "note": "Tickmill South Africa (Pty) Ltd holds FSCA FSP 49464; not verified that South African clients contract with it rather than Tickmill Ltd (Seychelles)."
+  },
+  "IN": {
+   "entity": "tickmill-sc",
+   "confidence": "low",
+   "evidence": "https://www.tickmill.com/about/licences-and-regulation",
+   "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country. Tickmill is on the RBI Alert List."
+  },
+  "ID": {
+   "entity": "tickmill-sc",
+   "confidence": "low",
+   "evidence": "https://www.tickmill.com/about/licences-and-regulation",
+   "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
+  },
+  "MY": {
+   "entity": "tickmill-sc",
+   "confidence": "low",
+   "evidence": "https://www.tickmill.com/about/licences-and-regulation",
+   "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country. Tickmill Asia Ltd (Labuan FSA, MB/18/0028) also exists and may serve some Asian clients."
+  },
+  "VN": {
+   "entity": "tickmill-sc",
+   "confidence": "low",
+   "evidence": "https://www.tickmill.com/about/licences-and-regulation",
+   "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
+  },
+  "BR": {
+   "entity": "tickmill-sc",
+   "confidence": "low",
+   "evidence": "https://www.tickmill.com/about/licences-and-regulation",
+   "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
+  },
+  "MX": {
+   "entity": "tickmill-sc",
+   "confidence": "low",
+   "evidence": "https://www.tickmill.com/about/licences-and-regulation",
+   "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
+  },
+  "CO": {
+   "entity": "tickmill-sc",
+   "confidence": "low",
+   "evidence": "https://www.tickmill.com/about/licences-and-regulation",
+   "note": "Assumed: tickmill.com onboards international clients through Tickmill Ltd (Seychelles FSA, SD008). Not verified per country."
+  }
+ },
+ "offer": {
+  "default": {
+   "account_name": "Classic",
+   "min_deposit_usd": 100,
+   "eurusd_allin_pips": null,
+   "swap_free": true,
+   "withdrawal_fee": false,
+   "deposit_fee": false,
+   "inactivity_fee_first_12m": false,
+   "withdrawal_processing_hours": 24,
+   "min_withdrawal_usd": 25,
+   "platforms": [
+    "MT4",
+    "MT5"
+   ],
+   "ios_app_id": null,
+   "android_package": null,
+   "demo_free": true,
+   "products": {
+    "fx_majors": true,
+    "indices": true,
+    "gold": true
+   },
+   "execution_policy_published": true,
+   "deposit_bonus_lockin": false,
+   "live_chat": true,
+   "digital_onboarding": true,
+   "support_languages": [
+    "en",
+    "id",
+    "vi",
+    "ms",
+    "pt",
+    "es",
+    "ar",
+    "zh",
+    "th"
+   ]
+  },
+  "by_entity": {},
+  "by_country": {
+   "NG": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "KE": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "ZA": {
+    "local_methods": null,
+    "local_currency_account": true,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "IN": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "ID": {
+    "local_methods": [
+     "Local bank transfer (IDR)"
+    ],
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "MY": {
+    "local_methods": [
+     "Local bank transfer (MYR)"
+    ],
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "VN": {
+    "local_methods": [
+     "Local bank transfer (VND)"
+    ],
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "BR": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "MX": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   },
+   "CO": {
+    "local_methods": null,
+    "local_currency_account": false,
+    "conversion_markup_pct": null,
+    "accepts_local_id": null
+   }
+  },
+  "sources": {
+   "fees": "https://www.tickmill.com/about/licences-and-regulation",
+   "payments": null,
+   "accounts": "https://www.tickmill.com/about/licences-and-regulation"
+  },
+  "field_sources": {
+   "offer.by_country.ZA.local_currency_account": {
+    "url": "https://www.tickmill.com/trading/accounts-overview",
+    "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD",
+    "observed": "2026-12-01"
+   },
+   "offer.by_country.NG.local_currency_account": {
+    "url": "https://www.tickmill.com/trading/accounts-overview",
+    "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD",
+    "observed": "2026-12-01"
+   },
+   "offer.by_country.KE.local_currency_account": {
+    "url": "https://www.tickmill.com/trading/accounts-overview",
+    "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD",
+    "observed": "2026-12-01"
+   },
+   "offer.by_country.IN.local_currency_account": {
+    "url": "https://www.tickmill.com/trading/accounts-overview",
+    "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD",
+    "observed": "2026-12-01"
+   },
+   "offer.by_country.ID.local_currency_account": {
+    "url": "https://www.tickmill.com/trading/accounts-overview",
+    "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD",
+    "observed": "2026-12-01"
+   },
+   "offer.by_country.MY.local_currency_account": {
+    "url": "https://www.tickmill.com/trading/accounts-overview",
+    "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD",
+    "observed": "2026-12-01"
+   },
+   "offer.by_country.VN.local_currency_account": {
+    "url": "https://www.tickmill.com/trading/accounts-overview",
+    "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD",
+    "observed": "2026-12-01"
+   },
+   "offer.by_country.BR.local_currency_account": {
+    "url": "https://www.tickmill.com/trading/accounts-overview",
+    "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD",
+    "observed": "2026-12-01"
+   },
+   "offer.by_country.MX.local_currency_account": {
+    "url": "https://www.tickmill.com/trading/accounts-overview",
+    "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD",
+    "observed": "2026-12-01"
+   },
+   "offer.by_country.CO.local_currency_account": {
+    "url": "https://www.tickmill.com/trading/accounts-overview",
+    "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD",
+    "observed": "2026-12-01"
+   }
+  }
+ },
+ "signals": [
+  {
+   "type": "warning_not_authorised",
+   "regulator": "Reserve Bank of India",
+   "country": "IN",
+   "date": "2024-10-22",
+   "target": "Tickmill",
+   "summary": "Named on the RBI Alert List of entities not authorised to deal in forex or operate electronic forex trading platforms in India. Appears in the list version updated 22 October 2024; the exact date it was first added was not confirmed.",
+   "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+  }
+ ],
+ "notes": "FCA number 717270 is from prior knowledge (a search snippet confused it with the UK company number 09592225). eurusd_allin_pips null: only the advertised 'from 1.6' Classic figure is known. Offer details (fees, 1 working day withdrawal processing, USD 25 minimum withdrawal, no inactivity fee) are from prior knowledge of tickmill.com and were not re-confirmed (search budget ran out). The no-deposit welcome account is not a deposit bonus. Tickmill may also offer TradingView and its own app; not confirmed so not listed. No SC Malaysia, CVM, CNBV or SFC Colombia entries found in search results (not proof of absence). App identifiers not confirmed. Pass 2 (offer fill, no web searches available: budget exhausted): offer fields from prior knowledge rather than a source seen in this pass: all filled offer.default fields and by_country local_methods.",
+ "observed": "2026-12-01"
 }

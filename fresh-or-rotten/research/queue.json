@@ -1,185 +1,5 @@
 [
  {
-  "broker": "xm",
-  "name": "XM",
-  "domains": [
-   "xm.com",
-   "xmza.com"
-  ],
-  "served": [
-   "NG",
-   "KE",
-   "ZA",
-   "IN",
-   "ID",
-   "MY",
-   "VN",
-   "BR",
-   "MX",
-   "CO"
-  ],
-  "entities": [
-   "xm-bz",
-   "xm-za"
-  ],
-  "unrated": 7,
-  "pointsToVerdict": 3,
-  "value": 132,
-  "fields": [
-   {
-    "path": "entities.xm-bz.compensation",
-    "type": "boolean",
-    "unlocks": 36
-   },
-   {
-    "path": "offer.by_country.KE.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ZA.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.IN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.BR.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MX.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.CO.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "entities.xm-za.compensation",
-    "type": "boolean",
-    "unlocks": 4
-   },
-   {
-    "path": "offer.by_country.NG.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.KE.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ZA.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.IN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ID.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MY.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.VN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.BR.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MX.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.CO.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.xm-za.segregation",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.xm-za.negative_balance_protection",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.NG.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.KE.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ZA.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.IN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ID.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MY.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.VN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.BR.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MX.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.CO.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   }
-  ],
-  "parked": []
- },
- {
   "broker": "pepperstone",
   "name": "Pepperstone",
   "domains": [
@@ -203,1654 +23,205 @@
   ],
   "unrated": 9,
   "pointsToVerdict": 5,
-  "value": 194,
+  "value": 138.7,
   "fields": [
-   {
-    "path": "entities.pepperstone-bs.compensation",
-    "type": "boolean",
-    "unlocks": 28
-   },
-   {
-    "path": "entities.pepperstone-bs.negative_balance_protection",
-    "type": "boolean",
-    "unlocks": 21
-   },
    {
     "path": "offer.default.min_withdrawal_usd",
     "type": "number",
-    "unlocks": 20
+    "unlocks": 20,
+    "movesCompleteness": true
+   },
+   {
+    "path": "entities.pepperstone-bs.compensation",
+    "type": "boolean",
+    "unlocks": 8.4,
+    "movesCompleteness": false
+   },
+   {
+    "path": "offer.by_country.NG.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ZA.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.IN.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ID.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MY.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.VN.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.BR.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MX.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.CO.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
    },
    {
     "path": "entities.pepperstone-ke.compensation",
     "type": "boolean",
-    "unlocks": 12
+    "unlocks": 3.6,
+    "movesCompleteness": false
+   },
+   {
+    "path": "offer.by_country.NG.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.KE.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ZA.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.IN.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ID.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MY.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.VN.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.BR.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MX.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.CO.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
    },
    {
     "path": "entities.pepperstone-ke.negative_balance_protection",
     "type": "boolean",
-    "unlocks": 9
-   },
-   {
-    "path": "offer.by_country.NG.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ZA.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.IN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ID.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MY.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.VN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.BR.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MX.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.CO.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.NG.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.KE.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ZA.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.IN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ID.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MY.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.VN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.BR.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MX.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.CO.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
+    "unlocks": 2.7,
+    "movesCompleteness": false
    },
    {
     "path": "offer.by_country.NG.accepts_local_id",
     "type": "boolean",
-    "unlocks": 2
+    "unlocks": 2,
+    "movesCompleteness": true
    },
    {
     "path": "offer.by_country.KE.accepts_local_id",
     "type": "boolean",
-    "unlocks": 2
+    "unlocks": 2,
+    "movesCompleteness": true
    },
    {
     "path": "offer.by_country.ZA.accepts_local_id",
     "type": "boolean",
-    "unlocks": 2
+    "unlocks": 2,
+    "movesCompleteness": true
    },
    {
     "path": "offer.by_country.IN.accepts_local_id",
     "type": "boolean",
-    "unlocks": 2
+    "unlocks": 2,
+    "movesCompleteness": true
    },
    {
     "path": "offer.by_country.ID.accepts_local_id",
     "type": "boolean",
-    "unlocks": 2
+    "unlocks": 2,
+    "movesCompleteness": true
    },
    {
     "path": "offer.by_country.MY.accepts_local_id",
     "type": "boolean",
-    "unlocks": 2
+    "unlocks": 2,
+    "movesCompleteness": true
    },
    {
     "path": "offer.by_country.VN.accepts_local_id",
     "type": "boolean",
-    "unlocks": 2
+    "unlocks": 2,
+    "movesCompleteness": true
    },
    {
     "path": "offer.by_country.BR.accepts_local_id",
     "type": "boolean",
-    "unlocks": 2
+    "unlocks": 2,
+    "movesCompleteness": true
    },
    {
     "path": "offer.by_country.MX.accepts_local_id",
     "type": "boolean",
-    "unlocks": 2
+    "unlocks": 2,
+    "movesCompleteness": true
    },
    {
     "path": "offer.by_country.CO.accepts_local_id",
     "type": "boolean",
-    "unlocks": 2
-   }
-  ],
-  "parked": []
- },
- {
-  "broker": "fp-markets",
-  "name": "FP Markets",
-  "domains": [
-   "fpmarkets.com"
-  ],
-  "served": [
-   "NG",
-   "KE",
-   "ZA",
-   "IN",
-   "ID",
-   "MY",
-   "VN",
-   "BR",
-   "MX",
-   "CO"
-  ],
-  "entities": [
-   "fpmarkets-sc",
-   "fpmarkets-ke",
-   "fpmarkets-za"
-  ],
-  "unrated": 9,
-  "pointsToVerdict": 9,
-  "value": 176,
-  "fields": [
-   {
-    "path": "offer.default.withdrawal_fee",
-    "type": "boolean",
-    "unlocks": 40
-   },
-   {
-    "path": "offer.default.min_withdrawal_usd",
-    "type": "number",
-    "unlocks": 20
-   },
-   {
-    "path": "offer.default.deposit_bonus_lockin",
-    "type": "boolean",
-    "unlocks": 20
-   },
-   {
-    "path": "offer.by_country.NG.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ZA.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.IN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MX.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.CO.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "entities.fpmarkets-ke.compensation",
-    "type": "boolean",
-    "unlocks": 4
-   },
-   {
-    "path": "offer.by_country.NG.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.KE.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ZA.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.IN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ID.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MY.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.VN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.BR.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MX.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.CO.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.fpmarkets-ke.segregation",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.fpmarkets-ke.negative_balance_protection",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.fpmarkets-za.segregation",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.fpmarkets-za.negative_balance_protection",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.NG.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.KE.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ZA.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.IN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ID.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MY.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.VN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.BR.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MX.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.CO.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   }
-  ],
-  "parked": []
- },
- {
-  "broker": "tickmill",
-  "name": "Tickmill",
-  "domains": [
-   "tickmill.com"
-  ],
-  "served": [
-   "NG",
-   "KE",
-   "ZA",
-   "IN",
-   "ID",
-   "MY",
-   "VN",
-   "BR",
-   "MX",
-   "CO"
-  ],
-  "entities": [
-   "tickmill-sc",
-   "tickmill-za"
-  ],
-  "unrated": 8,
-  "pointsToVerdict": 10,
-  "value": 208,
-  "fields": [
-   {
-    "path": "offer.default.eurusd_allin_pips",
-    "type": "number",
-    "unlocks": 70
-   },
-   {
-    "path": "entities.tickmill-sc.compensation",
-    "type": "boolean",
-    "unlocks": 36
-   },
-   {
-    "path": "offer.by_country.NG.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.KE.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ZA.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.IN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.BR.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MX.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.CO.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "entities.tickmill-za.compensation",
-    "type": "boolean",
-    "unlocks": 4
-   },
-   {
-    "path": "offer.by_country.NG.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.KE.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ZA.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.IN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ID.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MY.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.VN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.BR.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MX.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.CO.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.tickmill-za.segregation",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.tickmill-za.negative_balance_protection",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.NG.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.KE.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ZA.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.IN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ID.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MY.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.VN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.BR.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MX.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.CO.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   }
-  ],
-  "parked": []
- },
- {
-  "broker": "avatrade",
-  "name": "AvaTrade",
-  "domains": [
-   "avatrade.com",
-   "avatrade.co.za"
-  ],
-  "served": [
-   "NG",
-   "KE",
-   "ZA",
-   "IN",
-   "ID",
-   "MY",
-   "VN",
-   "BR",
-   "MX",
-   "CO"
-  ],
-  "entities": [
-   "avatrade-bvi",
-   "avatrade-za"
-  ],
-  "unrated": 7,
-  "pointsToVerdict": 11,
-  "value": 190,
-  "fields": [
-   {
-    "path": "entities.avatrade-bvi.compensation",
-    "type": "boolean",
-    "unlocks": 36
-   },
-   {
-    "path": "offer.default.min_withdrawal_usd",
-    "type": "number",
-    "unlocks": 20
-   },
-   {
-    "path": "offer.default.deposit_bonus_lockin",
-    "type": "boolean",
-    "unlocks": 20
-   },
-   {
-    "path": "offer.by_country.NG.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.KE.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ZA.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.IN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ID.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MY.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.VN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.BR.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MX.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.CO.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "entities.avatrade-za.compensation",
-    "type": "boolean",
-    "unlocks": 4
-   },
-   {
-    "path": "offer.by_country.NG.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.KE.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ZA.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.IN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ID.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MY.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.VN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.BR.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MX.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.CO.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.NG.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.KE.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ZA.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.IN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ID.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MY.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.VN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.BR.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MX.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.CO.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   }
-  ],
-  "parked": []
- },
- {
-  "broker": "capital-com",
-  "name": "Capital.com",
-  "domains": [
-   "capital.com"
-  ],
-  "served": [
-   "NG",
-   "KE",
-   "ZA",
-   "MY",
-   "VN",
-   "BR",
-   "MX",
-   "CO"
-  ],
-  "entities": [
-   "capital-bs",
-   "capital-ke",
-   "capital-za"
-  ],
-  "unrated": 8,
-  "pointsToVerdict": 11,
-  "value": 190,
-  "fields": [
-   {
-    "path": "offer.default.swap_free",
-    "type": "boolean",
-    "unlocks": 24
-   },
-   {
-    "path": "entities.capital-bs.compensation",
-    "type": "boolean",
-    "unlocks": 24
-   },
-   {
-    "path": "entities.capital-bs.segregation",
-    "type": "boolean",
-    "unlocks": 18
-   },
-   {
-    "path": "entities.capital-bs.negative_balance_protection",
-    "type": "boolean",
-    "unlocks": 18
-   },
-   {
-    "path": "offer.default.min_withdrawal_usd",
-    "type": "number",
-    "unlocks": 16
-   },
-   {
-    "path": "offer.by_country.NG.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.KE.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ZA.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MY.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.VN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.BR.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MX.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.CO.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "entities.capital-ke.compensation",
-    "type": "boolean",
-    "unlocks": 4
-   },
-   {
-    "path": "entities.capital-za.compensation",
-    "type": "boolean",
-    "unlocks": 4
-   },
-   {
-    "path": "offer.by_country.KE.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ZA.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.capital-ke.segregation",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.capital-ke.negative_balance_protection",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.capital-za.segregation",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.capital-za.negative_balance_protection",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.NG.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.KE.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ZA.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MY.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.VN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.BR.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MX.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.CO.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   }
-  ],
-  "parked": []
- },
- {
-  "broker": "admirals",
-  "name": "Admirals",
-  "domains": [
-   "admiralmarkets.com",
-   "admirals.com"
-  ],
-  "served": [
-   "NG",
-   "KE",
-   "ZA",
-   "IN",
-   "ID",
-   "MY",
-   "VN",
-   "BR",
-   "MX",
-   "CO"
-  ],
-  "entities": [
-   "admirals-sc",
-   "admirals-za"
-  ],
-  "unrated": 8,
-  "pointsToVerdict": 15,
-  "value": 196,
-  "fields": [
-   {
-    "path": "offer.default.withdrawal_processing_hours",
-    "type": "number",
-    "unlocks": 40
-   },
-   {
-    "path": "offer.default.min_withdrawal_usd",
-    "type": "number",
-    "unlocks": 20
-   },
-   {
-    "path": "offer.default.deposit_bonus_lockin",
-    "type": "boolean",
-    "unlocks": 20
-   },
-   {
-    "path": "offer.by_country.NG.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.KE.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ZA.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.IN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ID.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MY.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.VN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.BR.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MX.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.CO.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.NG.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.KE.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ZA.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.IN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ID.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MY.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.VN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.BR.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MX.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.CO.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.admirals-za.segregation",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.admirals-za.negative_balance_protection",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.NG.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.KE.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ZA.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.IN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ID.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MY.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.VN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.BR.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MX.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.CO.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   }
-  ],
-  "parked": []
- },
- {
-  "broker": "fxtm",
-  "name": "FXTM",
-  "domains": [
-   "fxtm.com",
-   "forextime.com"
-  ],
-  "served": [
-   "NG",
-   "KE",
-   "ZA",
-   "IN",
-   "ID",
-   "MY",
-   "VN",
-   "BR",
-   "MX",
-   "CO"
-  ],
-  "entities": [
-   "exinity-mu",
-   "exinity-ke"
-  ],
-  "unrated": 8,
-  "pointsToVerdict": 17,
-  "value": 292,
-  "fields": [
-   {
-    "path": "offer.default.eurusd_allin_pips",
-    "type": "number",
-    "unlocks": 70
-   },
-   {
-    "path": "offer.default.withdrawal_fee",
-    "type": "boolean",
-    "unlocks": 40
-   },
-   {
-    "path": "offer.default.withdrawal_processing_hours",
-    "type": "number",
-    "unlocks": 40
-   },
-   {
-    "path": "offer.default.min_withdrawal_usd",
-    "type": "number",
-    "unlocks": 20
-   },
-   {
-    "path": "offer.default.deposit_bonus_lockin",
-    "type": "boolean",
-    "unlocks": 20
-   },
-   {
-    "path": "offer.by_country.ZA.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.IN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ID.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MY.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.VN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.BR.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MX.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.CO.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "entities.exinity-ke.compensation",
-    "type": "boolean",
-    "unlocks": 4
-   },
-   {
-    "path": "offer.by_country.KE.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ZA.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.IN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ID.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MY.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.VN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.BR.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MX.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.CO.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "entities.exinity-ke.negative_balance_protection",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.NG.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.KE.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ZA.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.IN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ID.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MY.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.VN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.BR.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MX.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.CO.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   }
-  ],
-  "parked": []
- },
- {
-  "broker": "fxpro",
-  "name": "FxPro",
-  "domains": [
-   "fxpro.com"
-  ],
-  "served": [
-   "NG",
-   "KE",
-   "ZA",
-   "IN",
-   "ID",
-   "MY",
-   "VN",
-   "BR",
-   "MX",
-   "CO"
-  ],
-  "entities": [
-   "fxpro-bs"
-  ],
-  "unrated": 9,
-  "pointsToVerdict": 18,
-  "value": 200,
-  "fields": [
-   {
-    "path": "offer.default.eurusd_allin_pips",
-    "type": "number",
-    "unlocks": 70
-   },
-   {
-    "path": "offer.default.min_withdrawal_usd",
-    "type": "number",
-    "unlocks": 20
-   },
-   {
-    "path": "offer.by_country.NG.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.KE.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ZA.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.IN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ID.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MY.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.VN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.BR.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MX.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.CO.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.NG.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.KE.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ZA.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.IN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.ID.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MY.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.VN.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.BR.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.MX.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.CO.local_currency_account",
-    "type": "boolean",
-    "unlocks": 3
-   },
-   {
-    "path": "offer.by_country.NG.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.KE.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ZA.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.IN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ID.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MY.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.VN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.BR.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MX.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.CO.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   }
-  ],
-  "parked": []
- },
- {
-  "broker": "deriv",
-  "name": "Deriv",
-  "domains": [
-   "deriv.com"
-  ],
-  "served": [
-   "NG",
-   "KE",
-   "ZA",
-   "IN",
-   "ID",
-   "VN",
-   "BR",
-   "MX",
-   "CO"
-  ],
-  "entities": [
-   "deriv-bvi"
-  ],
-  "unrated": 9,
-  "pointsToVerdict": 18,
-  "value": 153,
-  "fields": [
-   {
-    "path": "offer.default.eurusd_allin_pips",
-    "type": "number",
-    "unlocks": 63
-   },
-   {
-    "path": "offer.default.min_withdrawal_usd",
-    "type": "number",
-    "unlocks": 18
-   },
-   {
-    "path": "offer.by_country.NG.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.KE.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ZA.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.IN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.ID.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.VN.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.BR.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.MX.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.CO.local_methods",
-    "type": "array",
-    "unlocks": 6
-   },
-   {
-    "path": "offer.by_country.NG.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.KE.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ZA.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.IN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.ID.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.VN.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.BR.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.MX.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
-   },
-   {
-    "path": "offer.by_country.CO.accepts_local_id",
-    "type": "boolean",
-    "unlocks": 2
+    "unlocks": 2,
+    "movesCompleteness": true
    }
   ],
   "parked": []

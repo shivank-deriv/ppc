@@ -8,7 +8,7 @@ For each broker id you are given:
 
 1. Read its work order: the entry for that broker in `research/queue.json`. `fields` lists the open
    paths, most valuable first. `served` and `entities` say which countries and legal entities matter.
-2. Read `research/cache/<id>/digest.md`. Each section is one fetched page: its topic, URL, which
+2. Read `research/cache/<id>/digest.md` (it only contains pages that name a serving entity). Each section is one fetched page: its topic, URL, which
    serving entities the page names, and the lines that matter. If a section is cut or you need
    context, read or grep the full text file named in that section.
 3. Write `research/findings/<id>.json`:
@@ -21,6 +21,9 @@ For each broker id you are given:
   ],
   "unresolved": [
     {"path": "offer.default.withdrawal_processing_hours", "reason": "<short, specific: not on any fetched page | only the wrong entity's page states it | page gives a range per method, no single figure | ...>"}
+  ],
+  "fetch_next": [
+    {"url": "https://... copied from a `.links.txt` file next to a fetched page, never a guessed address", "topic": "payments|fees|accounts|legal|bonus", "why": "what it should answer"}
   ]
 }
 ```
@@ -47,5 +50,8 @@ Rules `apply.mjs` enforces, so follow them or the finding is rejected:
   what "done" means. An honest `unresolved` with a precise reason is a good result; a guessed value
   is a bad one.
 
-Reply with one line per broker: findings count, unresolved count, and the single most useful thing
-the next crawl should fetch that this one missed.
+`fetch_next` is how this run teaches the next one: list up to 5 pages on the broker's own site that
+would answer what stayed unresolved (the right entity's site, a payment table, a spec page). The
+next crawl fetches them first.
+
+Reply with one line per broker: findings count, unresolved count, fetch_next count.

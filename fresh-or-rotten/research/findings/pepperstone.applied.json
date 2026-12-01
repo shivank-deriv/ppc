@@ -1,0 +1,159 @@
+{
+  "findings": [],
+  "unresolved": [
+    {
+      "path": "offer.default.min_withdrawal_usd",
+      "reason": "not on any fetched en-af page: pricing page says only \"0 fees for deposits or withdrawals\" and its \"Deposits and withdrawals\" section is collapsed (content not captured); no minimum withdrawal amount stated"
+    },
+    {
+      "path": "entities.pepperstone-bs.compensation",
+      "reason": "not on any fetched en-af page: no compensation scheme or insurance is mentioned; the en-af pages also name only Pepperstone Markets Kenya Limited in their text, not Pepperstone Markets Limited"
+    },
+    {
+      "path": "offer.by_country.NG.local_methods",
+      "reason": "en-af home page shows funding methods only as logo labels (Mastercard, Googlepay, Applepay, Paypal, Bank transfer, MPESA, Visa) with no country attribution; MPESA is Kenyan and nothing local to NG is named; en-af funding-methods page returned 404"
+    },
+    {
+      "path": "offer.by_country.ZA.local_methods",
+      "reason": "en-af home page shows funding methods only as logo labels (Mastercard, Googlepay, Applepay, Paypal, Bank transfer, MPESA, Visa) with no country attribution; MPESA is Kenyan and nothing local to ZA is named; en-af funding-methods page returned 404"
+    },
+    {
+      "path": "offer.by_country.IN.local_methods",
+      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to IN; no en-af payments page was fetched (funding-methods 404)"
+    },
+    {
+      "path": "offer.by_country.ID.local_methods",
+      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to ID; no en-af payments page was fetched (funding-methods 404)"
+    },
+    {
+      "path": "offer.by_country.MY.local_methods",
+      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to MY; no en-af payments page was fetched (funding-methods 404)"
+    },
+    {
+      "path": "offer.by_country.VN.local_methods",
+      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to VN; no en-af payments page was fetched (funding-methods 404)"
+    },
+    {
+      "path": "offer.by_country.BR.local_methods",
+      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to BR; no en-af payments page was fetched (funding-methods 404)"
+    },
+    {
+      "path": "offer.by_country.MX.local_methods",
+      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to MX; no en-af payments page was fetched (funding-methods 404)"
+    },
+    {
+      "path": "offer.by_country.CO.local_methods",
+      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to CO; no en-af payments page was fetched (funding-methods 404)"
+    },
+    {
+      "path": "entities.pepperstone-ke.compensation",
+      "reason": "not on any fetched en-af page: no page naming Pepperstone Markets Kenya Limited mentions a compensation scheme or insurance; legal-documents page shows only a collapsed \"Kenya legal documentation\" dropdown"
+    },
+    {
+      "path": "offer.by_country.NG.local_currency_account",
+      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a NG local-currency account exists"
+    },
+    {
+      "path": "offer.by_country.KE.local_currency_account",
+      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a KE local-currency account exists"
+    },
+    {
+      "path": "offer.by_country.ZA.local_currency_account",
+      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a ZA local-currency account exists"
+    },
+    {
+      "path": "offer.by_country.IN.local_currency_account",
+      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a IN local-currency account exists"
+    },
+    {
+      "path": "offer.by_country.ID.local_currency_account",
+      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a ID local-currency account exists"
+    },
+    {
+      "path": "offer.by_country.MY.local_currency_account",
+      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a MY local-currency account exists"
+    },
+    {
+      "path": "offer.by_country.VN.local_currency_account",
+      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a VN local-currency account exists"
+    },
+    {
+      "path": "offer.by_country.BR.local_currency_account",
+      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a BR local-currency account exists"
+    },
+    {
+      "path": "offer.by_country.MX.local_currency_account",
+      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a MX local-currency account exists"
+    },
+    {
+      "path": "offer.by_country.CO.local_currency_account",
+      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a CO local-currency account exists"
+    },
+    {
+      "path": "entities.pepperstone-ke.negative_balance_protection",
+      "reason": "en-af pricing page lists the FAQ \"Is negative balance protection available?\" and cfd-trading lists \"Can I lose more money than I deposit?\" but both answers are collapsed and were not captured"
+    },
+    {
+      "path": "offer.by_country.NG.accepts_local_id",
+      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.KE.accepts_local_id",
+      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.ZA.accepts_local_id",
+      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.IN.accepts_local_id",
+      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.ID.accepts_local_id",
+      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.MY.accepts_local_id",
+      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.VN.accepts_local_id",
+      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.BR.accepts_local_id",
+      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.MX.accepts_local_id",
+      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.CO.accepts_local_id",
+      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+    }
+  ],
+  "fetch_next": [
+    {
+      "url": "https://pepperstone.com/en-af/ways-to-trade/pricing/",
+      "topic": "fees",
+      "why": "Already-fetched page whose collapsed sections were not captured: \"Non-trading fees > Deposits and withdrawals\" and FAQs \"Do you charge fees for deposits or withdrawals?\" and \"Is negative balance protection available?\" need expanding to answer min withdrawal and pepperstone-ke negative_balance_protection"
+    },
+    {
+      "url": "https://pepperstone.com/en-af/ways-to-trade/cfd-trading/",
+      "topic": "legal",
+      "why": "Already-fetched page: FAQ \"Can I lose more money than I deposit?\" is collapsed; its answer should settle pepperstone-ke negative_balance_protection"
+    },
+    {
+      "url": "https://pepperstone.com/en-af/legal-documents/",
+      "topic": "legal",
+      "why": "Already-fetched page: the \"Kenya legal documentation (Pepperstone Markets Kenya Limited)\" dropdown is collapsed; its document links (terms, PDS/RDN) should answer compensation and negative balance protection for pepperstone-ke"
+    },
+    {
+      "url": "https://pepperstone.com/en-af/",
+      "topic": "payments",
+      "why": "Already-fetched home page: \"FUNDING METHODS WE ACCEPT\" block shows only logos (incl. MPESA, Bank transfer) and nav has \"Help and support\"; link hrefs were not saved in the text, so the real funding/withdrawal/support URLs must be read from this page (guessed /en-af/trading/funding-methods and /withdrawals returned 404)"
+    }
+  ]
+}
