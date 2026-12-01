@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fresh or Rotten</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday money decision, plain-spoken like a friend who knows money, nothing extra
+   IDEA a traffic light you can read from across the room: one word, one colour, one reason
+   PICTURE the verdict itself, a full-width field of colour with the word huge
+   COLOUR white ground, near-black ink; green for Fresh, brick for Rotten, slate for too new
+   TYPE Inter Tight 800 for the word and titles + Inter
+   LAYOUT one column, one question per screen; on a phone the verdict fills the first screen */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1211);--ink:light-dark(#111416,#eef1ef);--mute:light-dark(#5a6266,#9fa8a4);--rule:light-dark(#e2e5e3,#29302d);--soft:light-dark(#f4f5f4,#181d1b);--fresh:#0b7a43;--rot:#a3301e;--early:#565f66;--ft:light-dark(#0b7a43,#52cb8c);--rt:light-dark(#a3301e,#f2775f);--et:light-dark(#565f66,#a3abb2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2{font-family:'Inter Tight',Inter,sans-serif;font-weight:800;letter-spacing:-.025em;line-height:1.05;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,64px)}
+h2{font-size:clamp(24px,3vw,30px)}
+p{margin:0 0 1em}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,20px)}
+.band{padding:clamp(36px,6vw,72px) 0}
+.mute{color:var(--mute)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1100px;margin:0 auto;padding:16px max(5vw,20px)}
+.logo{font:800 21px 'Inter Tight',sans-serif;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:8px;min-height:44px}
+.logo i{width:14px;height:14px;border-radius:50%;background:linear-gradient(90deg,var(--fresh) 50%,var(--rot) 50%)}
+header nav a{font-size:15px;font-weight:500;text-decoration:none;color:var(--mute);padding:10px 4px}
+header nav a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--ft);outline-offset:3px}
+.search{position:relative;margin:8px 0 10px}
+.search input{width:100%;font:500 clamp(20px,3vw,26px) Inter,sans-serif;padding:18px 22px;border-radius:16px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);min-height:68px}
+.where{font-size:16px;color:var(--mute);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.where select{font:600 16px Inter,sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--ink);padding:6px 2px;min-height:44px;cursor:pointer}
+.res{list-style:none;margin:8px 0 0;padding:0}
+.res a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 2px;border-bottom:1px solid var(--rule);text-decoration:none;font-size:19px;font-weight:500}
+.res a:hover span:first-child{text-decoration:underline}
+.vt{font:800 19px 'Inter Tight',sans-serif;white-space:nowrap}
+.vt-fresh,.vt-top{color:var(--ft)}.vt-rotten{color:var(--rt)}.vt-early{color:var(--et)}
+.res .none{padding:15px 2px;color:var(--mute)}
+.pickme{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:28px;padding:20px 22px;border-radius:16px;background:var(--soft);text-decoration:none;font-weight:600;font-size:18px}
+.pickme span{color:var(--mute);font-weight:400;font-size:15px;display:block}
+.demo{font-size:14px;color:var(--mute);margin-top:14px}
+.week{border-top:1px solid var(--rule)}
+.week p{margin:0;padding:12px 0;border-bottom:1px solid var(--rule)}
+.week a{font-weight:600}
+.verdict{color:#fff;padding:clamp(28px,5vw,56px) 0 clamp(36px,6vw,64px)}
+.v-fresh,.v-top{background:var(--fresh)}.v-rotten{background:var(--rot)}.v-early{background:var(--early)}
+.verdict a{color:#fff}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:15px;opacity:.85;margin-bottom:12px}
+.vname{font-size:clamp(20px,2.6vw,24px);font-weight:600;margin:0}
+.vname span{font-weight:400;opacity:.8}
+.vword{font:800 clamp(76px,17vw,176px)/.9 'Inter Tight',sans-serif;letter-spacing:-.05em;margin:.06em 0 .14em;animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+.v-early .vword{font-size:clamp(52px,10vw,112px);line-height:.95}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.vword{animation:none}}
+.vwhy{font-size:clamp(20px,2.6vw,25px);line-height:1.35;max-width:30em;margin-bottom:.6em}
+.vbadge{font-size:16px;opacity:.9}
+.vsay{font:800 clamp(24px,3vw,30px) 'Inter Tight',sans-serif;margin:18px 0 14px}
+.cta{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;max-width:520px;margin-top:22px;padding:18px 22px;border-radius:16px;border:0;background:#fff;color:#111416!important;font:700 19px Inter,sans-serif;text-align:left;text-decoration:none;cursor:pointer}
+.cta small{font-weight:400;font-size:15px;color:#4a5256}
+.fine{font-size:15px;opacity:.88;max-width:34em;margin:12px 0 0}
+.gonote{font-size:15px;background:#ffffff26;border-radius:10px;padding:10px 14px;max-width:520px;margin-top:12px}
+.heads{background:var(--soft);border-radius:14px;padding:14px 18px;margin-bottom:28px}
+.facts{list-style:none;margin:0 0 18px;padding:0;border-top:1px solid var(--rule)}
+.facts li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:2px 14px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.facts svg{width:30px;height:30px;grid-row:1/3}
+.facts b{font-weight:600}
+.facts span{color:var(--mute)}
+.loss{font-size:16px;color:var(--mute)}
+.big{font:800 clamp(30px,4vw,40px) 'Inter Tight',sans-serif;letter-spacing:-.02em;margin-bottom:.25em}
+.watch{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 0}
+.watch input{flex:1 1 14em;font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);min-height:50px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border-radius:12px;border:0;background:var(--ink);color:var(--bg);font:600 16px Inter,sans-serif;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+details{border-top:1px solid var(--rule);margin-top:36px}
+summary{cursor:pointer;font-weight:600;font-size:18px;padding:18px 0;min-height:44px}
+.ev{list-style:none;margin:0 0 22px;padding:0}
+.ev li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 12px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.ev svg{width:20px;height:20px;margin-top:2px;grid-row:1/3}
+.ev small{color:var(--mute);font-size:14px}
+.evh{font-weight:600;margin:18px 0 4px}
+.step{font-size:15px;color:var(--mute);display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
+.dots{display:flex;gap:6px}.dots i{width:28px;height:4px;border-radius:2px;background:var(--rule)}.dots i.on{background:var(--ink)}
+.opts{display:grid;gap:12px}
+.opt{display:block;width:100%;text-align:left;padding:20px 22px;border-radius:16px;border:2px solid var(--rule);background:var(--bg);color:var(--ink);font:600 20px Inter,sans-serif;cursor:pointer}
+.opt:hover{border-color:var(--ink)}
+.opt span{display:block;font-weight:400;font-size:15px;color:var(--mute);margin-top:4px}
+.opt.sel{border-color:var(--ink)}
+.linkb{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;min-height:44px}
+.alt2{margin-top:14px;font-size:16px}
+.rules{list-style:none;padding:0;margin:0 0 8px}
+.rules li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.plain{padding-left:1.2em}.plain li{margin-bottom:8px}
+footer{border-top:1px solid var(--rule);margin-top:24px;padding:28px 0;font-size:14px;color:var(--mute)}
+.lede{font-size:clamp(18px,2.2vw,21px);max-width:34em}
+.trust{font-size:15px;font-weight:600;margin:0 0 22px}
+.ticker{display:block;text-decoration:none;padding:14px 18px;border-radius:14px;margin-bottom:34px;font-size:16px;line-height:1.45;color:#fff;background:var(--early)}
+.vtk-rotten{background:var(--rot)}.vtk-fresh,.vtk-top{background:var(--fresh)}
+.ticker:hover{text-decoration:underline}
+.label{font:600 16px Inter,sans-serif;letter-spacing:0;color:var(--mute);margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.label select{font:600 16px Inter,sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--ink);padding:6px 2px;min-height:44px;cursor:pointer}
+@media(max-width:600px){body{font-size:16px}.pickme{flex-direction:column;align-items:flex-start}}
+</style></head><body>
+<header><a class="logo" href="#home"><i aria-hidden="true"></i>Fresh or Rotten</a><nav><a href="#how">How we decide</a></nav></header>
+<main id="main"></main>
+<footer><div class="wrap"><p>Trading with borrowed money, such as CFDs, carries a high risk of losing money, and most people who do it lose. Nothing here is personal financial advice.</p><p>Demo prototype: every broker, licence and rating on this site is invented.</p></div></footer>
+<script>
+{
+const C={KE:{n:'Kenya',pay:['M-Pesa','Bank transfer','Card'],loc:['M-Pesa','Bank transfer'],med:4.2},NG:{n:'Nigeria',pay:['Bank transfer','OPay','Card'],loc:['Bank transfer','OPay'],med:5.1},ZA:{n:'South Africa',pay:['Instant EFT','Bank transfer','Card'],loc:['Instant EFT','Bank transfer'],med:3.6}};
+const G={cfd:'Forex and CFDs',invest:'Long-term investing',crypto:'Crypto'};
+const FN={s:'Safety',m:'Money out',c:'True cost',h:'Honesty',l:'Local fit',x:'Help when it breaks'};
+const SRC={s:'Regulator register snapshot',m:'Verified trader reports and broker terms',c:'Fee page and live price snapshot',h:'Broker site and ad library sample',l:'Broker payments and support pages',x:'Scripted support test'};
+const CK=[
+['s1','s',"The company that would hold your money is on the regulator's public register"],['s2','s','Licence number and company name match on the register'],['s3','s','The company has operated for 5 years or more'],['s4','s','No active regulator warning or clone-firm notice'],['s5','s','Terms say client money is kept separate from company money'],['s6','s','Your balance cannot go below zero'],['s7','s','Says whether a compensation scheme covers you'],['s8','s','Audited accounts published in the last 2 years'],['s9','s','The sign-up page names the company you are signing with'],['s10','s','Has not moved your country to a different company in 12 months'],
+['m1','m','Withdrawals to a local method arrive within the time the broker states'],['m2','m','No fee on the cheapest local way to withdraw'],['m3','m','No new document checks at withdrawal once your account is verified'],['m4','m','Fewer than 3% of verified withdrawals failed in the last 90 days'],['m5','m','The median verified withdrawal takes 2 days or less'],['m6','m','You can withdraw any amount over USD 20'],['m7','m','No inactivity fee in your first 12 months'],['m8','m','Publishes how to close your account and get your balance back'],['m9','m','Withdrawal limits are shown before you deposit'],
+['c1','c','A typical first month costs no more than the country median'],['c2','c','Spreads or commissions are published for each product'],['c3','c','Overnight charges are published'],['c4','c','Currency conversion markup is disclosed'],['c5','c','No fee to deposit with a local method'],['c6','c','Live prices match the costs the broker publishes'],['c7','c','No monthly account or platform fee'],['c8','c','Shows what a first month would cost before you sign up'],
+['h1','h','Publishes the share of its clients who lose money'],['h2','h','No deposit bonus that locks your withdrawals'],['h3','h','Starting leverage is not set to the maximum'],['h4','h','Its ads carry a risk warning'],['h5','h','Never promises guaranteed returns'],['h6','h','No reports of pressure calls or "account manager" offers'],['h7','h','Does not reward people for ratings'],['h8','h','Shows a plain risk warning before your first deposit'],
+['l1','l','You can hold your account in local currency'],['l2','l','Minimum first deposit is USD 50 or less'],['l3','l','You can deposit with a local payment method'],['l4','l','You can withdraw to a local payment method'],['l5','l','Support speaks a local language'],['l6','l','Support is open during local daytime hours'],
+['x1','x','Has a named complaints route with a response time'],['x2','x','Support answered our test question within 24 hours'],['x3','x','Names an outside body you can take a dispute to'],['x4','x','You can reach a person before depositing']];
+const TR={nolicence:['No licence we can verify for the company serving this country','s1'],warning:['A regulator has an active warning against this company','s4'],withdrawfail:['More than 10% of verified withdrawals failed in 90 days','m4'],guarantee:['Advertises guaranteed returns','h5'],bonuslock:['Offers a deposit bonus that locks withdrawals','h2'],noseg:['Does not say client money is kept separate','s5']};
+const PROT=new Set(['s1','s2','s3','s4','s5','s9','m1','m4','m5','c1','l2','l3','l4','h1','h2','h3','h5']);
+const O=[
+{id:'kestrel-ke',b:'Kestrel Markets',c:'KE',g:['cfd','invest'],ent:'Kestrel Markets (Kenya) Ltd',reg:"Kenya's Capital Markets Authority",lic:'DEMO-KE-0112',q:89,tr:[],ty:84,tn:212,wd:[188,2,1],cost:3.1,min:10,m:['M-Pesa','Bank transfer','Card'],aff:1,loss:71,since:2013,h:[['2026-03-02','fresh','First rated'],['2026-07-14','top','Passed 80% with more than 50 verified ratings']]},
+{id:'mvua-ke',b:'Mvua Trade',c:'KE',g:['cfd'],ent:'Mvua Trade Ltd',reg:"Kenya's Capital Markets Authority",lic:'DEMO-KE-0347',q:76,tr:[],ty:77,tn:64,wd:[52,1,1],cost:3.8,min:5,m:['M-Pesa','Bank transfer'],aff:0,loss:74,since:2019,h:[['2026-09-10','early','First listed'],['2026-11-26','fresh','Enough checks verified to judge']]},
+{id:'harbour-ke',b:'Harbourline FX',c:'KE',g:['cfd'],ent:'Harbourline Global Ltd',reg:'the Seychelles Financial Services Authority',lic:'DEMO-SC-2291',q:65,tr:[],ty:58,tn:41,wd:[37,1,3],cost:4.6,min:50,m:['Card','Bank transfer'],aff:1,loss:76,since:2016,note:'Harbourline also runs a UK-regulated company, but it does not accept clients in Kenya. This page rates the company you would actually sign with.',h:[['2026-04-20','fresh','First rated']]},
+{id:'tidewater-ke',b:'Tidewater Brokers',c:'KE',g:['cfd'],ent:'Tidewater Brokers Ltd',reg:"Kenya's Capital Markets Authority",lic:'DEMO-KE-0190',q:63,tr:[],ty:55,tn:38,wd:[31,0,2],cost:4.1,min:50,m:['Bank transfer','Card'],aff:1,loss:77,since:2015,h:[['2026-03-02','fresh','First rated'],['2026-08-19','rotten','Fell to 57% after fee checks failed'],['2026-10-05','fresh','Published its overnight charges; back above 60%']]},
+{id:'apex-ke',b:'Apex Velocity',c:'KE',g:['cfd'],ent:'Apex Velocity Ltd',reg:"Kenya's Capital Markets Authority",lic:'DEMO-KE-0288',q:63,tr:['withdrawfail','bonuslock'],trd:'2026-11-27',ty:38,tn:73,wd:[84,14,7],cost:5.5,min:100,m:['M-Pesa','Bank transfer','Card'],aff:1,loss:79,since:2017,h:[['2026-02-11','fresh','First rated'],['2026-11-27','rotten','Verified withdrawal failures passed 10% over 90 days']]},
+{id:'orbit-ke',b:'Orbit Capital',c:'KE',g:['cfd','crypto'],ent:'Orbit Capital Group LLC',reg:'no regulator found',lic:'none',q:41,tr:['nolicence','withdrawfail','bonuslock'],trd:'2026-05-03',ty:31,tn:88,wd:[61,9,6],cost:7.9,min:250,m:['Card'],aff:0,loss:0,since:2022,h:[['2026-05-03','rotten','No licence on any register for the company serving Kenya']]},
+{id:'zenith-ke',b:'Zenith Prime',c:'KE',g:['cfd'],ent:'Zenith Prime Markets Ltd',reg:'no regulator found',lic:'none',q:38,tr:['nolicence','warning','withdrawfail','guarantee'],trd:'2026-10-02',ty:22,tn:47,wd:[33,8,9],cost:6.4,min:100,m:['M-Pesa','Card'],aff:0,loss:0,since:2024,h:[['2026-10-02','rotten','Regulator clone-firm warning published']]},
+{id:'lumen-ke',b:'Lumen Trade',c:'KE',g:['cfd'],ent:'Lumen Trade (EA) Ltd',reg:"Kenya's Capital Markets Authority",lic:'DEMO-KE-0412',q:70,u:.64,tr:[],ty:0,tn:9,wd:[4,0,2],cost:3.9,min:20,m:['M-Pesa','Card'],aff:0,loss:73,since:2025,h:[['2026-11-12','early','First listed']]},
+{id:'baobab-ke',b:'Baobab Invest',c:'KE',g:['invest'],ent:'Baobab Securities Ltd',reg:"Kenya's Capital Markets Authority",lic:'DEMO-KE-0058',q:86,u:0,tr:[],ty:81,tn:96,wd:[70,0,2],cost:1.4,min:20,m:['M-Pesa','Bank transfer'],aff:1,since:2011,h:[['2026-03-02','fresh','First rated'],['2026-06-30','top','Passed 80% with more than 50 verified ratings']]},
+{id:'coinlane-ke',b:'Coinlane',c:'KE',g:['crypto'],ent:'Coinlane Africa Ltd',reg:"the Capital Markets Authority's crypto sandbox",lic:'DEMO-KE-S014',q:71,tr:[],ty:69,tn:140,wd:[120,3,1],cost:2.9,min:1,m:['M-Pesa','Card'],aff:1,since:2020,h:[['2026-05-18','fresh','First rated']]},
+{id:'kestrel-ng',b:'Kestrel Markets',c:'NG',g:['cfd'],ent:'Kestrel Markets International Ltd',reg:'the Mauritius Financial Services Commission',lic:'DEMO-MU-7781',q:68,tr:[],ty:63,tn:57,wd:[49,1,2],cost:5.0,min:10,m:['Bank transfer','Card'],aff:1,loss:71,since:2013,note:"Nigerian clients sign with Kestrel's Mauritius company, not its Kenyan one, so this verdict differs from the Kenya page.",h:[['2026-04-02','fresh','First rated']]},
+{id:'stockhouse-ng',b:'Stockhouse NG',c:'NG',g:['invest'],ent:'Stockhouse Securities Ltd',reg:'SEC Nigeria',lic:'DEMO-NG-1182',q:84,u:0,tr:[],ty:78,tn:59,wd:[44,0,2],cost:2.2,min:15,m:['Bank transfer','OPay'],aff:1,since:2009,h:[['2026-04-02','fresh','First rated'],['2026-09-22','top','Passed 80% with more than 50 verified ratings']]},
+{id:'tidewater-ng',b:'Tidewater Brokers',c:'NG',g:['cfd'],ent:'Tidewater Brokers Ltd',reg:'SEC Nigeria',lic:'DEMO-NG-0921',q:63,tr:[],ty:57,tn:33,wd:[26,0,2],cost:4.9,min:50,m:['Bank transfer','Card'],aff:1,loss:77,since:2015,h:[['2026-06-08','fresh','First rated']]},
+{id:'northwind-ng',b:'Northwind CFD',c:'NG',g:['cfd'],ent:'Northwind Trading Ltd',reg:'SEC Nigeria',lic:'DEMO-NG-1307',q:54,tr:[],ty:44,tn:52,wd:[40,1,3],cost:6.3,min:100,m:['Bank transfer','Card'],aff:0,loss:82,since:2018,h:[['2026-06-08','fresh','First rated at 62%'],['2026-11-25','rotten','Fell below 60% after price and support checks failed']]},
+{id:'orbit-ng',b:'Orbit Capital',c:'NG',g:['cfd','crypto'],ent:'Orbit Capital Group LLC',reg:'no regulator found',lic:'none',q:40,tr:['nolicence','withdrawfail','bonuslock'],trd:'2026-05-03',ty:28,tn:102,wd:[77,12,6],cost:8.2,min:250,m:['Card','Bank transfer'],aff:0,loss:0,since:2022,h:[['2026-05-03','rotten','No licence on any register for the company serving Nigeria']]},
+{id:'zenith-ng',b:'Zenith Prime',c:'NG',g:['cfd'],ent:'Zenith Prime Markets Ltd',reg:'no regulator found',lic:'none',q:35,tr:['nolicence','warning','withdrawfail','guarantee'],trd:'2026-10-02',ty:19,tn:31,wd:[22,5,10],cost:7.1,min:100,m:['Bank transfer','Card'],aff:0,loss:0,since:2024,h:[['2026-10-02','rotten','Regulator investor alert published']]},
+{id:'coinlane-ng',b:'Coinlane',c:'NG',g:['crypto'],ent:'Coinlane West Africa Ltd',reg:'SEC Nigeria',lic:'DEMO-NG-DA07',q:72,u:.66,tr:[],ty:0,tn:12,wd:[6,0,1],cost:3.2,min:1,m:['Bank transfer','OPay'],aff:0,since:2026,h:[['2026-11-03','early','First listed']]},
+{id:'kestrel-za',b:'Kestrel Markets',c:'ZA',g:['cfd','invest'],ent:'Kestrel Markets SA (Pty) Ltd',reg:"South Africa's FSCA",lic:'DEMO-ZA-4410',q:88,u:0,tr:[],ty:80,tn:133,wd:[121,1,1],cost:2.9,min:10,m:['Instant EFT','Bank transfer','Card'],aff:1,loss:71,since:2013,h:[['2026-03-02','fresh','First rated'],['2026-07-14','top','Passed 80% with more than 50 verified ratings']]},
+{id:'savanna-za',b:'Savanna Shares',c:'ZA',g:['invest'],ent:'Savanna Shares (Pty) Ltd',reg:"South Africa's FSCA",lic:'DEMO-ZA-2203',q:91,u:0,tr:[],ty:86,tn:170,wd:[150,0,1],cost:1.1,min:1,m:['Instant EFT','Bank transfer'],aff:0,since:2008,h:[['2026-03-02','top','First rated']]},
+{id:'harbour-za',b:'Harbourline FX',c:'ZA',g:['cfd'],ent:'Harbourline SA (Pty) Ltd',reg:"South Africa's FSCA",lic:'DEMO-ZA-5120',q:78,tr:[],ty:52,tn:66,wd:[58,1,2],cost:3.4,min:50,m:['Instant EFT','Card'],aff:1,loss:76,since:2016,h:[['2026-04-20','fresh','First rated']]},
+{id:'apex-za',b:'Apex Velocity',c:'ZA',g:['cfd'],ent:'Apex Velocity SA (Pty) Ltd',reg:"South Africa's FSCA",lic:'DEMO-ZA-6031',q:58,tr:['bonuslock'],trd:'2026-08-04',ty:41,tn:48,wd:[39,2,3],cost:4.8,min:100,m:['Instant EFT','Card'],aff:0,loss:79,since:2017,h:[['2026-02-11','fresh','First rated'],['2026-08-04','rotten','Found a deposit bonus that locks withdrawals behind trading volume']]},
+{id:'northwind-za',b:'Northwind CFD',c:'ZA',g:['cfd'],ent:'Northwind Trading SA (Pty) Ltd',reg:"South Africa's FSCA",lic:'DEMO-ZA-7718',q:52,tr:[],ty:40,tn:35,wd:[29,1,3],cost:5.2,min:100,m:['Card','Bank transfer'],aff:0,loss:82,since:2018,h:[['2026-05-11','rotten','First rated at 52%']]},
+{id:'coinlane-za',b:'Coinlane',c:'ZA',g:['crypto'],ent:'Coinlane SA (Pty) Ltd',reg:"South Africa's FSCA",lic:'DEMO-ZA-CASP31',q:74,tr:[],ty:71,tn:88,wd:[80,1,1],cost:2.4,min:1,m:['Instant EFT','Card'],aff:1,since:2020,h:[['2026-05-18','fresh','First rated']]},
+{id:'lumen-za',b:'Lumen Trade',c:'ZA',g:['cfd'],ent:'Lumen Trade SA (Pty) Ltd',reg:"South Africa's FSCA",lic:'DEMO-ZA-8840',q:70,u:.66,tr:[],ty:0,tn:6,wd:[3,0,2],cost:3.5,min:20,m:['Instant EFT','Card'],aff:0,loss:73,since:2025,h:[['2026-11-20','early','First listed']]}];
+const rng=seed=>{let s=7;for(const ch of seed)s=(s*31+ch.charCodeAt(0))%2147483647;return()=>(s=s*16807%2147483647)/2147483647};
+const isF=v=>v==='top'||v==='fresh';
+function build(o){
+  const r=rng(o.id),lev=o.g.includes('cfd'),res={};
+  CK.forEach(([id,f])=>{const sh=f==='s'?30:90;let st='p';if(!lev&&(id==='h1'||id==='h3'))st='n';else if(r()<(o.u??.02))st='u';res[id]={st,sh,age:Math.floor(r()*sh*.85)}});
+  const fx=[];o.tr.forEach(t=>fx.push(TR[t][1]));
+  if(o.tr.includes('nolicence'))fx.push('s2','s9');if(o.tr.includes('bonuslock'))fx.push('h3');
+  const wr=o.wd[1]/o.wd[0];if(wr>=.03)fx.push('m4');if(o.wd[2]>2)fx.push('m1','m5');
+  if(o.cost>C[o.c].med)fx.push('c1');if(o.min>50)fx.push('l2');
+  if(!o.m.some(x=>C[o.c].loc.includes(x)))fx.push('l3','l4');
+  if(lev&&!o.loss)fx.push('h1');if(o.since>2021)fx.push('s3');
+  fx.forEach(id=>{if(res[id].st!=='n')res[id].st='f'});
+  const live=id=>res[id].st==='p'||res[id].st==='f';
+  const cand=CK.map(c=>c[0]).filter(i=>live(i)&&!PROT.has(i));
+  for(let k=Math.floor(r()*2.4);k>0&&cand.length;k--){const i=cand.splice(Math.floor(r()*cand.length),1)[0];res[i].age=res[i].sh+5+Math.floor(r()*30)}
+  const ids=CK.map(c=>c[0]).filter(i=>live(i)&&res[i].age<=res[i].sh);
+  const pool=ids.filter(i=>res[i].st==='p'&&!PROT.has(i));
+  for(let i=pool.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
+  let ps=ids.filter(i=>res[i].st==='p').length;
+  while(pool.length&&ps/ids.length*100>o.q+.5){res[pool.pop()].st='f';ps--}
+  const ev=ids.length,pct=Math.round(ps/ev*100);
+  const v=o.tr.length?'rotten':ev<25?'early':pct<60?'rotten':(pct>=80&&ev>=40&&o.tn>=50&&o.ty>=70)?'top':'fresh';
+  return {res,ev,ps,pct,v,stale:CK.filter(([i])=>live(i)&&res[i].age>res[i].sh).length};
+}
+const X={};O.forEach(o=>X[o.id]=build(o));
+
+const MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fd=d=>{const [y,m,dd]=d.split('-');return `${+dd} ${MO[m-1]} ${y}`};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pl=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const local=o=>o.m.some(x=>C[o.c].loc.includes(x));
+const srt=(a,b)=>X[b.id].pct-X[a.id].pct||b.ty-a.ty;
+const WORD={top:'Fresh',fresh:'Fresh',rotten:'Rotten',early:'Too new to judge'};
+const ORDER=['nolicence','warning','withdrawfail','bonuslock','guarantee','noseg'];
+const TP={nolicence:(c)=>`No licence in ${c}. If something goes wrong, there's nobody here you can complain to.`,warning:()=>'A financial regulator has publicly warned people about this company. That never happens by accident.',withdrawfail:(c,o)=>`${o.wd[1]} of the last ${o.wd[0]} people who asked for their money back didn't get it.`,bonuslock:()=>"That \"free\" sign-up bonus locks your own money until you trade a lot. That's the catch.",guarantee:()=>"It promises guaranteed returns. That's the oldest lie in money.",noseg:()=>"It won't say your money is kept apart from its own."};
+const TPS={nolicence:'No licence where you live',warning:'A regulator has warned the public about it',withdrawfail:"More than 1 in 10 people couldn't get their money out",bonuslock:'A bonus that locks your money',guarantee:'It promises guaranteed returns',noseg:"It won't say your money is kept apart from its own"};
+const mark=ok=>ok===true?'<svg viewBox="0 0 30 30" aria-label="Yes"><circle cx="15" cy="15" r="14" fill="var(--ft)"/><path d="M9 15.5l4 4 8-9" fill="none" stroke="var(--bg)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>':ok===false?'<svg viewBox="0 0 30 30" aria-label="No"><circle cx="15" cy="15" r="14" fill="var(--rt)"/><path d="M10.5 10.5l9 9M19.5 10.5l-9 9" stroke="var(--bg)" stroke-width="3" stroke-linecap="round"/></svg>':'<svg viewBox="0 0 30 30" aria-label="Not known yet"><circle cx="15" cy="15" r="13" fill="none" stroke="var(--et)" stroke-width="2"/><path d="M10 15h10" stroke="var(--et)" stroke-width="3" stroke-linecap="round"/></svg>';
+const got=o=>o.wd[0]-o.wd[1];
+const usd=n=>'USD '+n.toFixed(2);
+
+function facts(o){
+  const x=X[o.id],c=C[o.c],wr=o.wd[1]/o.wd[0],lic=x.res.s1.st==='p',wok=o.wd[0]<10?null:wr<.03&&o.wd[2]<=2;
+  return [
+   {ok:wok,q:'Can I get my money out?',a:o.wd[0]<10?`Too early to say. Only ${o.wd[0]} ${o.wd[0]===1?'person has':'people have'} reported a withdrawal so far.`:wok?`Yes. ${got(o)} of ${o.wd[0]} people did, usually within ${pl(o.wd[2],'day')}.`:wr>=.03?`Not reliably. ${o.wd[1]} of ${o.wd[0]} people didn't get it back.`:`Yes, but slowly. The typical wait is ${pl(o.wd[2],'day')}.`},
+   {ok:lic,q:'Is anyone watching them?',a:lic?`Yes. ${cap(o.reg)} licenses the company you'd sign with.`:`No. We found no licence for the company that would hold your money in ${c.n}.`},
+   {ok:o.cost<=c.med,q:'How much will they take?',a:`About ${usd(o.cost)} a month on a USD 100 account. Most brokers in ${c.n} take about ${usd(c.med)}.`}];
+}
+function reason(o){
+  const x=X[o.id],c=C[o.c];
+  if(x.v==='early')return `We could only check ${x.ev} of 45 things. New isn't bad. It's just unproven, so let someone else go first.`;
+  if(o.tr.length)return TP[ORDER.find(k=>o.tr.includes(k))](c.n,o);
+  const f=facts(o),wr=o.wd[1]/o.wd[0];
+  if(x.v==='rotten'){const b=[];if(f[0].ok===false)b.push(wr>=.03?'withdrawals fail too often':'withdrawals are slow');if(f[2].ok===false)b.push('it costs more than most');return `It fails ${x.ev-x.ps} of the ${x.ev} things we check.${b.length?' '+cap(b.join(' and '))+'.':''}`}
+  const g=[],b=[];
+  if(f[0].ok===true)g.push(`${got(o)} of ${o.wd[0]} people got their money out.`);else if(f[0].ok===false)b.push(wr>=.03?`${o.wd[1]} of ${o.wd[0]} withdrawals failed`:`withdrawals take about ${pl(o.wd[2],'day')}`);
+  g.push(`It's licensed by ${o.reg}.`);
+  if(f[2].ok)g.push(`And it costs less than most: about ${usd(o.cost)} a month.`);else b.push(`it costs more than most, about ${usd(o.cost)} a month`);
+  return g.join(' ')+(b.length?` But ${b.join(', and ')}.`:'');
+}
+const altFor=o=>O.filter(p=>p.c===o.c&&p.id!==o.id&&(X[p.id].v==='top'||X[p.id].v==='fresh')&&p.g.some(g=>o.g.includes(g))).sort(srt)[0];
+const changes=()=>O.flatMap(o=>o.h.map((e,i)=>({o,d:e[0],to:e[1],from:i?o.h[i-1][1]:null,why:e[2]}))).sort((a,b)=>b.d.localeCompare(a.d));
+const punch=e=>{const o=e.o;if(e.to==='rotten'&&o.tr.includes('withdrawfail'))return `${o.wd[1]} people couldn't get their money out.`;if(e.to==='rotten'&&o.tr.includes('bonuslock'))return 'Its bonus locks your money.';if(e.to==='rotten')return `${e.why}.`;if(e.to==='fresh'||e.to==='top')return `${got(o)} of ${o.wd[0]} people got their money out.`;return `${e.why}.`};
+
+let cc='KE',Q='';const P={step:0,g:null,d:null,p:null};
+try{const s=localStorage.getItem('for-country');if(C[s])cc=s}catch(e){}
+const save=()=>{try{localStorage.setItem('for-country',cc)}catch(e){}};
+const main=document.getElementById('main');
+
+function rows(list){return list.map(o=>`<li><a href="#b-${o.id}"><span>${o.b}</span><span class="vt vt-${X[o.id].v}">${WORD[X[o.id].v]}</span></a></li>`).join('')}
+function results(){
+  const here=O.filter(o=>o.c===cc),q=Q.trim().toLowerCase();
+  if(!q)return rows(here.slice().sort((a,b)=>a.b.localeCompare(b.b)));
+  const hit=here.filter(o=>o.b.toLowerCase().includes(q));
+  if(hit.length)return rows(hit);
+  const el=O.find(o=>o.b.toLowerCase().includes(q));
+  return `<li class="none">We haven't checked "${esc(Q.trim())}" in ${C[cc].n} yet${el?`. <a href="#b-${el.id}">See ${el.b} in ${C[el.c].n}</a>`:''}. Careful: not checked doesn't mean safe.</li>`;
+}
+function pHome(){
+  const c=C[cc],e=changes().find(z=>z.o.c===cc&&z.from);
+  return `<section class="band"><div class="wrap">
+<h1>Will you get your money back out?</h1>
+<p class="lede">Type your broker's name. We'll tell you if it's Fresh or Rotten, and why.</p>
+<form id="sf" class="search" role="search"><label class="sr" for="q">Broker name</label><input id="q" placeholder="Your broker's name" autocomplete="off" value="${esc(Q)}"></form>
+<p class="trust">Free. No sign-up. Rotten brokers can't pay us, ever.</p>
+${e?`<a class="ticker vtk-${e.to}" href="#b-${e.o.id}"><b>${fd(e.d).replace(/ \d{4}$/,'')}:</b> ${e.o.b} went ${WORD[e.to]}. ${punch(e)}</a>`:''}
+<h2 class="label">Every broker we check in <label class="sr" for="cs">Country</label><select id="cs">${Object.entries(C).map(([k,v])=>`<option value="${k}"${k===cc?' selected':''}>${v.n}</option>`).join('')}</select></h2>
+<ul id="sr" class="res" aria-live="polite">${results()}</ul>
+<p class="demo">Demo: every broker here is invented.</p>
+<a class="pickme" href="#pick" data-reset><div>Don't have a broker yet?<span>Answer 3 questions. Get 1 name.</span></div><span aria-hidden="true">Start</span></a>
+</div></section>`;
+}
+function pBroker(o){
+  const x=X[o.id],c=C[o.c],f=facts(o),alt=altFor(o),lev=o.g.includes('cfd'),fresh=x.v==='top'||x.v==='fresh';
+  let act;
+  if(fresh)act=`<button class="cta" type="button" data-go>Go to ${o.b}<small>Tip: deposit a little, then withdraw some. If that works, add more.</small></button><p class="gonote" hidden>Demo only: this broker is invented, so there's nowhere to send you.</p><p class="fine">You'll sign with ${o.ent}. ${o.aff?`${o.b} pays us a one-time fee if you sign up. That can't buy the verdict: Rotten brokers can't pay us at all.`:`${o.b} pays us nothing. It gets this button because it's Fresh.`}</p>`;
+  else act=`${x.v==='rotten'?`<p class="vsay">Don't send them your money.</p>`:''}${alt?`<a class="cta" href="#b-${alt.id}">Try ${alt.b} instead<small>Fresh in ${c.n}. ${got(alt)} of ${alt.wd[0]} people got their money out.</small></a>`:`<p class="fine">Nothing Fresh does this in ${c.n} right now. Waiting costs you nothing.</p>`}<p class="fine">We never link to a broker that isn't Fresh. We make nothing from this page.</p>`;
+  const yes=Math.round(o.ty/10),ids=CK.map(k=>k[0]),cnt=i=>x.res[i].age<=x.res[i].sh&&(x.res[i].st==='p'||x.res[i].st==='f');
+  const fl=ids.filter(i=>cnt(i)&&x.res[i].st==='f'),pa=ids.filter(i=>cnt(i)&&x.res[i].st==='p'),nc=ids.filter(i=>!cnt(i)&&x.res[i].st!=='n');
+  const li=(i,ok,why)=>{const [,fm,t]=CK.find(k=>k[0]===i),r=x.res[i];return `<li>${mark(ok)}<span>${t}</span><small>${why||`${SRC[fm]}, checked ${r.age<2?(r.age?'yesterday':'today'):r.age+' days ago'}`}</small></li>`};
+  const wr=o.wd[1]/o.wd[0];
+  const love=wr<.03&&o.wd[2]<=2?'fast withdrawals':o.cost<=c.med?'low costs':local(o)?'easy local deposits':'helpful support';
+  const bug=o.tr.includes('bonuslock')?'being pushed to deposit more':wr>=.03||o.wd[2]>2?'slow withdrawals':o.cost>c.med?'fees higher than promised':'slow support';
+  return `<section class="verdict v-${x.v}"><div class="wrap">
+<a class="back" href="#home">Check another broker</a>
+<p class="vname">${o.b} <span>in ${c.n}</span></p>
+<h1 class="vword">${WORD[x.v]}</h1>
+<p class="vwhy">${reason(o)}</p>${x.v==='top'?`<p class="vbadge">One of the best we check in ${c.n}.</p>`:''}
+${act}</div></section>
+<section class="band"><div class="wrap">
+${o.note?`<p class="heads"><b>Heads up:</b> ${o.note}</p>`:''}
+<h2>The 3 questions that decide it</h2>
+<ul class="facts">${f.map(z=>`<li>${mark(z.ok)}<b>${z.q}</b><span>${z.a}</span></li>`).join('')}</ul>
+<p class="mute">Pay in and out with ${o.m.join(', ')}.${lev&&o.loss?` Their own numbers: ${o.loss} in 100 people who trade CFDs here lose money.`:''}</p>
+<h2 style="margin-top:40px">What real customers say</h2>
+${o.tn>=30?`<p class="big">${yes} in 10 would tell a friend to use it.</p><p class="mute">${o.tn} people proved they have an account. What they love: ${love}. What bugs them: ${bug}.${fresh&&x.pct-o.ty>=20?` <b style="color:var(--ink)">Heads up: customers like it less than our checks do. Read that complaint twice.</b>`:''}</p>`:`<p class="mute">Only ${pl(o.tn,'customer')} so far. We'll show this once 30 have proved they have an account.</p>`}
+<h2 style="margin-top:40px">${fresh?'Email me if this goes Rotten':'Email me if this changes'}</h2>
+<form class="watch" id="wf"><label class="sr" for="we">Email</label><input id="we" type="email" required placeholder="Your email"><button class="btn">Watch it</button></form>
+<p id="wm" class="mute" hidden style="margin-top:10px">Saved for this demo only. No email will be sent.</p>
+<details><summary>See all ${x.ev} checks, with receipts</summary>
+${fl.length?`<p class="evh">Failed (${fl.length})</p><ul class="ev">${fl.map(i=>li(i,false)).join('')}</ul>`:''}
+<p class="evh">Passed (${pa.length})</p><ul class="ev">${pa.map(i=>li(i,true)).join('')}</ul>
+${nc.length?`<p class="evh">Not counted (${nc.length})</p><ul class="ev">${nc.map(i=>li(i,null,x.res[i].st==='u'?"We couldn't verify this, so it doesn't count either way":'Our evidence is too old, so it no longer counts')).join('')}</ul>`:''}
+<p class="evh">Verdict history</p><ul class="ev">${o.h.slice().reverse().map(e=>`<li><span></span><span>${WORD[e[1]]}: ${e[2]}</span><small>${fd(e[0])}</small></li>`).join('')}</ul>
+</details></div></section>`;
+}
+const GO=[['invest','Grow my money over years','Shares and funds you buy and keep.'],['cfd','Trade currencies and CFDs','Short-term bets with borrowed money. Most people who try this lose. Seriously.'],['crypto','Buy crypto','Bitcoin and other coins.']];
+const DEP=[['Less than USD 50',49,'under USD 50'],['USD 50 to 250',250,'of USD 50 to 250'],['USD 250 to 1,000',1000,'of USD 250 to 1,000'],['More than USD 1,000',1e9,'over USD 1,000']];
+function pickResult(){
+  const c=C[cc],gl={invest:'investing',cfd:'CFD',crypto:'crypto'}[P.g],pay=c.pay[P.p],dp=DEP[P.d];
+  const all=O.filter(o=>o.c===cc&&o.g.includes(P.g)),fr=all.filter(o=>X[o.id].v==='top'||X[o.id].v==='fresh');
+  const ok=fr.filter(o=>o.min<=dp[1]).sort(srt),wp=ok.filter(o=>o.m.includes(pay));
+  const again='<p style="margin-top:22px"><button class="linkb" type="button" data-reset style="color:#fff">Start over</button></p>';
+  if(!ok.length){
+    const msg=!fr.length?`${all.length===2?`Neither of the two ${gl} providers`:`None of the ${pl(all.length,gl+' provider')}`} we check in ${c.n} is Fresh right now.`:`Every Fresh ${gl} broker in ${c.n} needs at least USD ${Math.min(...fr.map(o=>o.min))} to start.`;
+    return `<section class="verdict v-early"><div class="wrap"><p class="vname">Our honest answer</p><h1 class="vword" style="font-size:clamp(52px,10vw,112px)">None of them</h1><p class="vwhy">${msg} We'd rather say that than send you somewhere bad.</p>${P.g!=='invest'?`<button class="cta" type="button" data-goal="invest">Show me long-term investing instead<small>Lower minimums. No borrowed money.</small></button>`:''}<p class="fine">We make nothing from this answer. That's kind of the point.</p>${again}</div></section>`;
+  }
+  const pick=wp[0]||ok[0],alt=wp[1]||ok.find(o=>o!==pick),x=X[pick.id];
+  const pw=p=>p==='Card'?'cards':p==='Bank transfer'?'bank transfer':p;
+  const why=wp.length?`It takes ${pw(pay)}, you can start with USD ${pick.min}, and ${got(pick)} of ${pick.wd[0]} people got their money out.`:`None of the Fresh options take ${pw(pay)}, so you'd pay with ${pick.m.map(pw).join(' or ')}. You can start with USD ${pick.min}, and ${got(pick)} of ${pick.wd[0]} people got their money out.`;
+  return `<section class="verdict v-${x.v}"><div class="wrap"><p class="vname">Your broker in ${c.n}</p><h1 class="vword" style="font-size:clamp(46px,10vw,112px)">${pick.b}</h1><p class="vwhy">${why}</p>
+<p class="fine" style="margin-top:0">Of every Fresh ${gl} broker in ${c.n} that fits, it passes the most of our checks.</p>
+<a class="cta" href="#b-${pick.id}">See why it's Fresh<small>Then deposit a little, withdraw some, and only then add more.</small></a>
+${alt?`<p class="alt2">Not feeling it? Second choice: <a href="#b-${alt.id}">${alt.b}</a>.</p>`:''}${again}</div></section>`;
+}
+function pPick(){
+  const c=C[cc];
+  if(P.step>2)return pickResult();
+  const qs=[['What do you want your money to do?',GO,'g'],['How much are you starting with?',DEP.map((d,i)=>[i,d[0],'']),'d'],['How will you pay in?',c.pay.map((p,i)=>[i,p,'']),'p']][P.step];
+  return `<section class="band"><div class="wrap">
+<div class="step"><span>Question ${P.step+1} of 3</span><span class="dots" aria-hidden="true">${[0,1,2].map(i=>`<i class="${i<=P.step?'on':''}"></i>`).join('')}</span></div>
+<h1>${qs[0]}</h1>
+<div class="opts">${qs[1].map(([v,t,s])=>`<button class="opt${String(P[qs[2]])===String(v)?' sel':''}" type="button" data-k="${qs[2]}" data-v="${v}">${t}${s?`<span>${s}</span>`:''}</button>`).join('')}</div>
+<p style="margin-top:22px">${P.step?'<button class="linkb" type="button" data-back>Back</button>':`<a href="#home" class="mute">I already have one. Check it.</a>`}</p>
+</div></section>`;
+}
+function pHow(){
+  const ch=changes().filter(e=>e.from).slice(0,8);
+  return `<section class="band"><div class="wrap">
+<h1>How we call it</h1>
+<p class="lede">Same 45 questions for every broker. Evidence anyone can check. We add it up. Nobody can pay to change the answer.</p>
+<ul class="rules">
+<li><span class="vt vt-fresh">Fresh</span><span>Passes at least 6 in 10 of our checks, and nothing seriously wrong.</span></li>
+<li><span class="vt vt-rotten">Rotten</span><span>Fails more than 4 in 10, or hits one of the deal-breakers below.</span></li>
+<li><span class="vt vt-early">Too new to judge</span><span>We could check fewer than 25 things. We don't guess.</span></li></ul>
+<h2 style="margin-top:40px">Instant Rotten</h2><p>Any one of these and it's Rotten. Doesn't matter how good the rest looks.</p>
+<ul class="plain">${ORDER.map(k=>`<li>${TPS[k]}</li>`).join('')}</ul>
+<h2 style="margin-top:40px">How we make money (since you're wondering)</h2>
+<ul class="plain"><li>Some Fresh brokers pay us a one-time fee when you sign up.</li><li>The part of our system that decides verdicts can't see who pays us.</li><li>Fresh brokers that pay us nothing get the exact same button.</li><li>Rotten brokers get no button. So we never earn a cent from them.</li></ul>
+<details><summary>All 45 checks</summary>${Object.entries(FN).map(([k,n])=>`<p class="evh">${n}</p><ul class="ev">${CK.filter(z=>z[1]===k).map(z=>`<li><span></span><span>${z[2]}</span><small>Evidence: ${SRC[k].toLowerCase()}</small></li>`).join('')}</ul>`).join('')}</details>
+<details style="margin-top:0"><summary>Recent verdict changes</summary><ul class="ev">${ch.map(e=>`<li><span></span><span><a href="#b-${e.o.id}">${e.o.b}</a> in ${C[e.o.c].n}: ${WORD[e.from]} to ${WORD[e.to]}. ${e.why}.</span><small>${fd(e.d)}</small></li>`).join('')}</ul></details>
+</div></section>`;
+}
+function route(){
+  const h=location.hash.slice(1)||'home';let html='';
+  if(h.startsWith('b-')){const o=O.find(p=>p.id===h.slice(2));if(o){if(o.c!==cc){cc=o.c;save()}html=pBroker(o)}}
+  if(!html)html=h==='pick'?pPick():h==='how'?pHow():pHome();
+  main.innerHTML=html;window.scrollTo(0,0);bind();
+}
+function bind(){
+  const q=document.getElementById('q');
+  if(q){q.addEventListener('input',()=>{Q=q.value;document.getElementById('sr').innerHTML=results()});
+    document.getElementById('sf').addEventListener('submit',e=>{e.preventDefault();const a=document.querySelector('#sr a');if(a)location.hash=a.getAttribute('href')});
+    document.getElementById('cs').addEventListener('change',e=>{cc=e.target.value;save();Q='';route()})}
+  const wf=document.getElementById('wf');if(wf)wf.addEventListener('submit',e=>{e.preventDefault();document.getElementById('wm').hidden=false});
+}
+main.addEventListener('click',e=>{
+  const t=e.target.closest('[data-k],[data-back],[data-reset],[data-goal],[data-go]');if(!t)return;
+  if(t.dataset.k){P[t.dataset.k]=t.dataset.k==='g'?t.dataset.v:+t.dataset.v;P.step++;route()}
+  else if('back' in t.dataset){P.step--;route()}
+  else if('reset' in t.dataset){Object.assign(P,{step:0,g:null,d:null,p:null});if(location.hash!=='#pick')return;e.preventDefault();route()}
+  else if(t.dataset.goal){Object.assign(P,{step:1,g:t.dataset.goal,d:null,p:null});route()}
+  else if('go' in t.dataset){const n=main.querySelector('.gonote');if(n)n.hidden=false}
+});
+window.addEventListener('hashchange',route);
+route();
+}
+</script></body></html>
