@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BrokerFresh</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Every UK broker tested with real money and given one verdict: Fresh or Rotten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="logo" href="#home" aria-label="BrokerFresh home">
+      <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5C9 8.5 7.5 18 16 28.5C24.5 18 23 8.5 16 3.5Z" fill="var(--fresh)"/><path d="M16 9v16" stroke="var(--surface)" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>BrokerFresh</span>
+    </a>
+    <span class="country" title="Verdicts are for United Kingdom residents">UK</span>
+    <nav class="nav" aria-label="Main">
+      <a href="#match" data-nav="match">Find my broker</a>
+      <a href="#best-long-term" data-nav="best">Best brokers</a>
+      <a href="#compare" data-nav="compare">Compare</a>
+      <a href="#calculator" data-nav="calculator">Cost calculator</a>
+      <a href="#rotten" data-nav="rotten">Rotten list</a>
+      <a href="#methodology" data-nav="methodology">How we test</a>
+    </nav>
+  </div>
+</header>
+<div class="sample-bar"><div class="wrap">Sample site. Every broker here is fictional, and all scores, fees and reviews are made up to show how the site works.</div></div>
+<main id="main"></main>
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <div>
+      <b>BrokerFresh</b>
+      <p>Independent broker verdicts for UK residents. We compare brokers. We don't tell you what to invest in, and nothing here is financial advice.</p>
+      <p>Investments can fall as well as rise. You may get back less than you put in.</p>
+    </div>
+    <ul>
+      <li><a href="#methodology">How we test</a></li>
+      <li><a href="#money">How we make money</a></li>
+      <li><a href="#corrections">Changes and corrections</a></li>
+      <li><a href="#rotten">Regulator warnings</a></li>
+    </ul>
+  </div>
+</footer>
+<div id="modal" class="modal" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
