@@ -1,0 +1,160 @@
+{
+ "findings": [
+  {
+   "path": "offer.default.withdrawal_fee",
+   "value": false,
+   "url": "https://www.fxtm.com/en/trading/accounts/",
+   "quote": "FXTM doesn’t charge fees on deposits or withdrawals. Your payment provider may add charges for certain methods or amounts."
+  },
+  {
+   "path": "offer.by_country.KE.local_currency_account",
+   "value": false,
+   "url": "https://www.fxtm.com/en/trading/accounts/",
+   "quote": "NGN (Nigeria only)"
+  },
+  {
+   "path": "offer.by_country.ZA.local_currency_account",
+   "value": false,
+   "url": "https://www.fxtm.com/en/trading/accounts/",
+   "quote": "NGN (Nigeria only)"
+  },
+  {
+   "path": "offer.by_country.ID.local_currency_account",
+   "value": false,
+   "url": "https://www.fxtm.com/en/trading/accounts/",
+   "quote": "NGN (Nigeria only)"
+  },
+  {
+   "path": "offer.by_country.MY.local_currency_account",
+   "value": false,
+   "url": "https://www.fxtm.com/en/trading/accounts/",
+   "quote": "NGN (Nigeria only)"
+  },
+  {
+   "path": "offer.by_country.VN.local_currency_account",
+   "value": false,
+   "url": "https://www.fxtm.com/en/trading/accounts/",
+   "quote": "NGN (Nigeria only)"
+  },
+  {
+   "path": "offer.by_country.BR.local_currency_account",
+   "value": false,
+   "url": "https://www.fxtm.com/en/trading/accounts/",
+   "quote": "NGN (Nigeria only)"
+  },
+  {
+   "path": "offer.by_country.MX.local_currency_account",
+   "value": false,
+   "url": "https://www.fxtm.com/en/trading/accounts/",
+   "quote": "NGN (Nigeria only)"
+  },
+  {
+   "path": "offer.by_country.CO.local_currency_account",
+   "value": false,
+   "url": "https://www.fxtm.com/en/trading/accounts/",
+   "quote": "NGN (Nigeria only)"
+  }
+ ],
+ "unresolved": [
+  {
+   "path": "offer.default.eurusd_allin_pips",
+   "reason": "only 'from'/minimum figures on fetched pages (Rewards Plus 'From 1.5 pips', contract-spec Min Spread for Advantage MT5); no typical or average EURUSD spread"
+  },
+  {
+   "path": "offer.default.withdrawal_processing_hours",
+   "reason": "not on any fetched page; deposits-withdrawals page gives no times and its FAQ answers were not captured"
+  },
+  {
+   "path": "offer.default.min_withdrawal_usd",
+   "reason": "not on any fetched page; FAQ 'What are the minimum and maximum withdrawal amounts?' is listed but its answer was not captured"
+  },
+  {
+   "path": "offer.default.deposit_bonus_lockin",
+   "reason": "home page advertises a 100% first-deposit welcome bonus in trading credit but the Welcome Bonus terms document was not fetched; no page states withdrawal conditions"
+  },
+  {
+   "path": "offer.by_country.ZA.local_methods",
+   "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+  },
+  {
+   "path": "offer.by_country.IN.local_methods",
+   "reason": "fxtm.com footer states Exinity Limited does not provide services to residents of India, so no India offer is described on any fetched page"
+  },
+  {
+   "path": "offer.by_country.ID.local_methods",
+   "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+  },
+  {
+   "path": "offer.by_country.MY.local_methods",
+   "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+  },
+  {
+   "path": "offer.by_country.VN.local_methods",
+   "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+  },
+  {
+   "path": "offer.by_country.BR.local_methods",
+   "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+  },
+  {
+   "path": "offer.by_country.MX.local_methods",
+   "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+  },
+  {
+   "path": "offer.by_country.CO.local_methods",
+   "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+  },
+  {
+   "path": "entities.exinity-ke.compensation",
+   "reason": "not on any fetched page; Exinity Capital East Africa appears only in the footer licence line"
+  },
+  {
+   "path": "offer.by_country.IN.local_currency_account",
+   "reason": "fxtm.com footer states Exinity Limited does not provide services to residents of India, so no India offer is described on any fetched page"
+  },
+  {
+   "path": "entities.exinity-ke.negative_balance_protection",
+   "reason": "not on any fetched page; no page mentions negative balance protection"
+  },
+  {
+   "path": "offer.by_country.NG.accepts_local_id",
+   "reason": "not on any fetched page; no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.KE.accepts_local_id",
+   "reason": "not on any fetched page; no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.ZA.accepts_local_id",
+   "reason": "not on any fetched page; no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.IN.accepts_local_id",
+   "reason": "fxtm.com footer states Exinity Limited does not provide services to residents of India, so no India offer is described on any fetched page"
+  },
+  {
+   "path": "offer.by_country.ID.accepts_local_id",
+   "reason": "not on any fetched page; no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.MY.accepts_local_id",
+   "reason": "not on any fetched page; no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.VN.accepts_local_id",
+   "reason": "not on any fetched page; no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.BR.accepts_local_id",
+   "reason": "not on any fetched page; no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.MX.accepts_local_id",
+   "reason": "not on any fetched page; no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.CO.accepts_local_id",
+   "reason": "not on any fetched page; no KYC/verification document page was fetched"
+  }
+ ]
+}

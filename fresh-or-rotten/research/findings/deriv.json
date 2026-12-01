@@ -1,0 +1,85 @@
+{
+ "findings": [],
+ "unresolved": [
+  {
+   "path": "offer.default.eurusd_allin_pips",
+   "reason": "not on any fetched page; no forex spread table or trading-specs page was fetched"
+  },
+  {
+   "path": "offer.default.min_withdrawal_usd",
+   "reason": "page gives a range per method, no single figure (cards 10, Mpesa/MTN/Airtel 5, Deriv P2P no minimum stated) and only 10 of 72 methods were captured"
+  },
+  {
+   "path": "offer.by_country.NG.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+  },
+  {
+   "path": "offer.by_country.KE.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+  },
+  {
+   "path": "offer.by_country.ZA.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+  },
+  {
+   "path": "offer.by_country.IN.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+  },
+  {
+   "path": "offer.by_country.ID.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+  },
+  {
+   "path": "offer.by_country.VN.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+  },
+  {
+   "path": "offer.by_country.BR.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+  },
+  {
+   "path": "offer.by_country.MX.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+  },
+  {
+   "path": "offer.by_country.CO.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+  },
+  {
+   "path": "offer.by_country.NG.accepts_local_id",
+   "reason": "only a generic privacy-policy line; not a country KYC statement"
+  },
+  {
+   "path": "offer.by_country.KE.accepts_local_id",
+   "reason": "only a generic privacy-policy line; not a country KYC statement"
+  },
+  {
+   "path": "offer.by_country.ZA.accepts_local_id",
+   "reason": "only a generic privacy-policy line; not a country KYC statement"
+  },
+  {
+   "path": "offer.by_country.IN.accepts_local_id",
+   "reason": "only a generic privacy-policy line; not a country KYC statement"
+  },
+  {
+   "path": "offer.by_country.ID.accepts_local_id",
+   "reason": "only a generic privacy-policy line; not a country KYC statement"
+  },
+  {
+   "path": "offer.by_country.VN.accepts_local_id",
+   "reason": "only a generic privacy-policy line; not a country KYC statement"
+  },
+  {
+   "path": "offer.by_country.BR.accepts_local_id",
+   "reason": "only a generic privacy-policy line; not a country KYC statement"
+  },
+  {
+   "path": "offer.by_country.MX.accepts_local_id",
+   "reason": "only a generic privacy-policy line; not a country KYC statement"
+  },
+  {
+   "path": "offer.by_country.CO.accepts_local_id",
+   "reason": "only a generic privacy-policy line; not a country KYC statement"
+  }
+ ]
+}

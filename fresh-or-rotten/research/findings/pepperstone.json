@@ -1,0 +1,144 @@
+{
+  "findings": [
+    {
+      "path": "entities.pepperstone-bs.negative_balance_protection",
+      "value": true,
+      "url": "https://pepperstone.com/en-ae/trading/costs-and-fees",
+      "quote": "Yes, negative balance protection is a regulatory safeguard for retail traders. If your account balance goes negative, we will restore it to zero as soon as possible."
+    }
+  ],
+  "unresolved": [
+    {
+      "path": "entities.pepperstone-bs.compensation",
+      "reason": "no scheme or insurance stated for Pepperstone Markets Limited: the en-ae funding and withdrawals pages have a \"Client compensation scheme\" heading but it only says segregated client money is \"covered by the requirements under Corporations Act 2001 (Cth)\", which is Australian law and not a compensation scheme"
+    },
+    {
+      "path": "offer.default.min_withdrawal_usd",
+      "reason": "en-ae withdrawals table shows \"No minimum\" for every method but under a column headed \"Withdrawal fee\", so the page does not clearly state a minimum withdrawal amount; no other fetched en-ae page states one"
+    },
+    {
+      "path": "entities.pepperstone-ke.compensation",
+      "reason": "no page naming Pepperstone Markets Kenya Limited was fetched (only en-au and en-ae sites; the Kenya entity is on pepperstone.com/en-af)"
+    },
+    {
+      "path": "entities.pepperstone-ke.negative_balance_protection",
+      "reason": "no page naming Pepperstone Markets Kenya Limited was fetched (only en-au and en-ae sites; the Kenya entity is on pepperstone.com/en-af)"
+    },
+    {
+      "path": "offer.by_country.NG.local_methods",
+      "reason": "served by pepperstone-ke and no page naming that entity was fetched (en-af site not crawled)"
+    },
+    {
+      "path": "offer.by_country.ZA.local_methods",
+      "reason": "served by pepperstone-ke and no page naming that entity was fetched (en-af site not crawled)"
+    },
+    {
+      "path": "offer.by_country.IN.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; they list UAE methods (Mashreq Bank, AED) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.ID.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; they list UAE methods (Mashreq Bank, AED) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.MY.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; they list UAE methods (Mashreq Bank, AED) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.VN.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; they list UAE methods (Mashreq Bank, AED) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.BR.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; they list UAE methods (Mashreq Bank, AED) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.MX.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; they list UAE methods (Mashreq Bank, AED) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.CO.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; they list UAE methods (Mashreq Bank, AED) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.NG.local_currency_account",
+      "reason": "served by pepperstone-ke and no page naming that entity was fetched (en-af site not crawled)"
+    },
+    {
+      "path": "offer.by_country.KE.local_currency_account",
+      "reason": "served by pepperstone-ke and no page naming that entity was fetched (en-af site not crawled)"
+    },
+    {
+      "path": "offer.by_country.ZA.local_currency_account",
+      "reason": "served by pepperstone-ke and no page naming that entity was fetched (en-af site not crawled)"
+    },
+    {
+      "path": "offer.by_country.IN.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.ID.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.MY.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.VN.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.BR.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.MX.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.CO.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.NG.accepts_local_id",
+      "reason": "served by pepperstone-ke and no page naming that entity was fetched (en-af site not crawled)"
+    },
+    {
+      "path": "offer.by_country.KE.accepts_local_id",
+      "reason": "served by pepperstone-ke and no page naming that entity was fetched (en-af site not crawled)"
+    },
+    {
+      "path": "offer.by_country.ZA.accepts_local_id",
+      "reason": "served by pepperstone-ke and no page naming that entity was fetched (en-af site not crawled)"
+    },
+    {
+      "path": "offer.by_country.IN.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.ID.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.MY.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.VN.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.BR.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.MX.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.CO.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    }
+  ]
+}

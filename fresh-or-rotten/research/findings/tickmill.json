@@ -1,0 +1,154 @@
+{
+  "findings": [
+    {
+      "path": "offer.by_country.ZA.local_currency_account",
+      "value": true,
+      "url": "https://www.tickmill.com/trading/accounts-overview",
+      "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD"
+    },
+    {
+      "path": "offer.by_country.NG.local_currency_account",
+      "value": false,
+      "url": "https://www.tickmill.com/trading/accounts-overview",
+      "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD"
+    },
+    {
+      "path": "offer.by_country.KE.local_currency_account",
+      "value": false,
+      "url": "https://www.tickmill.com/trading/accounts-overview",
+      "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD"
+    },
+    {
+      "path": "offer.by_country.IN.local_currency_account",
+      "value": false,
+      "url": "https://www.tickmill.com/trading/accounts-overview",
+      "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD"
+    },
+    {
+      "path": "offer.by_country.ID.local_currency_account",
+      "value": false,
+      "url": "https://www.tickmill.com/trading/accounts-overview",
+      "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD"
+    },
+    {
+      "path": "offer.by_country.MY.local_currency_account",
+      "value": false,
+      "url": "https://www.tickmill.com/trading/accounts-overview",
+      "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD"
+    },
+    {
+      "path": "offer.by_country.VN.local_currency_account",
+      "value": false,
+      "url": "https://www.tickmill.com/trading/accounts-overview",
+      "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD"
+    },
+    {
+      "path": "offer.by_country.BR.local_currency_account",
+      "value": false,
+      "url": "https://www.tickmill.com/trading/accounts-overview",
+      "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD"
+    },
+    {
+      "path": "offer.by_country.MX.local_currency_account",
+      "value": false,
+      "url": "https://www.tickmill.com/trading/accounts-overview",
+      "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD"
+    },
+    {
+      "path": "offer.by_country.CO.local_currency_account",
+      "value": false,
+      "url": "https://www.tickmill.com/trading/accounts-overview",
+      "quote": "Available Base Currencies\tUSD, EUR, GBP, ZAR\tUSD, EUR, GBP, ZAR\tUSD"
+    }
+  ],
+  "unresolved": [
+    {
+      "path": "offer.default.eurusd_allin_pips",
+      "reason": "spreads-swaps page has a \"Typical Spread\" column but the table rows were not captured (loaded by script); the only figure on fetched pages is Classic \"Spreads From 1.6 pips\", a minimum not a typical value"
+    },
+    {
+      "path": "entities.tickmill-sc.compensation",
+      "reason": "safety-of-funds page says funds are insured by Lloyd's of London ($20,000 to $1,000,000) but does not say which Tickmill entity's clients are covered, and states protections depend on the entity; licences page names schemes only for the UK and EU entities"
+    },
+    {
+      "path": "offer.by_country.NG.local_methods",
+      "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+    },
+    {
+      "path": "offer.by_country.KE.local_methods",
+      "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+    },
+    {
+      "path": "offer.by_country.ZA.local_methods",
+      "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+    },
+    {
+      "path": "offer.by_country.IN.local_methods",
+      "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+    },
+    {
+      "path": "offer.by_country.BR.local_methods",
+      "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+    },
+    {
+      "path": "offer.by_country.MX.local_methods",
+      "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+    },
+    {
+      "path": "offer.by_country.CO.local_methods",
+      "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+    },
+    {
+      "path": "entities.tickmill-za.compensation",
+      "reason": "no scheme or insurance is attributed to Tickmill South Africa (Pty) Ltd: the Lloyd's insurance statement names no entity and the licences page names schemes only for the UK and EU entities"
+    },
+    {
+      "path": "entities.tickmill-za.segregation",
+      "reason": "safety-of-funds page states this for the group in general and adds that protections depend on the entity; nothing attributes it to Tickmill South Africa (Pty) Ltd specifically"
+    },
+    {
+      "path": "entities.tickmill-za.negative_balance_protection",
+      "reason": "safety-of-funds page states this for the group in general and adds that protections depend on the entity; nothing attributes it to Tickmill South Africa (Pty) Ltd specifically"
+    },
+    {
+      "path": "offer.by_country.NG.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.KE.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.ZA.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.IN.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.ID.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.MY.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.VN.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.BR.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.MX.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.CO.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    }
+  ]
+}

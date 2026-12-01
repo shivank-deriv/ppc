@@ -10,7 +10,8 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 
 const MAX_PAGES = 12, PER_TOPIC = 3, TODAY = new Date().toISOString().slice(0, 10);
 const KEY = /deposit|withdraw|fee|spread|minimum|inactiv|dormant|swap|islamic|bonus|processing|business day|hours|segregat|negative balance|compensation|execution policy|m-pesa|mpesa|bank transfer|pix|upi|spei|pse|e-wallet|local|pips|commission/i;
-const ids = process.argv.slice(2);
+const FORCE = process.argv.includes('--force');
+const ids = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const ledger = loadLedger();
 const site = (h) => h.replace(/^www\./, '');
 const core = (name) => name.toLowerCase().replace(/\(.*?\)/g, ' ').replace(/\b(ltd|limited|llc|pty|plc|inc|sa|gmbh|ag)\b\.?/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -40,6 +41,8 @@ async function grab(ctx, url) {
 
 for (const id of ids) {
   const b = readJSON(brokerFile(id)); const L = B(ledger, id);
+  // Learned: a site that refused us on two runs will refuse a third. Skip unless forced (e.g. from another network).
+  if (!FORCE && (L.homeFails || 0) >= 2) { console.log(id.padEnd(16), 'SKIPPED: site refused this network on', L.homeFails, 'runs; rerun with --force from another network'); continue; }
   const dir = path.join(CACHE, id); fs.mkdirSync(dir, { recursive: true });
   const own = new Set(b.domains.map(site));
   const serving = [...new Set(Object.values(b.serves).map((x) => x.entity).filter(Boolean))].map((eid) => b.entities.find((e) => e.id === eid)).filter(Boolean);
@@ -110,6 +113,7 @@ for (const id of ids) {
     if (body) digest += `\n## ${pg.topic} | ${u}\n(names entity: ${(pg.entities || []).join(', ') || 'NONE of the serving entities'})\n(full text: research/cache/${id}/${pg.file})\n${body}\n`;
   }
   fs.writeFileSync(path.join(dir, 'digest.md'), digest);
+  L.homeFails = home ? 0 : (L.homeFails || 0) + 1;
   L.lastCrawl = { at: TODAY, home: !!home, tried: picked.length, ok, digestBytes: digest.length };
   console.log(id.padEnd(16), home ? (L.entryMissing ? 'WRONG ENTITY SITE' : 'home ok') : 'HOME FAILED', `pages ${ok}/${picked.length}`, `digest ${digest.length}b`);
   await ctx.close(); saveLedger(ledger);

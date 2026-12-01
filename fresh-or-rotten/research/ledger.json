@@ -23,7 +23,7 @@
      "state": "error",
      "status": 0,
      "error": "page.goto: Timeout 30000ms exceeded.",
-     "fails": 1,
+     "fails": 2,
      "at": "2026-12-01"
     },
     "https://xm.com/": {
@@ -32,7 +32,7 @@
      "state": "error",
      "status": 0,
      "error": "page.goto: Timeout 30000ms exceeded.",
-     "fails": 1,
+     "fails": 2,
      "at": "2026-12-01"
     },
     "https://www.xmza.com/": {
@@ -41,7 +41,7 @@
      "state": "error",
      "status": 0,
      "error": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.xmza.com/",
-     "fails": 1,
+     "fails": 2,
      "at": "2026-12-01"
     },
     "https://xmza.com/": {
@@ -50,7 +50,7 @@
      "state": "error",
      "status": 0,
      "error": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://xmza.com/",
-     "fails": 1,
+     "fails": 2,
      "at": "2026-12-01"
     }
    },
@@ -61,7 +61,9 @@
     "tried": 0,
     "ok": 0,
     "digestBytes": 44
-   }
+   },
+   "entry": {},
+   "homeFails": 2
   },
   "pepperstone": {
    "pages": {
@@ -74,7 +76,8 @@
      "bytes": 11034,
      "file": "b48431aa211e.txt",
      "title": "Australia's leading online forex and CFD broker | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": []
     },
     "https://pepperstone.com/en-au/create-account": {
      "fails": 0,
@@ -172,7 +175,7 @@
      "status": 200,
      "bytes": 13646,
      "file": "3bdb7f35d108.txt",
-     "title": "The trading week ahead: Do Nvidia’s earnings even matter? Anthropic’s IPO and the battle to price risk | Pepperstone",
+     "title": "The trading week ahead: Do Nvidia\u2019s earnings even matter? Anthropic\u2019s IPO and the battle to price risk | Pepperstone",
      "at": "2026-12-01"
     },
     "https://pepperstone.com/en-au/insights/market-analysis/equities/nvidia-leadership-crisis-ai-stocks-anthropic-pre-ipo-pricing-holds": {
@@ -185,15 +188,926 @@
      "file": "29a38d4aa2a4.txt",
      "title": "Nvidia leadership crisis rattles AI stocks as Anthropic pre-IPO pricing holds firm | Pepperstone",
      "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-ae": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "home",
+     "state": "ok",
+     "status": 200,
+     "bytes": 10099,
+     "file": "16a000ab5d85.txt",
+     "title": "Online forex and CFD broker | Pepperstone",
+     "entities": [
+      "pepperstone-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-ae/create-account": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 4517,
+     "file": "d779f44cacda.txt",
+     "title": "Open a trading account online | Pepperstone",
+     "entities": [
+      "pepperstone-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-ae/trading/trading-accounts": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 14552,
+     "file": "5c311223c540.txt",
+     "title": "Pepperstone trading accounts | Pepperstone",
+     "entities": [
+      "pepperstone-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-ae/trading/demo-account": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 8641,
+     "file": "d8fb8cf034bb.txt",
+     "title": "Demo trading | Pepperstone",
+     "entities": [
+      "pepperstone-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-ae/trading/costs-and-fees": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "fees",
+     "state": "ok",
+     "status": 200,
+     "bytes": 16559,
+     "file": "212bf86a29db.txt",
+     "title": "Trading costs and fees: spreads, commissions, swaps | Pepperstone",
+     "entities": [
+      "pepperstone-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-ae/trading/funding-methods": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "payments",
+     "state": "ok",
+     "status": 200,
+     "bytes": 10115,
+     "file": "c93b5782550e.txt",
+     "title": "Funding methods | Pepperstone",
+     "entities": [
+      "pepperstone-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-ae/trading/withdrawals": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "payments",
+     "state": "ok",
+     "status": 200,
+     "bytes": 10566,
+     "file": "f4e6fac70c26.txt",
+     "title": "Withdrawals | Pepperstone | Pepperstone",
+     "entities": [
+      "pepperstone-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-ae/about-us/policies/legal": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 5320,
+     "file": "5defca773cbd.txt",
+     "title": "Legal documents | Pepperstone",
+     "entities": [
+      "pepperstone-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-ae/intermediate-licence-selection": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 3886,
+     "file": "39f2a25726fc.txt",
+     "title": "Intermediate Licence Selection Page | Pepperstone",
+     "entities": [
+      "pepperstone-bs"
+     ],
+     "at": "2026-12-01"
     }
    },
    "fields": {},
    "lastCrawl": {
     "at": "2026-12-01",
     "home": true,
-    "tried": 10,
-    "ok": 10,
-    "digestBytes": 43475
+    "tried": 8,
+    "ok": 8,
+    "digestBytes": 83112
+   },
+   "entry": {
+    "pepperstone-bs": "https://pepperstone.com/en-ae"
+   }
+  },
+  "fp-markets": {
+   "pages": {
+    "https://www.fpmarkets.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "blocked",
+     "status": 403,
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://fpmarkets.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "blocked",
+     "status": 403,
+     "fails": 1,
+     "at": "2026-12-01"
+    }
+   },
+   "fields": {},
+   "entry": {},
+   "lastCrawl": {
+    "at": "2026-12-01",
+    "home": false,
+    "tried": 0,
+    "ok": 0,
+    "digestBytes": 52
+   },
+   "homeFails": 1
+  },
+  "tickmill": {
+   "pages": {
+    "https://www.tickmill.com/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "home",
+     "state": "ok",
+     "status": 200,
+     "bytes": 9249,
+     "file": "c5b805b343ad.txt",
+     "title": "Trade with Tickmill | Multi-Asset Class Broker | CFDs on Forex, Stocks, Commodities, Indices and more | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/safety-of-funds": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 6938,
+     "file": "3c5c2ba51918.txt",
+     "title": "Trade with Tickmill | Multi-Asset Class Broker | CFDs on Forex, Stocks, Commodities, Indices and more | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/terms-conditions": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 13712,
+     "file": "cf1cd33ac011.txt",
+     "title": "Trade with Tickmill | Multi-Asset Class Broker | CFDs on Forex, Stocks, Commodities, Indices and more | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/conditions/spreads-swaps": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "fees",
+     "state": "ok",
+     "status": 200,
+     "bytes": 7425,
+     "file": "0a4a0fdd3635.txt",
+     "title": "Tight Spread Forex Broker: Spreads from 0.0 pips & low swaps | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/conditions/deposit-and-withdrawal": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "payments",
+     "state": "ok",
+     "status": 200,
+     "bytes": 11625,
+     "file": "0ea40d813766.txt",
+     "title": "Fast Deposits & Withdrawals | Zero Fees | Tickmill | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/about/licences-and-regulation": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 8896,
+     "file": "9eaf2904f1f5.txt",
+     "title": "Group Licenses and Regulation | Financial Jurisdictions | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/trading/accounts-overview": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 10356,
+     "file": "6822ea5c1656.txt",
+     "title": "Trading Accounts Overview | Compare Forex & CFD Accounts | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/trading/demo-account": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 20503,
+     "file": "d11191632354.txt",
+     "title": "CFD Demo Account: Risk-Free CFD Practice on MT4 & MT5 | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/trading/islamic-account": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 9932,
+     "file": "8a545b7794f2.txt",
+     "title": "Islamic Account | Swap-Free Islamic Trading Account | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/partners/ib-bonus-program": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "bonus",
+     "state": "ok",
+     "status": 200,
+     "bytes": 6521,
+     "file": "9a50775a8742.txt",
+     "title": "IB Bonus Program | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/promotions/tradingview-free-subscriptions": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "bonus",
+     "state": "ok",
+     "status": 200,
+     "bytes": 8910,
+     "file": "a69fd6f5647b.txt",
+     "title": "TradingView Free Subscriptions | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.tickmill.com/promotions/trader-of-the-month": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "bonus",
+     "state": "ok",
+     "status": 200,
+     "bytes": 7644,
+     "file": "c5257f745795.txt",
+     "title": "Become Tickmill's next trader of the month | Tickmill",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ],
+     "at": "2026-12-01"
+    }
+   },
+   "fields": {},
+   "entry": {
+    "tickmill-sc": "https://www.tickmill.com/"
+   },
+   "lastCrawl": {
+    "at": "2026-12-01",
+    "home": true,
+    "tried": 11,
+    "ok": 11,
+    "digestBytes": 27392
+   }
+  },
+  "avatrade": {
+   "pages": {
+    "https://www.avatrade.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "blocked",
+     "status": 403,
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://avatrade.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "blocked",
+     "status": 403,
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://www.avatrade.co.za/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "error",
+     "status": 0,
+     "error": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.avatrade.co.za/",
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://avatrade.co.za/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "error",
+     "status": 0,
+     "error": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://avatrade.co.za/",
+     "fails": 1,
+     "at": "2026-12-01"
+    }
+   },
+   "fields": {},
+   "entry": {},
+   "lastCrawl": {
+    "at": "2026-12-01",
+    "home": false,
+    "tried": 0,
+    "ok": 0,
+    "digestBytes": 50
+   },
+   "homeFails": 1
+  },
+  "capital-com": {
+   "pages": {
+    "https://capital.com/en-int": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "home",
+     "state": "ok",
+     "status": 200,
+     "bytes": 7817,
+     "file": "bee6500e4ee4.txt",
+     "title": "Online Trading with Our Award-winning Platform | Capital.com",
+     "entities": [
+      "capital-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://capital.com/en-int/terms-and-policies": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 3131,
+     "file": "ea4db7637aa3.txt",
+     "title": "Compliance & Legals: SCB | Capital.com",
+     "entities": [
+      "capital-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://capital.com/en-int/trading-platforms/demo-account": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 4088,
+     "file": "5608fce292ea.txt",
+     "title": "Open a Free Demo Trading Account | Capital.com",
+     "entities": [
+      "capital-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://capital.com/en-int/ways-to-trade/fees-and-charges": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "fees",
+     "state": "ok",
+     "status": 200,
+     "bytes": 9731,
+     "file": "29197722114f.txt",
+     "title": "Charges & Fees | Capital.com",
+     "entities": [
+      "capital-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://capital.com/en-int/security-measures": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 4123,
+     "file": "262d01e240a3.txt",
+     "title": "Is Capital.com Safe? Platform Security Explained | Capital.com",
+     "entities": [
+      "capital-bs"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://capital.com/en-int/professional": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 8272,
+     "file": "9704f78b01c2.txt",
+     "title": "Professional Trading: Open a Pro Account with Capital.com | Capital.com",
+     "entities": [
+      "capital-bs"
+     ],
+     "at": "2026-12-01"
+    }
+   },
+   "fields": {},
+   "entry": {
+    "capital-bs": "https://capital.com/en-int"
+   },
+   "lastCrawl": {
+    "at": "2026-12-01",
+    "home": true,
+    "tried": 5,
+    "ok": 5,
+    "digestBytes": 15402
+   }
+  },
+  "admirals": {
+   "pages": {
+    "https://www.admiralmarkets.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "blocked",
+     "status": 403,
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://admiralmarkets.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "blocked",
+     "status": 403,
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://www.admirals.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "error",
+     "status": 0,
+     "error": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.admirals.com/",
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://admirals.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "error",
+     "status": 0,
+     "error": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://admirals.com/",
+     "fails": 1,
+     "at": "2026-12-01"
+    }
+   },
+   "fields": {},
+   "entry": {},
+   "lastCrawl": {
+    "at": "2026-12-01",
+    "home": false,
+    "tried": 0,
+    "ok": 0,
+    "digestBytes": 50
+   },
+   "homeFails": 1
+  },
+  "fxtm": {
+   "pages": {
+    "https://www.fxtm.com/en/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "home",
+     "state": "ok",
+     "status": 200,
+     "bytes": 5495,
+     "file": "b779a56e06be.txt",
+     "title": "Leading Global Trading Broker | Trade Forex, Stocks & More with FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/rewards-promos/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "bonus",
+     "state": "ok",
+     "status": 200,
+     "bytes": 3257,
+     "file": "e16574274bd8.txt",
+     "title": "Rewards & Promotions | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/trading/accounts/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 9562,
+     "file": "ed7aef05da69.txt",
+     "title": "Trading Accounts for Every Trader | Tight Spreads | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/trading/terms/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 4345,
+     "file": "92a9e63b96bb.txt",
+     "title": "Trading Terms Overview for FXTM | Fees, Margins, Deposits & More",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/about/terms-conditions/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 3367,
+     "file": "8f98bba78fa7.txt",
+     "title": "Business Terms and Conditions | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/about/cookie-policy/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 5707,
+     "file": "1b800badb5c6.txt",
+     "title": "Cookie Policy | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/rewards-promos/rewards/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "bonus",
+     "state": "ok",
+     "status": 200,
+     "bytes": 5996,
+     "file": "1495d4785525.txt",
+     "title": "Earn more from trading | FXTM Rewards | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/rewards-promos/refer-a-friend/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "bonus",
+     "state": "ok",
+     "status": 200,
+     "bytes": 4483,
+     "file": "ab54accbe9eb.txt",
+     "title": "Refer a Friend | Earn up to $100 per Friend | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/trading/accounts/micro/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 6830,
+     "file": "9bf315897582.txt",
+     "title": "Micro Trading Account - Cent-Based | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/trading/accounts/rewards-plus/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 7398,
+     "file": "b9fd3e6bf02e.txt",
+     "title": "Rewards Plus Trading Account | Start from $100 | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/trading/terms/fees/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "fees",
+     "state": "ok",
+     "status": 200,
+     "bytes": 4041,
+     "file": "7ac39af61b02.txt",
+     "title": "Trading Fees and Charges | Fees for Trading | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/trading/terms/deposits-withdrawals/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "payments",
+     "state": "ok",
+     "status": 200,
+     "bytes": 4188,
+     "file": "37070201aae9.txt",
+     "title": "FXTM Payment Options | How to deposit and withdraw | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/trading/terms/fees/contract-specifications/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "fees",
+     "state": "ok",
+     "status": 200,
+     "bytes": 4735,
+     "file": "8f02d0b59315.txt",
+     "title": "FXTM Contract Specifications for Trading Forex, Metals & More",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    }
+   },
+   "fields": {},
+   "entry": {
+    "exinity-mu": "https://www.fxtm.com/en/"
+   },
+   "lastCrawl": {
+    "at": "2026-12-01",
+    "home": true,
+    "tried": 12,
+    "ok": 12,
+    "digestBytes": 31997
+   }
+  },
+  "fxpro": {
+   "pages": {
+    "https://www.fxpro.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "blocked",
+     "status": 403,
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://fxpro.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "blocked",
+     "status": 403,
+     "fails": 1,
+     "at": "2026-12-01"
+    }
+   },
+   "fields": {},
+   "entry": {},
+   "lastCrawl": {
+    "at": "2026-12-01",
+    "home": false,
+    "tried": 0,
+    "ok": 0,
+    "digestBytes": 47
+   },
+   "homeFails": 1
+  },
+  "deriv": {
+   "pages": {
+    "https://deriv.com/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "home",
+     "state": "ok",
+     "status": 200,
+     "bytes": 8012,
+     "file": "d71645383265.txt",
+     "title": "Online broker for trading anytime, anywhere | Deriv",
+     "entities": [
+      "deriv-bvi"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://deriv.com/payment-methods": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "payments",
+     "state": "ok",
+     "status": 200,
+     "bytes": 4072,
+     "file": "0cd7f3ac3e0f.txt",
+     "title": "Payment Methods | Deposits and Withdrawals | Deriv",
+     "entities": [
+      "deriv-bvi"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://deriv.com/promotions": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "bonus",
+     "state": "ok",
+     "status": 200,
+     "bytes": 3821,
+     "file": "bbd4df9b16a3.txt",
+     "title": "Deriv promotions and trading bonuses",
+     "entities": [
+      "deriv-bvi"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://deriv.com/spread-advantage-hours": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "fees",
+     "state": "ok",
+     "status": 200,
+     "bytes": 5215,
+     "file": "268f573804ec.txt",
+     "title": "Spread advantage hours: Benefit from reduced spreads on Deriv!",
+     "entities": [
+      "deriv-bvi"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://deriv.com/regulatory": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 7234,
+     "file": "7136c7789d51.txt",
+     "title": "Financial Regulators Information | Deriv",
+     "entities": [
+      "deriv-bvi"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://deriv.com/terms-and-conditions": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 3858,
+     "file": "88227ffd8fd4.txt",
+     "title": "Terms and conditions | Legal policies | Deriv",
+     "entities": [
+      "deriv-bvi"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://deriv.com/privacy-policy": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 30065,
+     "file": "54a9ff30b921.txt",
+     "title": "Deriv Privacy Policy",
+     "entities": [
+      "deriv-bvi"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://home.deriv.com/dashboard/signup?lang=en": {
+     "fails": 1,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "error",
+     "status": 0,
+     "error": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://home.deriv.com/dashboard/signup?lang=en",
+     "at": "2026-12-01"
+    }
+   },
+   "fields": {},
+   "entry": {
+    "deriv-bvi": "https://deriv.com/"
+   },
+   "lastCrawl": {
+    "at": "2026-12-01",
+    "home": true,
+    "tried": 7,
+    "ok": 6,
+    "digestBytes": 19300
    }
   }
  },
@@ -202,25 +1116,53 @@
   "www.xm.com": {
    "reason": "navigation failed",
    "brokers": [
+    "xm",
     "xm"
    ]
   },
   "xm.com": {
    "reason": "navigation failed",
    "brokers": [
+    "xm",
     "xm"
    ]
   },
   "www.xmza.com": {
    "reason": "navigation failed",
    "brokers": [
+    "xm",
     "xm"
    ]
   },
   "xmza.com": {
    "reason": "navigation failed",
    "brokers": [
+    "xm",
     "xm"
+   ]
+  },
+  "www.avatrade.co.za": {
+   "reason": "navigation failed",
+   "brokers": [
+    "avatrade"
+   ]
+  },
+  "avatrade.co.za": {
+   "reason": "navigation failed",
+   "brokers": [
+    "avatrade"
+   ]
+  },
+  "www.admirals.com": {
+   "reason": "navigation failed",
+   "brokers": [
+    "admirals"
+   ]
+  },
+  "admirals.com": {
+   "reason": "navigation failed",
+   "brokers": [
+    "admirals"
    ]
   }
  }
