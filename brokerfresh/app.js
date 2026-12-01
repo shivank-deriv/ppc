@@ -134,7 +134,7 @@
   const WORD = { fresh: "Fresh", rotten: "Rotten", unrated: "Not tested recently", top: "Fresh" };
   const vword = (v) => `<span class="vw v-${v}">${WORD[v]}</span>`;
 
-  const paidLine = (b) => (b.paid ? "We earn a fee if you open this account. It never changes the verdict." : "We earn nothing from this broker.");
+  const paidLine = (b) => (b.paid ? "They pay us if you sign up. That never changes a verdict." : "We earn £0 from this one. (Our accountant hates that.)");
 
   /* ---------- home ---------- */
   function home() {
@@ -142,8 +142,8 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="ask">
-          <h1>Which broker should you use?</h1>
-          <p class="lede">We open real accounts with our own money and test every broker in the ${C.code}. Tell us three things and we'll give you one answer.</p>
+          <h1>We gave ${BROKERS.length} brokers our money. Then we tried to get it back.</h1>
+          <p class="lede">${BROKERS.filter((b) => b.ev.verdict === "rotten").length} of them we'd never use again. Answer three questions and we'll tell you the one to pick.</p>
           <div class="qs">${QUESTIONS.map((q) => `
             <div class="q" role="radiogroup" aria-label="${esc(q.label)}">
               <span class="q-l">${esc(q.label)}</span>
@@ -157,8 +157,8 @@
     </section>
 
     <section class="wrap check" id="check">
-      <h2>Already with a broker?</h2>
-      <p class="sub">See if it's Fresh or Rotten, and whether moving would save you anything.</p>
+      <h2>Already have a broker? Find out if it's rotten.</h2>
+      <p class="sub">Type its name. We'll tell you if you should stay or go.</p>
       <div class="search">
         <label for="q" class="vh">Your broker's name</label>
         <input id="q" type="search" placeholder="Type your broker's name" autocomplete="off">
@@ -169,7 +169,7 @@
     <section class="wrap all" id="all">${allList()}</section>
 
     <section class="wrap promise">
-      <p><b>How we stay honest.</b> Some brokers pay us when you open an account. That never moves a verdict, Rotten brokers get no link at all, and ${D.money.clicksToUnpaid}% of the people we sent to a broker last quarter went to one that pays us nothing. <a href="#money">Our rules</a> · <a href="#methodology">How we test</a></p>
+      <p><b>Yes, some brokers pay us.</b> Here's the catch: they can't buy a verdict. Rotten brokers get no link at all. Our top pick for most people pays us nothing. And ${D.money.clicksToUnpaid}% of the people we sent anywhere last quarter went to a broker that pays us zero. <a href="#money">Read our rules</a> · <a href="#methodology">See how we test</a></p>
     </section>`;
   }
 
@@ -178,16 +178,20 @@
     const best = ranked[0];
     const alts = ranked.slice(1).filter((b) => b.copy.alt).slice(0, 2);
     const e = best.ev;
+    const rated = BROKERS.filter((b) => b.ev.verdict !== "unrated");
+    const avg = rated.reduce((t, b) => t + costOf(b), 0) / rated.length;
+    const gap = avg - costOf(best);
     return `<article class="card">
-      <p class="card-k">Your answer</p>
+      <p class="card-k">Pick this one</p>
       <div class="card-who">${mark("fresh", 44)}<h2>${esc(best.name)}</h2></div>
       <p class="card-cost"><span class="big">${money0(costOf(best))}</span> <span>a year</span></p>
       <p class="card-scen">in fees, for ${esc(scenText())}</p>
-      <p class="card-why">${esc(best.oneLiner)}</p>
-      <div class="card-act"><button class="btn" data-open="${best.id}">Open an account</button><a href="#broker-${best.id}">Why this one</a></div>
-      <p class="card-proof">Passed ${e.passed} of 100 tests${e.inv != null ? ` · ${e.inv}% of customers recommend it` : ""}</p>
+      ${gap > 0 ? `<p class="card-gap">The average broker we tested would take <b>${money0(gap * 10)}</b> more off you over 10 years.</p>` : ""}
+      <p class="card-why">${esc(best.copy.receipt || best.oneLiner)}</p>
+      <div class="card-act"><button class="btn" data-open="${best.id}">Sign up with ${esc(best.name)}</button><a href="#broker-${best.id}">Show me the proof</a></div>
+      <p class="card-proof">${e.passed}/100 on our tests${e.inv != null ? ` · ${e.inv}% of customers would recommend it` : ""}</p>
       <p class="card-paid">${paidLine(best)}</p>
-      ${alts.length ? `<div class="alts"><p class="card-k">Or, if you'd rather</p>${alts.map((b) => `<a class="alt" href="#broker-${b.id}"><span class="alt-q">${esc(b.copy.alt)}</span><span class="alt-a">${esc(b.name)} <span class="alt-c">${money0(costOf(b))}/yr</span></span></a>`).join("")}</div>` : ""}
+      ${alts.length ? `<div class="alts"><p class="card-k">Not feeling it?</p>${alts.map((b) => `<a class="alt" href="#broker-${b.id}"><span class="alt-q">${esc(b.copy.alt)}</span><span class="alt-a">${esc(b.name)} <span class="alt-c">${money0(costOf(b))}/yr</span></span></a>`).join("")}</div>` : ""}
     </article>`;
   }
 
@@ -204,7 +208,7 @@
       ${showCost ? `<span class="li-cost">${money0(costOf(b))}<small>/yr</small></span>` : ""}
     </a>`;
     return `
-      <div class="all-head"><h2>Every broker we tested</h2><p class="sub">Fees are for ${esc(scenText())}. Ranked for ${esc(P.phrase)}.</p></div>
+      <div class="all-head"><h2>Every broker we tested. Nobody paid to be on this list.</h2><p class="sub">Fees are for ${esc(scenText())}. Ranked for ${esc(P.phrase)}.</p></div>
       <div class="group">
         <h3>${vword("fresh")} <span class="n">${ranked.length + freshOther.length}</span></h3>
         <div class="lis">
@@ -214,7 +218,7 @@
       </div>
       <div class="group">
         <h3>${vword("rotten")} <span class="n">${rotten.length}</span> <a href="#rotten">Scam warnings</a></h3>
-        <div class="lis">${rotten.map((b) => row(b, b.ev.reason, false)).join("")}</div>
+        <div class="lis">${rotten.map((b) => row(b, b.copy.rotten || b.ev.reason, false)).join("")}</div>
       </div>
       ${unrated.length ? `<div class="group"><h3>${vword("unrated")} <span class="n">${unrated.length}</span></h3><div class="lis">${unrated.map((b) => row(b, "No verdict until we test it again", false)).join("")}</div></div>` : ""}`;
   }
@@ -231,7 +235,7 @@
     let side;
     const fitMe = e.fit[ans.goal];
     if (v === "fresh" && !fitMe.ok) {
-      side = `<p class="side-stop">Not the one for you.</p>
+      side = `<p class="side-stop">Good broker. Wrong for you.</p>
         <p class="side-reason">You told us you're ${ans.goal === "first-timer" ? "new to investing" : "investing monthly for the long run"}. ${esc(fitMe.reason)}.</p>
         <a class="btn wide" href="#broker-${best.id}">See ${esc(best.name)} instead</a>
         <button class="linkish" data-open="${b.id}">Open an account anyway</button>
@@ -239,11 +243,11 @@
     } else if (v === "fresh") {
       side = `<p class="side-cost"><span class="big">${money0(cost)}</span> a year</p>
         <p class="side-scen">in fees, for ${esc(scenText())}. <a href="#home">Change</a></p>
-        <button class="btn wide" data-open="${b.id}">Open an account</button>
+        <button class="btn wide" data-open="${b.id}">Sign up with ${esc(b.name)}</button>
         <p class="card-paid">${paidLine(b)}</p>`;
     } else if (v === "rotten") {
       side = `<p class="side-stop">Don't open an account.</p>
-        <p class="side-reason">${esc(e.reason)}.</p>
+        <p class="side-reason">${BROKERS.filter((x) => x.ev.verdict === "fresh").length} brokers passed our tests. This wasn't one of them.</p>
         <a class="btn wide" href="#broker-${best.id}">See ${esc(best.name)} instead</a>
         <p class="card-paid">We earn nothing from Rotten brokers. Their links are removed.</p>`;
     } else {
@@ -260,9 +264,9 @@
         const out = b.fees.transferOut == null ? `It won't transfer your investments out, so ask ${esc(b.name)} in writing for a transfer and keep the reply.` : b.fees.transferOut ? `It charges ${money(b.fees.transferOut)} per holding to leave. Ask ${esc(best.name)} whether it refunds exit fees.` : "Moving out is free.";
         move = `<div class="move bad"><b>Already have an account here? Move it.</b> ${esc(best.name)} is Fresh and costs ${money0(costOf(best))} a year for you. ${out}</div>`;
       } else if (save >= 50) {
-        move = `<div class="move"><b>Moving would save you about ${money0(save)} a year.</b> ${esc(best.name)} is the better fit for ${esc(D.profiles[ans.goal].phrase)}. <a href="#compare-${b.id}-${best.id}">Compare the two</a></div>`;
+        move = `<div class="move"><b>You're leaving ${money0(save)} a year on the table.</b> ${esc(best.name)} is the better fit for ${esc(D.profiles[ans.goal].phrase)}. <a href="#compare-${b.id}-${best.id}">Compare the two</a></div>`;
       } else if (b.ev.fit[ans.goal].ok) {
-        move = `<div class="move good"><b>If you're already here, stay.</b> Moving to ${esc(best.name)} would save under £50 a year. It isn't worth the paperwork.</div>`;
+        move = `<div class="move good"><b>Already here? Stay.</b> Switching to ${esc(best.name)} saves under £50 a year. Not worth the paperwork.</div>`;
       }
     }
 
@@ -271,8 +275,8 @@
       ? `<li class="no wide"><span>${PROFILE_IDS.map((pid) => D.profiles[pid].name).join(" and ")}</span><b>Not a good fit: ${esc(fl[0].reason.toLowerCase())}</b></li>`
       : PROFILE_IDS.map((pid) => { const f = e.fit[pid]; return `<li class="${f.ok ? "ok" : "no"}"><span>${esc(D.profiles[pid].name)}</span><b>${f.ok ? "Good fit" : esc(f.reason)}</b></li>`; }).join("");
 
-    const good = b.copy.good.length ? `<div class="gb"><h3>Good</h3><ul class="ticks">${b.copy.good.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : "";
-    const bad = b.copy.bad.length ? `<div class="gb"><h3>${good ? "Not so good" : "What we found"}</h3><ul class="crosses">${b.copy.bad.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : "";
+    const good = b.copy.good.length ? `<div class="gb"><h3>The good</h3><ul class="ticks">${b.copy.good.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : "";
+    const bad = b.copy.bad.length ? `<div class="gb"><h3>${good ? "The catch" : "What we found"}</h3><ul class="crosses">${b.copy.bad.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : "";
 
     return `<section class="broker">
       <div class="wrap">
@@ -281,9 +285,10 @@
           <div class="bh-main">
             <div class="bh-verdict">${mark(v, 72)}<span class="bh-word v-${v}">${WORD[v]}</span></div>
             <h1>${esc(b.name)}</h1>
-            <p class="bh-line">${esc(b.oneLiner)}</p>
+            <p class="bh-line">${esc(v === "rotten" && b.copy.rotten ? b.copy.rotten : b.oneLiner)}</p>
+            ${b.copy.receipt && v === "fresh" ? `<p class="receipt"><b>What happened when we tried it:</b> ${esc(b.copy.receipt)}</p>` : ""}
             <p class="bh-proof">${v === "unrated" ? `Last tested ${fmtDate(b.testedOn)}` : `Passed ${e.passed} of 100 tests${e.inv != null ? ` · ${e.inv}% of ${b.reviews.verified.toLocaleString("en-GB")} verified customers recommend it` : ""} · Tested ${fmtDate(b.testedOn)}`}</p>
-            ${e.split ? `<p class="split"><b>Our tests and its customers disagree.</b> ${esc(b.splitNote || "")}</p>` : ""}
+            ${e.split && b.splitNote ? `<p class="split"><b>Our tests and its customers disagree.</b> ${esc(b.splitNote || "")}</p>` : ""}
           </div>
           <aside class="bh-side">${side}</aside>
         </div>
@@ -291,7 +296,7 @@
         ${good || bad ? `<div class="gbs">${good}${bad}</div>` : ""}
         ${fits ? `<ul class="fits">${fits}</ul>` : ""}
         <div class="details">
-          <h2>The details</h2>
+          <h2>The receipts</h2>
           ${e.triggers.map((tr) => `<details open><summary>Why it's Rotten</summary><div class="dbody"><p>${esc(tr.evidence)}</p><p class="fine">Evidence logged ${fmtDate(tr.d)}, checked by a second analyst and by our lawyers before publishing. This is automatic Rotten rule ${D.triggers[tr.type].n} of 7.</p></div></details>`).join("")}
           <details><summary>Fees <span>${money0(cost)} a year for you</span></summary><div class="dbody">${feeDetail(b)}</div></details>
           <details><summary>Our 100 tests <span>${e.passed} passed</span></summary><div class="dbody">${testDetail(b)}</div></details>
@@ -378,12 +383,12 @@
     const list = BROKERS.filter((b) => b.ev.verdict === "rotten");
     return `<section class="wrap page narrow">
       <a class="back" href="#home">All brokers</a>
-      <h1>Rotten brokers and scam warnings</h1>
-      <p class="lede">If a firm contacted you first, be careful. Most scams copy the name of a real broker.</p>
+      <h1>If someone messaged you about investing, read this first.</h1>
+      <p class="lede">Real brokers don't slide into your DMs. Scammers copy real brokers' names. Here's who the regulator has flagged, and the brokers we tested and would never use.</p>
       <h2>Firms the regulator has warned about</h2>
       <ul class="warnlist">${D.flagged.map((f) => `<li><b>${esc(f.name)}</b><span>${esc(f.note)}</span><small>Added ${fmtDate(f.d)}</small></li>`).join("")}</ul>
       <h2>Brokers we tested and would not use</h2>
-      <div class="lis">${list.map((b) => `<a class="li" href="#broker-${b.id}">${mark("rotten", 28)}<span class="li-main"><span class="li-name">${esc(b.name)}</span><span class="li-note">${esc(b.ev.reason)}</span></span></a>`).join("")}</div>
+      <div class="lis">${list.map((b) => `<a class="li" href="#broker-${b.id}">${mark("rotten", 28)}<span class="li-main"><span class="li-name">${esc(b.name)}</span><span class="li-note">${esc(b.copy.rotten || b.ev.reason)}</span></span></a>`).join("")}</div>
     </section>`;
   }
 
@@ -391,7 +396,7 @@
     return `<section class="wrap page narrow prose">
       <a class="back" href="#home">All brokers</a>
       <h1>How we test</h1>
-      <p class="lede">An analyst opens a real account at each broker with our money. Over at least 30 days they pay in, buy, sell, convert currency, contact support on every channel, and take money out. Then they run the same 100 pass/fail tests on every broker.</p>
+      <p class="lede">We open an account like you would. With our own money. Then we spend a month poking it: pay in, buy, sell, swap currency, complain, and try to get the money back out. Every broker gets the same 100 pass/fail tests.</p>
       <h2>Fresh or Rotten</h2>
       <p>${mark("fresh", 22)} <b>Fresh</b> means it passed at least 60 of the 100 tests and our safety check. Good enough to stop researching.</p>
       <p>${mark("rotten", 22)} <b>Rotten</b> means it failed more than 40, or broke one of seven rules that make a broker Rotten whatever else it does well:</p>
@@ -410,8 +415,8 @@
   function moneyPage() {
     return `<section class="wrap page narrow prose">
       <a class="back" href="#home">All brokers</a>
-      <h1>How we make money</h1>
-      <p class="lede">Some brokers pay us when you open and fund an account. Here's what we do so that money never reaches a verdict.</p>
+      <h1>Yes, brokers pay us. Here's why it doesn't matter.</h1>
+      <p class="lede">Some brokers pay us when you open and fund an account. Six rules keep that money a long way from any verdict.</p>
       <p class="stat"><span>${D.money.clicksToUnpaid}%</span> of the people we sent to a broker in ${esc(D.money.quarter)} went to one that pays us nothing.</p>
       <ol>
         <li><b>Rotten brokers get no link.</b> Their affiliate deal ends the day they turn Rotten.</li>
@@ -445,10 +450,10 @@
     const b = BY_ID[id];
     const m = document.getElementById("modal");
     m.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="m-t">
-      <h2 id="m-t">Next, ${esc(b.name)}'s sign-up page</h2>
+      <h2 id="m-t">Next stop: ${esc(b.name)}'s sign-up page</h2>
       <p>This is a demo and ${esc(b.name)} is made up, so there's no real page to send you to.</p>
       <p class="sheet-k">Once your account is open</p>
-      <ol class="steps"><li><b>Set up a monthly transfer</b> for the day after payday.</li><li><b>Buy one global index fund.</b> For most people, one is enough.</li><li><b>Stop checking.</b> Once a year is plenty.</li></ol>
+      <ol class="steps"><li><b>Set up a monthly transfer</b> for the day after payday.</li><li><b>Buy one global index fund.</b> Just one. Seriously.</li><li><b>Move the app off your home screen.</b> Check once a year. Boring is the point.</li></ol>
       <button class="btn" data-close>Got it</button>
     </div>`;
     m.hidden = false;

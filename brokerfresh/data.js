@@ -498,3 +498,24 @@ window.BF.copy = {
                  good: [],
                  bad: ["We haven't tested it in over a year"] }
 };
+
+/*
+  What actually happened when we tested each broker, in one line.
+  receipt: shown for Fresh brokers. rotten: replaces the rule text for Rotten ones.
+*/
+(function (c) {
+  const add = (id, o) => Object.assign(c[id], o);
+  add("oakfield",    { receipt: "We paid in £2,000, then asked for it back. It landed in 2 days. No fee. No phone call." });
+  add("larchway",    { receipt: "We rang with a basic ISA question at 4pm on a Friday. A human picked up in 4 minutes." });
+  add("brightwater", { receipt: "They walked us through an ISA transfer on the phone, step by step. Zero stress." });
+  add("tollgate",    { receipt: "We paid £0 to trade. Then we made a complaint. Nine days of silence." });
+  add("nimbusvest",  { receipt: "Earlier this year withdrawals took a week. We retested in November: next day." });
+  add("hollowbrook", { receipt: "We phoned to buy a bond. A person placed the trade while we waited on the line." });
+  add("kestrel",     { receipt: "The cheapest US trades we tested. Also the only app that pitched us CFDs twice in one week." });
+  add("ardwyn",      { rotten: "Wouldn't let us move our ISA out. You can check in, but you can't leave." });
+  add("zenvoro",     { rotten: "Took 14 business days and 3 chasers to give our £2,000 back." });
+  add("saltmarsh",   { rotten: "Pricey on almost every fee. Then £25 per fund to leave." });
+  add("glimmertrade",{ rotten: "Charged us £4.99 a month for a fee that isn't on its fee page." });
+  add("quintavo",    { rotten: "Not licensed in the UK. If it goes under, your money goes with it." });
+  add("rookery",     { rotten: "We haven't tested it in over a year, so we won't guess." });
+})(window.BF.copy);

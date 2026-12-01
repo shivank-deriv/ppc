@@ -49,6 +49,15 @@ Four rules: one question, one answer, one number, one button.
 
 Spec rules the code enforces: Rotten brokers have no sign-up button; every button says whether we're paid; verdicts expire after 12 months; when tests and customers disagree by 25 points or more, the broker page says so; if moving would save under £50 a year, it says to stay. The spec's Top Pick verdict was removed in v2.
 
+## Copy (v3)
+
+The words follow the same rule as the layout: show what happened, not the rule it broke.
+
+- **The hero is the story:** "We gave 13 brokers our money. Then we tried to get it back." Both counts come from the data.
+- **Each Fresh broker has a receipt**, one line of what happened when we tested it (`copy.<id>.receipt` in `data.js`). Each Rotten broker has its own one-line story (`copy.<id>.rotten`) in place of the generic rule text.
+- **The answer card shows the cost of the wrong pick:** how much more the average broker we tested would take over 10 years, for your answers.
+- **Disclosure is said plainly:** "Yes, some brokers pay us. Here's the catch: they can't buy a verdict."
+
 ## Pages
 
 | Hash | Page |
