@@ -274,6 +274,13 @@
    "fees": null,
    "payments": null,
    "accounts": "https://deriv.com/terms-and-conditions/general-terms-of-use"
+  },
+  "field_sources": {
+   "offer.default.deposit_bonus_lockin": {
+    "url": "https://deriv.com/promotions",
+    "quote": "we'll automatically add 20% in trading credit — up to $100 — with no minimum volume requirements",
+    "observed": "2026-12-01"
+   }
   }
  },
  "signals": [

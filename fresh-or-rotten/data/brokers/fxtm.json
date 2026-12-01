@@ -128,8 +128,8 @@
    "min_deposit_usd": 200,
    "eurusd_allin_pips": null,
    "swap_free": true,
-   "withdrawal_fee": false,
-   "deposit_fee": false,
+   "withdrawal_fee": true,
+   "deposit_fee": true,
    "inactivity_fee_first_12m": true,
    "withdrawal_processing_hours": null,
    "min_withdrawal_usd": null,
@@ -235,8 +235,8 @@
   },
   "field_sources": {
    "offer.default.withdrawal_fee": {
-    "url": "https://www.fxtm.com/en/trading/accounts/",
-    "quote": "FXTM doesn’t charge fees on deposits or withdrawals. Your payment provider may add charges for certain methods or amounts.",
+    "url": "https://www.fxtm.com/en/trading/terms/",
+    "quote": "Deposits and withdrawals less than $30 incur a $3 processing fee.",
     "observed": "2026-12-01"
    },
    "offer.by_country.KE.local_currency_account": {
@@ -277,6 +277,16 @@
    "offer.by_country.CO.local_currency_account": {
     "url": "https://www.fxtm.com/en/trading/accounts/",
     "quote": "NGN (Nigeria only)",
+    "observed": "2026-12-01"
+   },
+   "offer.default.deposit_fee": {
+    "url": "https://www.fxtm.com/en/trading/terms/",
+    "quote": "Deposits and withdrawals less than $30 incur a $3 processing fee.",
+    "observed": "2026-12-01"
+   },
+   "offer.default.inactivity_fee_first_12m": {
+    "url": "https://www.fxtm.com/en/trading/terms/deposits-withdrawals/",
+    "quote": "When an account has been deemed inactive (no trading activity) for a period of 3 months, we will apply an inactivity fee of 10 EUR/ USD/ GBP.",
     "observed": "2026-12-01"
    }
   }

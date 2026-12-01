@@ -1,0 +1,120 @@
+{
+ "findings": [],
+ "unresolved": [
+  {
+   "path": "offer.default.eurusd_allin_pips",
+   "reason": "spreads-swaps page has a \"Typical Spread\" column but its FOREX table rows were again not captured (header row only); the only figures on fetched pages are Classic \"Spreads From 1.6 pips\", a minimum not a typical value"
+  },
+  {
+   "path": "offer.by_country.NG.local_methods",
+   "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
+  },
+  {
+   "path": "offer.by_country.KE.local_methods",
+   "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
+  },
+  {
+   "path": "offer.by_country.ZA.local_methods",
+   "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
+  },
+  {
+   "path": "offer.by_country.IN.local_methods",
+   "reason": "tickmill.com footer states its services are not directed at persons in India; deposit-and-withdrawal page names no methods (logos only)"
+  },
+  {
+   "path": "offer.by_country.BR.local_methods",
+   "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
+  },
+  {
+   "path": "offer.by_country.MX.local_methods",
+   "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
+  },
+  {
+   "path": "offer.by_country.CO.local_methods",
+   "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
+  },
+  {
+   "path": "offer.by_country.NG.accepts_local_id",
+   "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
+  },
+  {
+   "path": "offer.by_country.KE.accepts_local_id",
+   "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
+  },
+  {
+   "path": "offer.by_country.ZA.accepts_local_id",
+   "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
+  },
+  {
+   "path": "offer.by_country.IN.accepts_local_id",
+   "reason": "tickmill.com footer states its services are not directed at persons in India; no fetched page lists accepted identity documents"
+  },
+  {
+   "path": "offer.by_country.ID.accepts_local_id",
+   "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
+  },
+  {
+   "path": "offer.by_country.MY.accepts_local_id",
+   "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
+  },
+  {
+   "path": "offer.by_country.VN.accepts_local_id",
+   "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
+  },
+  {
+   "path": "offer.by_country.BR.accepts_local_id",
+   "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
+  },
+  {
+   "path": "offer.by_country.MX.accepts_local_id",
+   "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
+  },
+  {
+   "path": "offer.by_country.CO.accepts_local_id",
+   "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
+  },
+  {
+   "path": "entities.tickmill-za.compensation",
+   "reason": "no scheme or insurance is attributed to Tickmill South Africa (Pty) Ltd: the licences page names schemes only for the UK and EU entities, and the Lloyd's insurance link on safety-of-funds is the Tickmill Seychelles certificate"
+  },
+  {
+   "path": "entities.tickmill-za.segregation",
+   "reason": "safety-of-funds page states this for the group in general and adds that protections \"depend on the Tickmill entity with which a client holds an account\"; nothing attributes it to Tickmill South Africa (Pty) Ltd specifically"
+  },
+  {
+   "path": "entities.tickmill-za.negative_balance_protection",
+   "reason": "safety-of-funds page states this for the group in general and adds that protections \"depend on the Tickmill entity with which a client holds an account\"; nothing attributes it to Tickmill South Africa (Pty) Ltd specifically"
+  },
+  {
+   "path": "entities.tickmill-sc.compensation",
+   "reason": "page states insurance but not for which entity; the certificate PDF was not fetched"
+  }
+ ],
+ "fetch_next": [
+  {
+   "url": "https://www.tickmill.com/instruments/forex",
+   "topic": "fees",
+   "why": "forex instrument table: typical/average EURUSD spread on the Classic account"
+  },
+  {
+   "url": "https://www.tickmill.com/files/collections/pdf/evidence-of-insurance-certificate-tickmill-seychelles-2026-2027.pdf",
+   "topic": "legal",
+   "why": "confirms which entity and which clients the Lloyd's insurance covers (Tickmill Ltd Seychelles; whether South Africa is included)"
+  },
+  {
+   "url": "https://www.tickmill.com/about/faq",
+   "topic": "payments",
+   "why": "FAQ: accepted identity documents, payment methods by country"
+  },
+  {
+   "url": "https://www.tickmill.com/about/legal-documents",
+   "topic": "legal",
+   "why": "per-entity documents for Tickmill South Africa (Pty) Ltd: segregation, negative balance protection, compensation"
+  },
+  {
+   "url": "https://www.tickmill.com/trading/classic-account",
+   "topic": "fees",
+   "why": "Classic account page may state typical EURUSD spread"
+  }
+ ]
+}

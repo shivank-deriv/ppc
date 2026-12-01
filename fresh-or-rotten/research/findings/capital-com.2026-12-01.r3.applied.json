@@ -1,0 +1,136 @@
+{
+  "findings": [],
+  "unresolved": [
+    {
+      "path": "offer.default.swap_free",
+      "reason": "not on any fetched page: no en-int page mentions a swap-free or Islamic account (fees page only describes the overnight fee)"
+    },
+    {
+      "path": "entities.capital-bs.compensation",
+      "reason": "not on any fetched page: the en-int security-measures page covers segregation and negative balance protection but states no compensation scheme or insurance"
+    },
+    {
+      "path": "offer.by_country.NG.local_methods",
+      "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
+    },
+    {
+      "path": "offer.by_country.KE.local_methods",
+      "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
+    },
+    {
+      "path": "offer.by_country.ZA.local_methods",
+      "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
+    },
+    {
+      "path": "offer.by_country.MY.local_methods",
+      "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
+    },
+    {
+      "path": "offer.by_country.VN.local_methods",
+      "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
+    },
+    {
+      "path": "offer.by_country.BR.local_methods",
+      "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
+    },
+    {
+      "path": "offer.by_country.MX.local_methods",
+      "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
+    },
+    {
+      "path": "offer.by_country.CO.local_methods",
+      "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
+    },
+    {
+      "path": "offer.by_country.KE.local_currency_account",
+      "reason": "not on any fetched page: en-int pages name only USD/EUR/GBP in deposit minimums and give no list of account currencies; no page naming a Kenyan or South African entity was fetched"
+    },
+    {
+      "path": "offer.by_country.ZA.local_currency_account",
+      "reason": "not on any fetched page: en-int pages name only USD/EUR/GBP in deposit minimums and give no list of account currencies; no page naming a Kenyan or South African entity was fetched"
+    },
+    {
+      "path": "offer.by_country.NG.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.KE.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.ZA.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.MY.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.VN.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.BR.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.MX.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.CO.accepts_local_id",
+      "reason": "not on any fetched page: no page lists accepted identity documents"
+    },
+    {
+      "path": "entities.capital-ke.compensation",
+      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
+    },
+    {
+      "path": "entities.capital-za.compensation",
+      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
+    },
+    {
+      "path": "entities.capital-ke.segregation",
+      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
+    },
+    {
+      "path": "entities.capital-ke.negative_balance_protection",
+      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
+    },
+    {
+      "path": "entities.capital-za.segregation",
+      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
+    },
+    {
+      "path": "entities.capital-za.negative_balance_protection",
+      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
+    }
+  ],
+  "fetch_next": [
+    {
+      "url": "https://capital.com/en-int/help",
+      "topic": "payments",
+      "why": "help centre: payment methods by country, account currencies, accepted ID documents, swap-free/Islamic account"
+    },
+    {
+      "url": "https://help.capitalccbah.com/hc/en-us/articles/9626872797074-What-is-the-minimum-withdrawal-amount",
+      "topic": "payments",
+      "why": "Bahamas-entity help centre article linked from the fees page; entry to per-method payment details"
+    },
+    {
+      "url": "https://capital.com/terms-and-conditions-bah",
+      "topic": "legal",
+      "why": "Capital Com Online Investments Ltd terms: compensation scheme or insurance, swap-free terms"
+    },
+    {
+      "url": "https://capital.com/en-int/about-us/our-offices",
+      "topic": "legal",
+      "why": "which entities and local sites exist for Kenya and South Africa"
+    },
+    {
+      "url": "https://capital.com/en-int/sitemap",
+      "topic": "accounts",
+      "why": "find the Islamic/swap-free account page and payment-methods page if they exist"
+    }
+  ]
+}

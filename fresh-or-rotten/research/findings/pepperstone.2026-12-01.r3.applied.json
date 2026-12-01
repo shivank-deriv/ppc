@@ -1,0 +1,167 @@
+{
+  "findings": [
+    {
+      "path": "entities.pepperstone-ke.negative_balance_protection",
+      "value": true,
+      "url": "https://pepperstone.com/en-af/ways-to-trade/cfd-trading/",
+      "quote": "In accordance with regulatory rules, Pepperstone provides negative balance protection to retail clients, ensuring you cannot lose more than your account balance."
+    }
+  ],
+  "unresolved": [
+    {
+      "path": "offer.default.min_withdrawal_usd",
+      "reason": "en-ae withdrawals table still shows \"No minimum\" for every method under a column headed \"Withdrawal fee\", so no minimum withdrawal amount is clearly stated; the en-af (Kenya) pricing table has a \"Minimum deposit\" column but no minimum-withdrawal column"
+    },
+    {
+      "path": "entities.pepperstone-bs.compensation",
+      "reason": "no scheme or insurance stated for Pepperstone Markets Limited: en-ae funding and withdrawals pages have a \"Client compensation scheme\" heading that only says segregated client money is covered by \"the requirements under Corporations Act 2001 (Cth)\", which is Australian law and not a compensation scheme"
+    },
+    {
+      "path": "offer.by_country.NG.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.ZA.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.IN.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.ID.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.MY.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.VN.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.BR.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.MX.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
+    },
+    {
+      "path": "offer.by_country.CO.local_methods",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
+    },
+    {
+      "path": "entities.pepperstone-ke.compensation",
+      "reason": "not on any fetched page: the six en-af pages naming Pepperstone Markets Kenya Limited mention no compensation scheme or insurance"
+    },
+    {
+      "path": "offer.by_country.NG.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.KE.local_currency_account",
+      "reason": "en-af pages now fetched name the Kenyan entity but none lists account base currencies; the accounts page only says the minimum is \"$10 or your local equivalent\""
+    },
+    {
+      "path": "offer.by_country.ZA.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.IN.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.ID.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.MY.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.VN.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.BR.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.MX.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.CO.local_currency_account",
+      "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
+    },
+    {
+      "path": "offer.by_country.NG.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.KE.accepts_local_id",
+      "reason": "en-af cfd-trading page only says applicants must \"share some documentation to verify your identity\"; no fetched page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.ZA.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.IN.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.ID.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.MY.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.VN.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.BR.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.MX.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    },
+    {
+      "path": "offer.by_country.CO.accepts_local_id",
+      "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
+    }
+  ],
+  "fetch_next": [
+    {
+      "url": "https://pepperstone.com/en-af/help-and-support/",
+      "topic": "payments",
+      "why": "Kenya entity support/FAQ hub: account base currencies (KES?), accepted ID documents, minimum withdrawal"
+    },
+    {
+      "url": "https://eu-assets.contentstack.com/v3/assets/bltaec35894448c7261/blt93b51003a35b4a3a/PEP_KENYA_Ts&Cs.pdf",
+      "topic": "legal",
+      "why": "Pepperstone Markets Kenya Limited terms: any compensation scheme or insurance, client money, account currencies"
+    },
+    {
+      "url": "https://pepperstone.com/en-ae/about-us/how-we-protect-you",
+      "topic": "legal",
+      "why": "whether any compensation scheme or insurance covers Pepperstone Markets Limited (SCB) retail clients"
+    },
+    {
+      "url": "https://pepperstone.com/en-ae/support",
+      "topic": "payments",
+      "why": "funding and withdrawal FAQs: minimum withdrawal amount, accepted identity documents"
+    },
+    {
+      "url": "https://pepperstone.com/global/support/how-do-i-open-another-live-account/",
+      "topic": "accounts",
+      "why": "entry into the /global/ support site, which is not UAE-localised: account currencies and payment methods by country, ID documents"
+    }
+  ]
+}

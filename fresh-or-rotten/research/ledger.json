@@ -25,6 +25,19 @@
     "unavailable": 34
    },
    "checkedShare": 56.7
+  },
+  {
+   "n": 3,
+   "at": "2026-12-01",
+   "note": "Round 2: re-crawl with accordions opened and exact entity matching; 5 brokers",
+   "tally": {
+    "fresh": 6,
+    "certified": 0,
+    "rotten": 84,
+    "unrated": 376,
+    "unavailable": 34
+   },
+   "checkedShare": 56.7
   }
  ],
  "brokers": {
@@ -188,7 +201,7 @@
      "status": 200,
      "bytes": 13646,
      "file": "3bdb7f35d108.txt",
-     "title": "The trading week ahead: Do Nvidia\u2019s earnings even matter? Anthropic\u2019s IPO and the battle to price risk | Pepperstone",
+     "title": "The trading week ahead: Do Nvidia’s earnings even matter? Anthropic’s IPO and the battle to price risk | Pepperstone",
      "at": "2026-12-01"
     },
     "https://pepperstone.com/en-au/insights/market-analysis/equities/nvidia-leadership-crisis-ai-stocks-anthropic-pre-ipo-pricing-holds": {
@@ -370,7 +383,7 @@
      "status": 200,
      "bytes": 11040,
      "file": "72c61d1d4a7e.txt",
-     "title": "Trading accounts\u00a0 | Pepperstone",
+     "title": "Trading accounts  | Pepperstone",
      "at": "2026-12-01"
     },
     "https://pepperstone.com/en-af/ways-to-trade/trading-accounts/": {
@@ -381,7 +394,7 @@
      "status": 200,
      "bytes": 11682,
      "file": "eb07f758eeea.txt",
-     "title": "Trading accounts\u00a0 | Pepperstone",
+     "title": "Trading accounts  | Pepperstone",
      "at": "2026-12-01",
      "entities": [
       "pepperstone-ke"
@@ -403,7 +416,9 @@
     },
     "https://pepperstone.com/en-af/ways-to-trade/cfd-trading/": {
      "fails": 0,
-     "yielded": [],
+     "yielded": [
+      "negative_balance_protection"
+     ],
      "topic": "fees",
      "state": "ok",
      "status": 200,
@@ -452,202 +467,202 @@
      "url": "https://pepperstone.com/en-ae/trading/costs-and-fees"
     },
     "entities.pepperstone-bs.compensation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no compensation scheme or insurance is mentioned; the en-af pages also name only Pepperstone Markets Kenya Limited in their text, not Pepperstone Markets Limited"
+     "reason": "no scheme or insurance stated for Pepperstone Markets Limited: en-ae funding and withdrawals pages have a \"Client compensation scheme\" heading that only says segregated client money is covered by \"the requirements under Corporations Act 2001 (Cth)\", which is Australian law and not a compensation scheme"
     },
     "offer.default.min_withdrawal_usd": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: pricing page says only \"0 fees for deposits or withdrawals\" and its \"Deposits and withdrawals\" section is collapsed (content not captured); no minimum withdrawal amount stated"
+     "reason": "en-ae withdrawals table still shows \"No minimum\" for every method under a column headed \"Withdrawal fee\", so no minimum withdrawal amount is clearly stated; the en-af (Kenya) pricing table has a \"Minimum deposit\" column but no minimum-withdrawal column"
     },
     "entities.pepperstone-ke.compensation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no page naming Pepperstone Markets Kenya Limited mentions a compensation scheme or insurance; legal-documents page shows only a collapsed \"Kenya legal documentation\" dropdown"
+     "reason": "not on any fetched page: the six en-af pages naming Pepperstone Markets Kenya Limited mention no compensation scheme or insurance"
     },
     "entities.pepperstone-ke.negative_balance_protection": {
-     "attempts": 1,
-     "state": "unresolved",
+     "state": "filled",
+     "attempts": 2,
      "last": "2026-12-01",
-     "reason": "en-af pricing page lists the FAQ \"Is negative balance protection available?\" and cfd-trading lists \"Can I lose more money than I deposit?\" but both answers are collapsed and were not captured"
+     "url": "https://pepperstone.com/en-af/ways-to-trade/cfd-trading/"
     },
     "offer.by_country.NG.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "en-af home page shows funding methods only as logo labels (Mastercard, Googlepay, Applepay, Paypal, Bank transfer, MPESA, Visa) with no country attribution; MPESA is Kenyan and nothing local to NG is named; en-af funding-methods page returned 404"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
     },
     "offer.by_country.ZA.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "en-af home page shows funding methods only as logo labels (Mastercard, Googlepay, Applepay, Paypal, Bank transfer, MPESA, Visa) with no country attribution; MPESA is Kenyan and nothing local to ZA is named; en-af funding-methods page returned 404"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
     },
     "offer.by_country.IN.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to IN; no en-af payments page was fetched (funding-methods 404)"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
     },
     "offer.by_country.ID.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to ID; no en-af payments page was fetched (funding-methods 404)"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
     },
     "offer.by_country.MY.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to MY; no en-af payments page was fetched (funding-methods 404)"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
     },
     "offer.by_country.VN.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to VN; no en-af payments page was fetched (funding-methods 404)"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
     },
     "offer.by_country.BR.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to BR; no en-af payments page was fetched (funding-methods 404)"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
     },
     "offer.by_country.MX.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to MX; no en-af payments page was fetched (funding-methods 404)"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
     },
     "offer.by_country.CO.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to CO; no en-af payments page was fetched (funding-methods 404)"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; with accordions opened they still list only UAE methods (Visa, Mastercard, Mashreq Bank, Barclays Bank, Apple Pay, Google Pay, Crypto) and nothing local to this country"
     },
     "offer.by_country.NG.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a NG local-currency account exists"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
     },
     "offer.by_country.KE.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a KE local-currency account exists"
+     "reason": "en-af pages now fetched name the Kenyan entity but none lists account base currencies; the accounts page only says the minimum is \"$10 or your local equivalent\""
     },
     "offer.by_country.ZA.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a ZA local-currency account exists"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
     },
     "offer.by_country.IN.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a IN local-currency account exists"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
     },
     "offer.by_country.ID.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a ID local-currency account exists"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
     },
     "offer.by_country.MY.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a MY local-currency account exists"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
     },
     "offer.by_country.VN.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a VN local-currency account exists"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
     },
     "offer.by_country.BR.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a BR local-currency account exists"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
     },
     "offer.by_country.MX.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a MX local-currency account exists"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
     },
     "offer.by_country.CO.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a CO local-currency account exists"
+     "reason": "only the UAE-localised en-ae pages name the serving entity; their account-currency list (GBP, USD, EUR, AUD, AED) is the UAE view and cannot show what is offered in this country"
     },
     "offer.by_country.NG.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+     "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
     },
     "offer.by_country.KE.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+     "reason": "en-af cfd-trading page only says applicants must \"share some documentation to verify your identity\"; no fetched page lists accepted identity documents"
     },
     "offer.by_country.ZA.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+     "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
     },
     "offer.by_country.IN.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+     "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
     },
     "offer.by_country.ID.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+     "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
     },
     "offer.by_country.MY.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+     "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
     },
     "offer.by_country.VN.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+     "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
     },
     "offer.by_country.BR.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+     "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
     },
     "offer.by_country.MX.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+     "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
     },
     "offer.by_country.CO.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
+     "reason": "not on any fetched page: no entity-naming page lists accepted identity documents"
     }
    },
    "lastCrawl": {
@@ -683,6 +698,36 @@
      "url": "https://pepperstone.com/en-af/legal-documents/",
      "topic": "legal",
      "why": "Already-fetched page: the \"Kenya legal documentation (Pepperstone Markets Kenya Limited)\" dropdown is collapsed; its document links (terms, PDS/RDN) should answ",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://pepperstone.com/en-af/help-and-support/",
+     "topic": "payments",
+     "why": "Kenya entity support/FAQ hub: account base currencies (KES?), accepted ID documents, minimum withdrawal",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://eu-assets.contentstack.com/v3/assets/bltaec35894448c7261/blt93b51003a35b4a3a/PEP_KENYA_Ts&Cs.pdf",
+     "topic": "legal",
+     "why": "Pepperstone Markets Kenya Limited terms: any compensation scheme or insurance, client money, account currencies",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://pepperstone.com/en-ae/about-us/how-we-protect-you",
+     "topic": "legal",
+     "why": "whether any compensation scheme or insurance covers Pepperstone Markets Limited (SCB) retail clients",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://pepperstone.com/en-ae/support",
+     "topic": "payments",
+     "why": "funding and withdrawal FAQs: minimum withdrawal amount, accepted identity documents",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://pepperstone.com/global/support/how-do-i-open-another-live-account/",
+     "topic": "accounts",
+     "why": "entry into the /global/ support site, which is not UAE-localised: account currencies and payment methods by country, ID documents",
      "from": "2026-12-01"
     }
    ],
@@ -965,136 +1010,136 @@
      "url": "https://www.tickmill.com/trading/accounts-overview"
     },
     "offer.default.eurusd_allin_pips": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "spreads-swaps page has a \"Typical Spread\" column but the table rows were not captured (loaded by script); the only figure on fetched pages is Classic \"Spreads From 1.6 pips\", a minimum not a typical value"
+     "reason": "spreads-swaps page has a \"Typical Spread\" column but its FOREX table rows were again not captured (header row only); the only figures on fetched pages are Classic \"Spreads From 1.6 pips\", a minimum not a typical value"
     },
     "entities.tickmill-sc.compensation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "safety-of-funds page says funds are insured by Lloyd's of London ($20,000 to $1,000,000) but does not say which Tickmill entity's clients are covered, and states protections depend on the entity; licences page names schemes only for the UK and EU entities"
+     "reason": "page states insurance but not for which entity; the certificate PDF was not fetched"
     },
     "offer.by_country.NG.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+     "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
     },
     "offer.by_country.KE.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+     "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
     },
     "offer.by_country.ZA.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+     "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
     },
     "offer.by_country.IN.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+     "reason": "tickmill.com footer states its services are not directed at persons in India; deposit-and-withdrawal page names no methods (logos only)"
     },
     "offer.by_country.BR.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+     "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
     },
     "offer.by_country.MX.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+     "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
     },
     "offer.by_country.CO.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposit-and-withdrawal page shows payment methods as logos, so no method names were captured; it only says some options are limited to residents of certain countries"
+     "reason": "deposit-and-withdrawal page still shows each method as a logo with no name (only currencies, limits and times captured, 3 cards before \"Load more\"); it only says \"Some options are only available to residents of certain countries\"; the how-to text names only bank wire, cards, Crypto Payments, Skrill, Neteller, UnionPay, none local to this country"
     },
     "entities.tickmill-za.compensation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "no scheme or insurance is attributed to Tickmill South Africa (Pty) Ltd: the Lloyd's insurance statement names no entity and the licences page names schemes only for the UK and EU entities"
+     "reason": "no scheme or insurance is attributed to Tickmill South Africa (Pty) Ltd: the licences page names schemes only for the UK and EU entities, and the Lloyd's insurance link on safety-of-funds is the Tickmill Seychelles certificate"
     },
     "entities.tickmill-za.segregation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "safety-of-funds page states this for the group in general and adds that protections depend on the entity; nothing attributes it to Tickmill South Africa (Pty) Ltd specifically"
+     "reason": "safety-of-funds page states this for the group in general and adds that protections \"depend on the Tickmill entity with which a client holds an account\"; nothing attributes it to Tickmill South Africa (Pty) Ltd specifically"
     },
     "entities.tickmill-za.negative_balance_protection": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "safety-of-funds page states this for the group in general and adds that protections depend on the entity; nothing attributes it to Tickmill South Africa (Pty) Ltd specifically"
+     "reason": "safety-of-funds page states this for the group in general and adds that protections \"depend on the Tickmill entity with which a client holds an account\"; nothing attributes it to Tickmill South Africa (Pty) Ltd specifically"
     },
     "offer.by_country.NG.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no page lists accepted identity documents"
+     "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
     },
     "offer.by_country.KE.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no page lists accepted identity documents"
+     "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
     },
     "offer.by_country.ZA.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no page lists accepted identity documents"
+     "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
     },
     "offer.by_country.IN.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no page lists accepted identity documents"
+     "reason": "tickmill.com footer states its services are not directed at persons in India; no fetched page lists accepted identity documents"
     },
     "offer.by_country.ID.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no page lists accepted identity documents"
+     "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
     },
     "offer.by_country.MY.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no page lists accepted identity documents"
+     "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
     },
     "offer.by_country.VN.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no page lists accepted identity documents"
+     "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
     },
     "offer.by_country.BR.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no page lists accepted identity documents"
+     "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
     },
     "offer.by_country.MX.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no page lists accepted identity documents"
+     "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
     },
     "offer.by_country.CO.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no page lists accepted identity documents"
+     "reason": "not on any fetched page: accounts-overview only mentions \"automated onboarding and ID verification\"; no page lists accepted identity documents"
     }
    },
    "entry": {
@@ -1107,7 +1152,39 @@
     "ok": 11,
     "digestBytes": 30947
    },
-   "homeFails": 0
+   "homeFails": 0,
+   "hints": [
+    {
+     "url": "https://www.tickmill.com/instruments/forex",
+     "topic": "fees",
+     "why": "forex instrument table: typical/average EURUSD spread on the Classic account",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://www.tickmill.com/files/collections/pdf/evidence-of-insurance-certificate-tickmill-seychelles-2026-2027.pdf",
+     "topic": "legal",
+     "why": "confirms which entity and which clients the Lloyd's insurance covers (Tickmill Ltd Seychelles; whether South Africa is included)",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://www.tickmill.com/about/faq",
+     "topic": "payments",
+     "why": "FAQ: accepted identity documents, payment methods by country",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://www.tickmill.com/about/legal-documents",
+     "topic": "legal",
+     "why": "per-entity documents for Tickmill South Africa (Pty) Ltd: segregation, negative balance protection, compensation",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://www.tickmill.com/trading/classic-account",
+     "topic": "fees",
+     "why": "Classic account page may state typical EURUSD spread",
+     "from": "2026-12-01"
+    }
+   ]
   },
   "avatrade": {
    "pages": {
@@ -1269,157 +1346,157 @@
      "url": "https://capital.com/en-int/ways-to-trade/fees-and-charges"
     },
     "offer.default.swap_free": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: no en-int page mentions a swap-free or Islamic account"
+     "reason": "not on any fetched page: no en-int page mentions a swap-free or Islamic account (fees page only describes the overnight fee)"
     },
     "entities.capital-bs.compensation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched page: the en-int security-measures page covers segregation and negative balance protection but states no compensation scheme or insurance"
     },
     "offer.by_country.NG.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" with no country-specific methods"
+     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
     },
     "offer.by_country.KE.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "served by a local entity and no page naming it was fetched; only en-int (Bahamas entity) pages are in the cache"
+     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
     },
     "offer.by_country.ZA.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "served by a local entity and no page naming it was fetched; only en-int (Bahamas entity) pages are in the cache"
+     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
     },
     "offer.by_country.MY.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" with no country-specific methods"
+     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
     },
     "offer.by_country.VN.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" with no country-specific methods"
+     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
     },
     "offer.by_country.BR.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" with no country-specific methods"
+     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
     },
     "offer.by_country.MX.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" with no country-specific methods"
+     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
     },
     "offer.by_country.CO.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" with no country-specific methods"
+     "reason": "not on any fetched page: en-int pages only say \"Bank transfers, cards, digital wallets\" and name bank cards, Apple Pay and wire transfers, with no country-specific methods"
     },
     "entities.capital-ke.compensation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
     },
     "entities.capital-za.compensation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
     },
     "offer.by_country.KE.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "served by a local entity and no page naming it was fetched; only en-int (Bahamas entity) pages are in the cache"
+     "reason": "not on any fetched page: en-int pages name only USD/EUR/GBP in deposit minimums and give no list of account currencies; no page naming a Kenyan or South African entity was fetched"
     },
     "offer.by_country.ZA.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "served by a local entity and no page naming it was fetched; only en-int (Bahamas entity) pages are in the cache"
+     "reason": "not on any fetched page: en-int pages name only USD/EUR/GBP in deposit minimums and give no list of account currencies; no page naming a Kenyan or South African entity was fetched"
     },
     "entities.capital-ke.segregation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
     },
     "entities.capital-ke.negative_balance_protection": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
     },
     "entities.capital-za.segregation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
     },
     "entities.capital-za.negative_balance_protection": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "no page naming this entity was fetched; all six pages are the en-int site of Capital Com Online Investments Ltd (Bahamas)"
     },
     "offer.by_country.NG.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched page: no page lists accepted identity documents"
     },
     "offer.by_country.KE.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "served by a local entity and no page naming it was fetched; only en-int (Bahamas entity) pages are in the cache"
+     "reason": "not on any fetched page: no page lists accepted identity documents"
     },
     "offer.by_country.ZA.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "served by a local entity and no page naming it was fetched; only en-int (Bahamas entity) pages are in the cache"
+     "reason": "not on any fetched page: no page lists accepted identity documents"
     },
     "offer.by_country.MY.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched page: no page lists accepted identity documents"
     },
     "offer.by_country.VN.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched page: no page lists accepted identity documents"
     },
     "offer.by_country.BR.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched page: no page lists accepted identity documents"
     },
     "offer.by_country.MX.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched page: no page lists accepted identity documents"
     },
     "offer.by_country.CO.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched page: no page lists accepted identity documents"
@@ -1435,7 +1512,39 @@
     "ok": 5,
     "digestBytes": 16350
    },
-   "homeFails": 0
+   "homeFails": 0,
+   "hints": [
+    {
+     "url": "https://capital.com/en-int/help",
+     "topic": "payments",
+     "why": "help centre: payment methods by country, account currencies, accepted ID documents, swap-free/Islamic account",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://help.capitalccbah.com/hc/en-us/articles/9626872797074-What-is-the-minimum-withdrawal-amount",
+     "topic": "payments",
+     "why": "Bahamas-entity help centre article linked from the fees page; entry to per-method payment details",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://capital.com/terms-and-conditions-bah",
+     "topic": "legal",
+     "why": "Capital Com Online Investments Ltd terms: compensation scheme or insurance, swap-free terms",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://capital.com/en-int/about-us/our-offices",
+     "topic": "legal",
+     "why": "which entities and local sites exist for Kenya and South Africa",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://capital.com/en-int/sitemap",
+     "topic": "accounts",
+     "why": "find the Islamic/swap-free account page and payment-methods page if they exist",
+     "from": "2026-12-01"
+    }
+   ]
   },
   "admirals": {
    "pages": {
@@ -1537,7 +1646,10 @@
     },
     "https://www.fxtm.com/en/trading/terms/": {
      "fails": 0,
-     "yielded": [],
+     "yielded": [
+      "withdrawal_fee",
+      "deposit_fee"
+     ],
      "topic": "legal",
      "state": "ok",
      "status": 200,
@@ -1645,7 +1757,9 @@
     },
     "https://www.fxtm.com/en/trading/terms/deposits-withdrawals/": {
      "fails": 0,
-     "yielded": [],
+     "yielded": [
+      "inactivity_fee_first_12m"
+     ],
      "topic": "payments",
      "state": "ok",
      "status": 200,
@@ -1722,9 +1836,9 @@
    "fields": {
     "offer.default.withdrawal_fee": {
      "state": "filled",
-     "attempts": 1,
+     "attempts": 2,
      "last": "2026-12-01",
-     "url": "https://www.fxtm.com/en/trading/accounts/"
+     "url": "https://www.fxtm.com/en/trading/terms/"
     },
     "offer.by_country.KE.local_currency_account": {
      "state": "filled",
@@ -1775,154 +1889,166 @@
      "url": "https://www.fxtm.com/en/trading/accounts/"
     },
     "offer.default.eurusd_allin_pips": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "only 'from'/minimum figures on fetched pages (Rewards Plus 'From 1.5 pips', contract-spec Min Spread for Advantage MT5); no typical or average EURUSD spread"
+     "reason": "only 'from'/minimum figures on fetched pages (Rewards Plus 'From 1.5 pips'; contract-specifications row for EURUSD is under a 'Min Spread' column for Advantage MT5); no typical or average EURUSD spread"
     },
     "offer.default.withdrawal_processing_hours": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; deposits-withdrawals page gives no times and its FAQ answers were not captured"
+     "reason": "deposits-withdrawals page gives no figure: it says 'Processing times differ for each payment method. Refer to the details when logged in to FXTM.', so the times are behind the login"
     },
     "offer.default.min_withdrawal_usd": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; FAQ 'What are the minimum and maximum withdrawal amounts?' is listed but its answer was not captured"
+     "reason": "no minimum stated: the FAQ 'What are the minimum and maximum withdrawal amounts?' was captured this time but answers only 'You can withdraw as much as like'; the trading-terms page says withdrawals under $30 incur a $3 fee, which is a fee threshold not a minimum"
     },
     "offer.default.deposit_bonus_lockin": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "home page advertises a 100% first-deposit welcome bonus in trading credit but the Welcome Bonus terms document was not fetched; no page states withdrawal conditions"
+     "reason": "home page advertises a 100% first-deposit welcome bonus in trading credit but no fetched page states its withdrawal conditions; the 'FXTM Welcome Bonus' terms document is only named on the terms-conditions page and was not fetched"
     },
     "offer.by_country.ZA.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+     "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
     },
     "offer.by_country.IN.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "fxtm.com footer states Exinity Limited does not provide services to residents of India, so no India offer is described on any fetched page"
     },
     "offer.by_country.ID.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+     "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
     },
     "offer.by_country.MY.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+     "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
     },
     "offer.by_country.VN.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+     "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
     },
     "offer.by_country.BR.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+     "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
     },
     "offer.by_country.MX.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+     "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
     },
     "offer.by_country.CO.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "deposits-withdrawals page only says local payment providers exist; no method names or countries on any fetched page"
+     "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
     },
     "entities.exinity-ke.compensation": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; Exinity Capital East Africa appears only in the footer licence line"
+     "reason": "not on any fetched page; Exinity Capital East Africa Ltd appears only in the footer licence line and the fund-safety page was not fetched"
     },
     "offer.by_country.IN.local_currency_account": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "fxtm.com footer states Exinity Limited does not provide services to residents of India, so no India offer is described on any fetched page"
     },
     "entities.exinity-ke.negative_balance_protection": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no page mentions negative balance protection"
+     "reason": "not on any fetched page; no page mentions negative balance protection and the fund-safety page was not fetched"
     },
     "offer.by_country.NG.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no KYC/verification document page was fetched"
+     "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
     },
     "offer.by_country.KE.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no KYC/verification document page was fetched"
+     "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
     },
     "offer.by_country.ZA.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no KYC/verification document page was fetched"
+     "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
     },
     "offer.by_country.IN.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "fxtm.com footer states Exinity Limited does not provide services to residents of India, so no India offer is described on any fetched page"
     },
     "offer.by_country.ID.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no KYC/verification document page was fetched"
+     "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
     },
     "offer.by_country.MY.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no KYC/verification document page was fetched"
+     "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
     },
     "offer.by_country.VN.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no KYC/verification document page was fetched"
+     "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
     },
     "offer.by_country.BR.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no KYC/verification document page was fetched"
+     "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
     },
     "offer.by_country.MX.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no KYC/verification document page was fetched"
+     "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
     },
     "offer.by_country.CO.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no KYC/verification document page was fetched"
+     "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
+    },
+    "offer.default.deposit_fee": {
+     "state": "filled",
+     "attempts": 1,
+     "last": "2026-12-01",
+     "url": "https://www.fxtm.com/en/trading/terms/"
+    },
+    "offer.default.inactivity_fee_first_12m": {
+     "state": "filled",
+     "attempts": 1,
+     "last": "2026-12-01",
+     "url": "https://www.fxtm.com/en/trading/terms/deposits-withdrawals/"
     }
    },
    "entry": {
@@ -1935,7 +2061,39 @@
     "ok": 12,
     "digestBytes": 47702
    },
-   "homeFails": 0
+   "homeFails": 0,
+   "hints": [
+    {
+     "url": "https://www.fxtm.com/en/trading/markets/forex/",
+     "topic": "fees",
+     "why": "forex market page may show a typical or average EURUSD spread per account, not just 'from' figures",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://www.fxtm.com/en/help/",
+     "topic": "payments",
+     "why": "Help Centre: withdrawal processing times, minimum withdrawal, accepted identity documents and local payment methods by country",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://www.fxtm.com/en/about/fund-safety/",
+     "topic": "legal",
+     "why": "negative balance protection and any compensation scheme or insurance, and which Exinity entity they apply to (exinity-ke)",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://www.fxtm.com/en/about/terms-conditions/",
+     "topic": "bonus",
+     "why": "lists the 'FXTM Welcome Bonus' terms and 'Regulations for Non-Trading Operations'; fetched before without links, so the document URLs for bonus withdrawal condi",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://www.fxtm.com/en/trading/accounts/rewards/",
+     "topic": "accounts",
+     "why": "Rewards account page: check for a typical EURUSD spread and deposit-bonus conditions",
+     "from": "2026-12-01"
+    }
+   ]
   },
   "fxpro": {
    "pages": {
@@ -1999,7 +2157,9 @@
     },
     "https://deriv.com/promotions": {
      "fails": 0,
-     "yielded": [],
+     "yielded": [
+      "deposit_bonus_lockin"
+     ],
      "topic": "bonus",
      "state": "ok",
      "status": 200,
@@ -2079,124 +2239,130 @@
    },
    "fields": {
     "offer.default.eurusd_allin_pips": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "not on any fetched page; no forex spread table or trading-specs page was fetched"
+     "reason": "not on any fetched page; no forex spread table or trading-specifications page was fetched (the only fees page is the Synthetic Indices spread promotion)"
     },
     "offer.default.min_withdrawal_usd": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "page gives a range per method, no single figure (cards 10, Mpesa/MTN/Airtel 5, Deriv P2P no minimum stated) and only 10 of 72 methods were captured"
+     "reason": "page gives a range per method, no single figure (cards and Neteller 10, Mpesa/MTN/Vodafone/Airtel/Orange/Moov 5, Deriv P2P no minimum) and only 10 of 72 methods were captured"
     },
     "offer.by_country.NG.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
     },
     "offer.by_country.KE.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
     },
     "offer.by_country.ZA.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
     },
     "offer.by_country.IN.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
     },
     "offer.by_country.ID.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
     },
     "offer.by_country.VN.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
     },
     "offer.by_country.BR.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
     },
     "offer.by_country.MX.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
     },
     "offer.by_country.CO.local_methods": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Airtel, ...) without saying which countries each is available in; only 10 of 72 rows captured"
+     "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
     },
     "offer.by_country.NG.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "only a generic privacy-policy line; not a country KYC statement"
+     "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
     },
     "offer.by_country.KE.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "only a generic privacy-policy line; not a country KYC statement"
+     "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
     },
     "offer.by_country.ZA.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "only a generic privacy-policy line; not a country KYC statement"
+     "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
     },
     "offer.by_country.IN.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "only a generic privacy-policy line; not a country KYC statement"
+     "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
     },
     "offer.by_country.ID.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "only a generic privacy-policy line; not a country KYC statement"
+     "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
     },
     "offer.by_country.VN.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "only a generic privacy-policy line; not a country KYC statement"
+     "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
     },
     "offer.by_country.BR.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "only a generic privacy-policy line; not a country KYC statement"
+     "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
     },
     "offer.by_country.MX.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "only a generic privacy-policy line; not a country KYC statement"
+     "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
     },
     "offer.by_country.CO.accepts_local_id": {
-     "attempts": 1,
+     "attempts": 2,
      "state": "unresolved",
      "last": "2026-12-01",
-     "reason": "only a generic privacy-policy line; not a country KYC statement"
+     "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
+    },
+    "offer.default.deposit_bonus_lockin": {
+     "state": "filled",
+     "attempts": 1,
+     "last": "2026-12-01",
+     "url": "https://deriv.com/promotions"
     }
    },
    "entry": {
@@ -2209,20 +2375,56 @@
     "ok": 6,
     "digestBytes": 22465
    },
-   "homeFails": 0
+   "homeFails": 0,
+   "hints": [
+    {
+     "url": "https://deriv.com/trading-specifications",
+     "topic": "fees",
+     "why": "per-instrument spec table; should give the EURUSD spread on the standard MT5 account",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://deriv.com/markets/forex",
+     "topic": "fees",
+     "why": "forex market page; may state typical or average EURUSD spread",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://deriv.com/terms-and-conditions/funds-and-transfers",
+     "topic": "payments",
+     "why": "funds and transfers terms; may state a single minimum withdrawal and withdrawal rules",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://deriv.com/help-centre",
+     "topic": "payments",
+     "why": "help centre: accepted identity documents per country and which payment methods are available where",
+     "from": "2026-12-01"
+    },
+    {
+     "url": "https://deriv.com/p2p",
+     "topic": "payments",
+     "why": "Deriv P2P page; may list the countries and local currencies / local methods it supports",
+     "from": "2026-12-01"
+    }
+   ]
   }
  },
  "tokens": {
   "security": 2,
   "measures": 2,
-  "ways": 1,
-  "trade": 1,
+  "ways": 2,
+  "trade": 2,
   "fees": 2,
   "charges": 1,
-  "trading": 20,
+  "trading": 24,
   "accounts": 19,
   "costs": 1,
-  "overview": 10
+  "overview": 10,
+  "promotions": 1,
+  "terms": 3,
+  "deposits": 1,
+  "withdrawals": 1
  },
  "blockedHosts": {
   "www.xm.com": {

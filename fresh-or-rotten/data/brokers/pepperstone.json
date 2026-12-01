@@ -35,7 +35,7 @@
    "licence_no": "128",
    "register_url": "https://licensees.cma.or.ke/licenses/5/",
    "segregation": true,
-   "negative_balance_protection": null,
+   "negative_balance_protection": true,
    "compensation": {
     "value": null,
     "detail": "",
@@ -220,6 +220,11 @@
    "entities.pepperstone-bs.negative_balance_protection": {
     "url": "https://pepperstone.com/en-ae/trading/costs-and-fees",
     "quote": "Yes, negative balance protection is a regulatory safeguard for retail traders. If your account balance goes negative, we will restore it to zero as soon as possible.",
+    "observed": "2026-12-01"
+   },
+   "entities.pepperstone-ke.negative_balance_protection": {
+    "url": "https://pepperstone.com/en-af/ways-to-trade/cfd-trading/",
+    "quote": "In accordance with regulatory rules, Pepperstone provides negative balance protection to retail clients, ensuring you cannot lose more than your account balance.",
     "observed": "2026-12-01"
    }
   }

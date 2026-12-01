@@ -10,7 +10,7 @@ import { R, CACHE, FIELDS, B, norm, loadLedger, saveLedger, readJSON, writeJSON,
 const TODAY = new Date().toISOString().slice(0, 10);
 const ledger = loadLedger();
 const dir = path.join(R, 'findings');
-const ids = process.argv.slice(2).length ? process.argv.slice(2) : fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
+const ids = process.argv.slice(2).length ? process.argv.slice(2) : fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !f.endsWith('.applied.json')).map((f) => f.slice(0, -5));
 const typeOk = (t, v) => (t === 'array' ? Array.isArray(v) && v.every((x) => typeof x === 'string') : t === 'number' ? typeof v === 'number' && Number.isFinite(v) && v >= 0 : typeof v === t);
 let acc = 0, rej = 0;
 for (const id of ids) {
@@ -41,7 +41,7 @@ for (const id of ids) {
   for (const u of f.unresolved || []) { const st = (L.fields[u.path] ||= { attempts: 0 }); if (st.state !== 'filled') { st.state = 'unresolved'; st.attempts++; st.last = TODAY; st.reason = u.reason; } }
   for (const h of f.fetch_next || []) if (h && /^https:\/\//.test(h.url || '')) { (L.hints ||= []); if (!L.hints.some((z) => z.url === h.url)) L.hints.push({ url: h.url, topic: h.topic || 'payments', why: String(h.why || '').slice(0, 160), from: TODAY }); }
   b.observed = TODAY; writeJSON(brokerFile(id), b);
-  fs.renameSync(path.join(dir, id + '.json'), path.join(dir, id + '.applied.json'));
+  fs.renameSync(path.join(dir, id + '.json'), path.join(dir, `${id}.${TODAY}.r${ledger.runs.length + 1}.applied.json`));
 }
 saveLedger(ledger);
 console.log(`accepted ${acc}, rejected ${rej}`);
