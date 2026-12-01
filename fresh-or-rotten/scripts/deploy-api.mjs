@@ -13,7 +13,7 @@ const SKIP = new Set(['node_modules', '.next', '.vercel', '.git']);
 const files = [];
 (function walk(dir) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (SKIP.has(e.name)) continue;
+    if (SKIP.has(e.name) || e.name.startsWith('.env')) continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) walk(p); else files.push(p);
   }
