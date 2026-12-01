@@ -1,0 +1,442 @@
+<title>Brokertown</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: a planning-office drawing sheet. Controls in a left margin column, the town model as the main drawing, schedule and inspector beneath it. */
+:root{
+  --paper:#e9eef1; --sheet:#f7f9fa; --ink:#14263a; --ink-2:#506375; --line:#c2cdd6;
+  --blue:#1f5fd0; --leak:#c96f14; --good:#1c7f52; --bad:#b3372c;
+  --t-top:#ffffff; --t-l:#d3dde5; --t-r:#afbdc9; --lot:#dbe3e9;
+  --s-top:#8fb3f4; --s-l:#3f78dd; --s-r:#1f55b8;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --paper:#0d2440; --sheet:#12304f; --ink:#e6f0fa; --ink-2:#9db6cf; --line:#2d5078;
+  --blue:#86b8ff; --leak:#ffb454; --good:#5fd39a; --bad:#ff8f80;
+  --t-top:#44688f; --t-l:#2d4d73; --t-r:#213d5f; --lot:#183a5e;
+  --s-top:#cfe3ff; --s-l:#86b8ff; --s-r:#4d8be0; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --paper:#0d2440; --sheet:#12304f; --ink:#e6f0fa; --ink-2:#9db6cf; --line:#2d5078;
+  --blue:#86b8ff; --leak:#ffb454; --good:#5fd39a; --bad:#ff8f80;
+  --t-top:#44688f; --t-l:#2d4d73; --t-r:#213d5f; --lot:#183a5e;
+  --s-top:#cfe3ff; --s-l:#86b8ff; --s-r:#4d8be0; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:15px/1.5 var(--body);}
+.wrap{max-width:1240px;margin:0 auto;padding-block:28px 56px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-direction:column;gap:24px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.label{font:500 11px/1.2 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2)}
+
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;
+  border-bottom:2px solid var(--ink);padding-bottom:18px}
+.mark{font-weight:800;font-stretch:125%;font-size:clamp(34px,6vw,60px);line-height:.95;letter-spacing:-.02em}
+.thesis{max-width:46ch;color:var(--ink-2);margin:0;font-size:16px}
+.thesis strong{color:var(--ink);font-weight:600}
+
+.chars{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--sheet);padding:7px 13px;border-radius:999px;cursor:pointer;font-weight:500}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+.grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;align-items:start}
+.main{display:flex;flex-direction:column;gap:28px;min-width:0}
+aside{display:flex;flex-direction:column;gap:22px;min-width:0}
+@media (max-width:900px){.grid{grid-template-columns:minmax(0,1fr)} aside{order:2}}
+
+fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;min-width:0}
+legend{padding:0;margin-bottom:10px;font:700 15px var(--display);font-stretch:110%;border-bottom:1px solid var(--line);width:100%;padding-bottom:6px}
+.ctl{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:baseline}
+.ctl label{font-size:14px}
+.ctl output{font:500 13px var(--mono);color:var(--blue)}
+.ctl input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--blue);margin:2px 0}
+select{background:var(--sheet);border:1px solid var(--line);border-radius:4px;padding:7px 9px;width:100%}
+
+/* the town */
+.town{background:var(--sheet);border:1px solid var(--ink);position:relative}
+.town canvas{display:block;width:100%;cursor:pointer;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:40px 40px;background-position:-1px -1px}
+.titleblock{display:flex;flex-wrap:wrap;border-top:1px solid var(--ink)}
+.titleblock div{padding:7px 12px;border-right:1px solid var(--line);font:500 11px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.titleblock b{color:var(--ink);font-weight:500}
+.key{display:inline-block;width:12px;height:9px;vertical-align:-1px;margin-right:5px}
+.key.solid{background:var(--t-r);border:1px solid var(--ink)} .key.ghost{border:1px dashed var(--ink)} .key.leak{background:var(--leak)}
+
+.time{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.time input[type=range]{flex:1 1 200px;accent-color:var(--blue);min-width:0}
+.btn{border:1px solid var(--ink);background:var(--sheet);padding:7px 14px;border-radius:4px;cursor:pointer;font-weight:500}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn.primary:hover{background:var(--blue);border-color:var(--blue)}
+#yearOut{font:500 14px var(--mono);min-width:8ch}
+
+.disasters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn.dis{border-color:var(--leak);border-style:dashed}
+.btn.dis:hover{background:var(--leak);color:var(--paper);border-style:solid}
+.events{display:flex;flex-wrap:wrap;gap:6px;min-height:0}
+.ev{font:12px var(--mono);border:1px solid var(--leak);color:var(--leak);background:none;padding:3px 8px;border-radius:999px;cursor:pointer}
+.ev:hover{background:var(--leak);color:var(--paper)}
+
+.sech{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:6px;margin-bottom:4px}
+.sech h2{font-size:20px;font-stretch:112%;font-weight:700}
+.board{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:2.2ch minmax(0,1.5fr) minmax(70px,1fr) 9ch 6ch;gap:12px;align-items:center;width:100%;
+  background:none;border:0;border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;cursor:pointer}
+.row:hover{background:var(--sheet)}
+.row[aria-pressed="true"]{background:var(--sheet);box-shadow:inset 3px 0 0 var(--blue)}
+.row .nm{font-weight:600;min-width:0} .row .nm small{display:block;font-weight:400;color:var(--ink-2);font-size:12.5px}
+.row .r{text-align:right}
+.meter{height:6px;background:var(--lot);position:relative} .meter i{position:absolute;inset:0 auto 0 0;background:var(--blue)}
+.row.off{cursor:default;color:var(--ink-2)} .row.off:hover{background:none}
+.boardhead{display:grid;grid-template-columns:2.2ch minmax(0,1.5fr) minmax(70px,1fr) 9ch 6ch;gap:12px;padding:4px 6px}
+.boardhead .r{text-align:right}
+@media (max-width:520px){.row,.boardhead{grid-template-columns:2.2ch minmax(0,1fr) 8ch 5ch;gap:8px}.row .meter,.boardhead .m{display:none}}
+
+.insp{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px}
+@media (max-width:760px){.insp{grid-template-columns:minmax(0,1fr)}}
+.insp h3{font-size:26px;font-weight:800;font-stretch:118%}
+.insp p{margin:8px 0 0;max-width:62ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px}
+.stats div b{display:block;font:500 20px var(--mono)}
+.bars{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 9ch;gap:2px 10px;font-size:13.5px}
+.bar span:nth-child(2){text-align:right;font-family:var(--mono)}
+.bar .meter{grid-column:1/-1} .bar .meter i{background:var(--leak)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+td{border-bottom:1px solid var(--line);padding:5px 8px 5px 0;vertical-align:top}
+td:first-child{color:var(--ink-2);white-space:nowrap}
+.na{color:var(--bad)}
+footer{color:var(--ink-2);font-size:13px;border-top:1px solid var(--line);padding-top:14px;max-width:80ch}
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <div class="label">A toy for choosing a broker</div>
+      <h1 class="mark">Brokertown</h1>
+    </div>
+    <p class="thesis"><strong>Don't read forty reviews. Move in and watch.</strong> Build an investor, press play, and every broker in town manages the same money through the same 20 years. The tallest tower left standing is your broker.</p>
+  </header>
+
+  <div class="chars" id="chars" role="group" aria-label="Start from a character"><span class="label">Start from a character</span></div>
+
+  <div class="grid">
+    <aside>
+      <fieldset>
+        <legend>Your investor</legend>
+        <div class="ctl"><label for="country">Lives in</label><span></span><select id="country"></select></div>
+        <div class="ctl"><label for="start">Starting pot</label><output id="startO"></output><input type="range" id="start" min="0" max="10"></div>
+        <div class="ctl"><label for="monthly">Adds each month</label><output id="monthlyO"></output><input type="range" id="monthly" min="0" max="7"></div>
+        <div class="ctl"><label for="trades">Trades</label><output id="tradesO"></output><input type="range" id="trades" min="0" max="7"></div>
+      </fieldset>
+      <fieldset id="mixF"><legend>What they buy</legend></fieldset>
+      <fieldset id="priF"><legend>What they care about</legend></fieldset>
+    </aside>
+
+    <div class="main">
+      <section style="display:flex;flex-direction:column;gap:14px">
+        <div class="town">
+          <canvas id="cv" role="img" aria-label="Isometric town. Each tower is a broker; its height is your balance there. The dashed outline above it is what the market paid before fees."></canvas>
+          <div class="titleblock">
+            <div><span class="key solid"></span><b>Tower</b> your money</div>
+            <div><span class="key ghost"></span><b>Outline</b> market, no fees</div>
+            <div><span class="key leak"></span><b>Drips</b> fees leaving</div>
+            <div>Scale <b id="scaleO"></b></div>
+            <div>Future no. <b id="seedO"></b></div>
+          </div>
+        </div>
+        <div class="time">
+          <button class="btn primary" id="play">▶ Play 20 years</button>
+          <input type="range" id="scrub" min="0" max="240" value="240" aria-label="Year">
+          <span id="yearOut"></span>
+          <button class="btn" id="reroll">New future</button>
+        </div>
+        <div class="disasters">
+          <span class="label">Disasters</span>
+          <button class="btn dis" data-ev="crash">Market crash</button>
+          <button class="btn dis" data-ev="bust" id="bustBtn">Broker goes bust</button>
+          <button class="btn dis" data-ev="dormant">Forget the account for 2 years</button>
+          <button class="btn dis" data-ev="binge">Trading binge</button>
+        </div>
+        <div class="events" id="events"></div>
+      </section>
+
+      <section>
+        <div class="sech"><h2>Who fits this investor</h2><span class="label" id="boardNote"></span></div>
+        <div class="boardhead label"><span></span><span>Broker</span><span class="m">Fit</span><span class="r">Ends with</span><span class="r">Kept</span></div>
+        <ol class="board" id="board"></ol>
+      </section>
+
+      <section>
+        <div class="sech"><h2>Inspector</h2><span class="label">Click any tower or row</span></div>
+        <div class="insp" id="insp"></div>
+      </section>
+    </div>
+  </div>
+
+  <footer>The twelve brokers are invented archetypes with illustrative fee schedules, modelled on the kinds of firm that really exist. The market path is a seeded random walk, the same for every tower. Nothing here is investment advice, and the bust scenario shows the worst case, where assets are missing and only the protection scheme pays.</footer>
+</div>
+
+<script>
+const M=240;
+const COUNTRIES=[
+ {id:'us',name:'United States',cur:'$',rate:1,foreign:.15},{id:'uk',name:'United Kingdom',cur:'£',rate:.8,foreign:.6},
+ {id:'eu',name:'Eurozone',cur:'€',rate:.9,foreign:.5},{id:'in',name:'India',cur:'₹',rate:85,foreign:.3},
+ {id:'au',name:'Australia',cur:'A$',rate:1.5,foreign:.6},{id:'sg',name:'Singapore',cur:'S$',rate:1.3,foreign:.8},
+ {id:'ae',name:'UAE',cur:'AED ',rate:3.7,foreign:.9},{id:'br',name:'Brazil',cur:'R$',rate:5.5,foreign:.5}];
+const ASSETS=[
+ {id:'stocks',name:'Stocks',mu:.075,sd:.17},{id:'etfs',name:'Index funds',mu:.068,sd:.14},
+ {id:'options',name:'Options',mu:.05,sd:.30},{id:'fx',name:'Forex & CFDs',mu:.0,sd:.12},{id:'crypto',name:'Crypto',mu:.10,sd:.60}];
+const ALL=COUNTRIES.map(c=>c.id);
+const B=[
+ {id:'harbor',name:'Harbor & Vane',short:'Harbor & Vane',kind:'Global professional house',avail:ALL,home:ALL,
+  blurb:'Every market on earth, priced to the fraction of a cent, behind a cockpit that assumes you already know how to fly.',
+  a:{stocks:{c:.0005,min:1,s:.0001},etfs:{c:.0005,min:1,s:.0001},options:{flat:1.3,s:.002},fx:{s:.00008,carry:.015},crypto:{c:.0018,s:.0005}},
+  fxConv:.0003,cashInt:.038,protect:500000,safety:94,tools:96,ease:45,reg:'Top-tier regulators on three continents'},
+ {id:'pocket',name:'Pocket',short:'Pocket',kind:'Zero-commission phone app',avail:['us','uk','eu','au'],home:['us','uk','eu'],
+  blurb:'Three taps to own a share. Trades are free at the till and paid for in the price you get.',
+  a:{stocks:{s:.0018},etfs:{s:.0018},options:{s:.006},crypto:{s:.012}},
+  fxConv:.0125,cashInt:.01,protect:100000,safety:70,tools:42,ease:97,reg:'One top-tier regulator'},
+ {id:'northlight',name:'Northlight Bank',short:'Northlight',kind:'High-street bank brokerage',avail:['uk','eu','sg','ae','au'],home:['uk','eu','sg','ae','au'],
+  blurb:'Your savings account grew a dealing desk. Marble-lobby safe, and you pay for the marble.',
+  a:{stocks:{c:.005,min:12},etfs:{c:.005,min:12}},
+  fxConv:.015,custody:.0025,cashInt:.005,protect:100000,safety:97,tools:38,ease:60,reg:'Bank licence, deposit guarantee'},
+ {id:'kestrel',name:'Kestrel Markets',short:'Kestrel',kind:'Forex and CFD specialist',avail:['uk','eu','au','sg','ae','br','in'],home:['uk','eu','au','sg','ae'],
+  blurb:'Razor spreads on currencies. Everything else is a contract on borrowed money that charges rent every night.',
+  a:{stocks:{s:.001,carry:.065},etfs:{s:.001,carry:.065},fx:{s:.00007,carry:.02},crypto:{s:.006,carry:.15}},
+  fxConv:.005,inact:12,inactAfter:12,cashInt:0,protect:85000,safety:72,tools:84,ease:66,reg:'Two top-tier regulators'},
+ {id:'mosaic',name:'Mosaic',short:'Mosaic',kind:'Social trading platform',avail:['us','uk','eu','au','sg','ae','br'],home:['us'],
+  blurb:'Copy the portfolio of a stranger with a good year. Accounts run in dollars, so everyone else pays at the border.',
+  a:{stocks:{s:.0015},etfs:{s:.0015},fx:{s:.0001,carry:.03},crypto:{c:.01,s:.003}},
+  fxConv:.015,inact:10,inactAfter:12,withdraw:5,cashInt:.02,protect:20000,safety:68,tools:62,ease:90,reg:'Mid-tier regulator, small scheme'},
+ {id:'tallyho',name:'Tallyho',short:'Tallyho',kind:'European discount broker',avail:['eu','uk'],home:['eu','uk'],
+  blurb:'A flat couple of coins per trade and almost nothing else. Plain, cheap, and proud of both.',
+  a:{stocks:{flat:2},etfs:{flat:1},options:{flat:.9,s:.002}},
+  fxConv:.0025,annual:5,cashInt:0,protect:20000,safety:80,tools:58,ease:72,reg:'One top-tier regulator, small scheme'},
+ {id:'orchard',name:'Orchard',short:'Orchard',kind:'Automatic index-fund saver',avail:['us','uk','eu','au','sg'],home:['us','uk','eu','au','sg'],
+  blurb:'Plants index funds on payday and waters them for a quarter of a percent a year. It sells nothing else.',
+  a:{etfs:{s:.0003}},
+  fxConv:.002,custody:.0025,cashInt:.035,protect:100000,safety:86,tools:32,ease:99,reg:'One top-tier regulator'},
+ {id:'blockquay',name:'Blockquay',short:'Blockquay',kind:'Crypto exchange with stocks bolted on',avail:ALL,home:ALL,
+  blurb:'The cheapest coins in town, open all night. Nobody insures what you keep here.',
+  a:{crypto:{c:.001,s:.0005},stocks:{s:.0025}},
+  fxConv:.004,withdraw:3,cashInt:0,protect:0,safety:40,tools:70,ease:74,reg:'Offshore registration, no protection scheme'},
+ {id:'meridian',name:'Meridian Pro',short:'Meridian Pro',kind:'Active trader and options desk',avail:['us','sg','au','ae'],home:['us','sg','au'],
+  blurb:'Six screens of options chains and a monthly platform bill that vanishes if you trade enough to deserve it.',
+  a:{stocks:{flat:.5,s:.0002},etfs:{flat:.5,s:.0002},options:{flat:.6,s:.0015},fx:{s:.00012,carry:.025}},
+  fxConv:.002,platform:20,waive:10,cashInt:.03,protect:500000,safety:88,tools:98,ease:34,reg:'Top-tier regulator'},
+ {id:'commonwealth',name:'Commonwealth Direct',short:'Commonwealth',kind:'Full-service discount giant',avail:['us','sg','ae','br'],home:['us'],
+  blurb:'Free trades, a research library, and a human who answers the phone. Your idle cash earns next to nothing.',
+  a:{stocks:{s:.0003},etfs:{s:.0003},options:{flat:.65,s:.002}},
+  fxConv:.01,cashInt:.004,protect:500000,safety:96,tools:88,ease:70,reg:'Top-tier regulator, deep scheme'},
+ {id:'dalal',name:'Dalal Direct',short:'Dalal Direct',kind:'Indian discount broker',avail:['in'],home:['in'],
+  blurb:'Delivery trades for free and a flat fee for the rest, built for a country that trades options on its phone at lunch.',
+  a:{stocks:{c:.0003,s:.0002},etfs:{c:.0003,s:.0002},options:{flat:.25,s:.002},fx:{flat:.25,s:.0002}},
+  fxConv:.01,annual:4,cashInt:0,protect:30000,safety:82,tools:76,ease:80,reg:'National securities regulator'},
+ {id:'sterling',name:'Sterling Post',short:'Sterling Post',kind:'UK investment platform',avail:['uk'],home:['uk'],
+  blurb:'Tax wrappers, tidy statements, a helpline in Bristol. It charges a slice of everything you hold, every year.',
+  a:{stocks:{flat:8},etfs:{flat:8}},
+  fxConv:.01,custody:.0045,cashInt:.02,protect:100000,safety:92,tools:55,ease:78,reg:'Top-tier regulator'}];
+const CATS={commission:'Commissions',spread:'Spreads',fx:'Currency conversion',financing:'Overnight financing',account:'Account and custody fees',bust:'Lost when it went bust'};
+const WHY={commission:'a fee on every ticket, which hurts most when trades are small or frequent',
+ spread:'the gap between buy and sell prices, which is how "free" trading gets paid for',
+ fx:'the markup each time your money changes currency',
+ financing:'nightly interest on positions held as contracts, not owned outright',
+ account:'charges for simply having the account, whether you trade or not',
+ bust:'the part of your balance above the protection limit'};
+const STEPS={start:[0,500,1000,2500,5000,10000,25000,50000,100000,250000,1000000],monthly:[0,50,100,250,500,1000,2500,5000],trades:[1,2,4,8,15,30,60,120]};
+const CHARS=[
+ {id:'dabbler',name:'The Dabbler',start:10000,monthly:500,trades:4,mix:{stocks:4,etfs:4,options:0,fx:0,crypto:2},pri:{cost:7,safety:6,tools:4,ease:6}},
+ {id:'saver',name:'The Saver',start:5000,monthly:250,trades:1,mix:{stocks:0,etfs:10,options:0,fx:0,crypto:0},pri:{cost:8,safety:8,tools:1,ease:8}},
+ {id:'picker',name:'The Stock Picker',start:25000,monthly:500,trades:8,mix:{stocks:7,etfs:3,options:0,fx:0,crypto:0},pri:{cost:6,safety:6,tools:6,ease:4}},
+ {id:'options',name:'The Options Tinkerer',start:50000,monthly:1000,trades:30,mix:{stocks:4,etfs:0,options:6,fx:0,crypto:0},pri:{cost:6,safety:5,tools:9,ease:2}},
+ {id:'hawk',name:'The Currency Hawk',start:10000,monthly:250,trades:120,mix:{stocks:1,etfs:0,options:0,fx:9,crypto:0},pri:{cost:8,safety:5,tools:8,ease:3}},
+ {id:'coins',name:'The Coin Collector',start:2500,monthly:250,trades:8,mix:{stocks:3,etfs:0,options:0,fx:0,crypto:7},pri:{cost:5,safety:4,tools:4,ease:8}}];
+const PRI={cost:'Low cost',safety:'Safety',tools:'Powerful tools',ease:'Easy to use'};
+
+const S={country:'uk',char:'dabbler',seed:7,events:[],cursor:M,sel:null,playing:false,...structuredClone(CHARS[0])};
+const $=s=>document.querySelector(s);
+const C=()=>COUNTRIES.find(c=>c.id===S.country);
+function fmt(usd){const c=C(),v=usd*c.rate,a=Math.abs(v);
+  const t=a>=1e9?(v/1e9).toFixed(2)+'B':a>=1e6?(v/1e6).toFixed(2)+'M':a>=1e4?Math.round(v/1e3)+'k':a>=100?Math.round(v).toLocaleString('en'):v.toFixed(a>=10||a===0?0:2);
+  return c.cur+t}
+const pct=(x,d=2)=>(x*100).toFixed(d).replace(/\.?0+$/,'')+'%';
+
+function rng(seed){let a=seed>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+let R=null;
+function simulate(){
+  const r=rng(S.seed*7919+13),g=()=>{let u=0,v=0;while(!u)u=r();v=r();return Math.sqrt(-2*Math.log(u))*Math.cos(6.283185*v)};
+  const ret={};ASSETS.forEach(a=>{ret[a.id]=Array.from({length:M},()=>a.mu/12+a.sd/Math.sqrt(12)*g())});
+  S.events.filter(e=>e.type==='crash').forEach(e=>{for(let k=0;k<3&&e.m+k<M;k++){ret.stocks[e.m+k]=-.13;ret.etfs[e.m+k]=-.12;ret.options[e.m+k]=-.18;ret.crypto[e.m+k]=-.22;ret.fx[e.m+k]=-.03}});
+  const tot=ASSETS.reduce((s,a)=>s+S.mix[a.id],0)||1,w={};ASSETS.forEach(a=>w[a.id]=S.mix[a.id]/tot);
+  const inEv=(t,m,len)=>S.events.some(e=>e.type===t&&m>=e.m&&m<e.m+len);
+  const c=C(),ghost=[S.start];let gb=S.start;
+  for(let m=0;m<M;m++){const add=inEv('dormant',m,24)?0:S.monthly;gb=(gb+add)*(1+ASSETS.reduce((s,a)=>s+w[a.id]*ret[a.id][m],0));ghost.push(Math.max(0,gb))}
+  const out={};
+  B.forEach(b=>{
+    const o={avail:b.avail.includes(S.country),bal:[],feeM:[0],fees:{commission:0,spread:0,fx:0,financing:0,account:0,bust:0},missing:ASSETS.filter(a=>w[a.id]>0&&!b.a[a.id]).map(a=>a.id)};
+    o.covered=ASSETS.reduce((s,a)=>s+(b.a[a.id]?w[a.id]:0),0);
+    const home=b.home.includes(S.country),bust=S.events.find(e=>e.type==='bust'&&e.target===b.id);
+    let bal=S.start,idle=0,held=0,og=S.start;
+    if(!home){const f=bal*b.fxConv;o.fees.fx+=f;bal-=f}
+    o.bal.push(bal);
+    for(let m=0;m<M;m++){
+      const dorm=inEv('dormant',m,24),add=dorm?0:S.monthly,trades=dorm?0:S.trades*(inEv('binge',m,12)?6:1);
+      const rr=ASSETS.reduce((s,a)=>s+(b.a[a.id]?w[a.id]*ret[a.id][m]:0),0)+(1-o.covered)*b.cashInt/12;og=Math.max(0,(og+add)*(1+rr));
+      if(bust&&m>=bust.m&&m<bust.m+9){held+=add;o.frozenAt=bust.m;o.bal.push(bal);o.feeM.push(0);continue}
+      if(bust&&m===bust.m+9){const rec=Math.min(bal,b.protect);o.fees.bust=bal-rec;o.recovered=rec;bal=rec+held;held=0}
+      let fC=0,fS=0,fX=0,fF=0,fA=0;
+      bal+=add;if(!home)fX+=add*b.fxConv;
+      const V=trades?add+bal*Math.min(1,(trades-1)*.015):0;
+      idle=trades?0:idle+1;
+      ASSETS.forEach(a=>{const k=b.a[a.id],wa=w[a.id];if(!k||!wa)return;
+        if(trades){const n=trades*wa,size=V/trades;
+          if(k.c||k.flat||k.min)fC+=n*Math.max(k.min||0,(k.flat||0)+(k.c||0)*size);
+          fS+=(k.s||0)*V*wa;
+          if(a.id!=='fx'&&a.id!=='crypto')fX+=b.fxConv*V*wa*c.foreign}
+        if(k.carry)fF+=k.carry/12*bal*wa});
+      fA+=(b.custody||0)/12*bal+(b.annual||0)/12+(b.withdraw||0)/6;
+      if(b.platform&&trades<b.waive)fA+=b.platform;
+      if(b.inact&&idle>=b.inactAfter)fA+=b.inact;
+      let fee=fC+fS+fX+fF+fA;if(fee>bal){const q=bal/(fee||1);fC*=q;fS*=q;fX*=q;fF*=q;fA*=q;fee=bal}
+      o.fees.commission+=fC;o.fees.spread+=fS;o.fees.fx+=fX;o.fees.financing+=fF;o.fees.account+=fA;
+      bal=Math.max(0,(bal-fee)*(1+rr));o.bal.push(bal);o.feeM.push(bal>0?fee/bal:0);
+    }
+    o.end=bal;o.own=og;o.keep=og>0?Math.min(1,bal/og):1;o.paid=Object.values(o.fees).reduce((s,x)=>s+x,0);
+    const p=S.pri,ws=p.cost+p.safety+p.tools+p.ease||1,eq=ws===1&&!p.cost?1:0;
+    const raw=eq?(Math.min(1,o.keep)*100+b.safety+b.tools+b.ease)/4:(p.cost*Math.min(1,o.keep)*100+p.safety*b.safety+p.tools*b.tools+p.ease*b.ease)/ws;
+    o.fit=Math.round(raw*(.35+.65*o.covered));
+    out[b.id]=o});
+  const rank=B.filter(b=>out[b.id].avail).sort((x,y)=>out[y.id].fit-out[x.id].fit||out[y.id].end-out[x.id].end);
+  let max=1;ghost.forEach(v=>max=Math.max(max,v));rank.forEach(b=>out[b.id].bal.forEach(v=>max=Math.max(max,v)));
+  R={ghost,out,rank,max,w};
+  if(!S.sel||!out[S.sel].avail)S.sel=rank[0]?.id||null;
+}
+
+/* ---------- town ---------- */
+const cv=$('#cv'),ctx=cv.getContext('2d');let parts=[],geo={};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function tok(){const cs=getComputedStyle(document.documentElement),o={};['ink','ink-2','line','blue','leak','bad','t-top','t-l','t-r','lot','s-top','s-l','s-r','sheet'].forEach(k=>o[k]=cs.getPropertyValue('--'+k).trim());return o}
+function poly(pts,fill,stroke,dash){ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.setLineDash(dash||[]);ctx.strokeStyle=stroke;ctx.stroke();ctx.setLineDash([])}}
+function draw(){
+  const W=cv.clientWidth,small=W<560,cols=small?4:6,rows=Math.ceil(B.length/cols),rowH=small?200:232,H=rows*rowH,dpr=Math.min(2,devicePixelRatio||1);
+  if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);cv.style.height=H+'px'}
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);ctx.lineWidth=1;ctx.lineJoin='round';
+  const T=tok(),cellW=W/cols,a=Math.min(cellW*.27,36),dy=a*.5,maxT=rowH-100;
+  geo={cols,rowH,cellW};
+  const mi=Math.min(M,Math.floor(S.cursor)),f=S.cursor-mi,at=arr=>arr[mi]+(mi<M?(arr[mi+1]-arr[mi])*f:0);
+  const gh=at(R.ghost)/R.max*maxT;
+  $('#scaleO').textContent='1 floor = '+fmt(R.max/maxT*7);
+  ctx.textAlign='center';
+  B.forEach((b,i)=>{
+    const o=R.out[b.id],cx=(i%cols+.5)*cellW,by=Math.floor(i/cols)*rowH+rowH-66,sel=b.id===S.sel;
+    const L=a*1.45,Ld=dy*1.45;
+    poly([[cx-L,by],[cx,by+Ld],[cx+L,by],[cx,by-Ld]],o.avail?T.lot:null,sel?T.blue:T.line,o.avail?null:[3,3]);
+    ctx.font='600 11.5px "IBM Plex Sans",system-ui,sans-serif';ctx.fillStyle=o.avail?T.ink:T['ink-2'];
+    ctx.fillText(b.short,cx,by+Ld+16);
+    ctx.font='11px "IBM Plex Mono",ui-monospace,monospace';
+    if(!o.avail){ctx.fillStyle=T['ink-2'];ctx.fillText(small?'closed':'not open here',cx,by+Ld+31);return}
+    const v=at(o.bal),h=Math.max(1,v/R.max*maxT),frozen=o.frozenAt!=null&&S.cursor>=o.frozenAt&&S.cursor<o.frozenAt+9,gone=o.frozenAt!=null&&S.cursor>=o.frozenAt+9;
+    const top=sel?T['s-top']:T['t-top'],lf=sel?T['s-l']:T['t-l'],rt=sel?T['s-r']:T['t-r'];
+    ctx.globalAlpha=frozen?.45:1;
+    poly([[cx-a,by],[cx,by+dy],[cx,by+dy-h],[cx-a,by-h]],lf,T.ink);
+    poly([[cx,by+dy],[cx+a,by],[cx+a,by-h],[cx,by+dy-h]],rt,T.ink);
+    poly([[cx-a,by-h],[cx,by+dy-h],[cx+a,by-h],[cx,by-dy-h]],top,T.ink);
+    ctx.strokeStyle=T.ink;ctx.globalAlpha=frozen?.1:.22;ctx.beginPath();
+    for(let y=7;y<h;y+=7){ctx.moveTo(cx-a,by-y);ctx.lineTo(cx,by+dy-y);ctx.lineTo(cx+a,by-y)}ctx.stroke();ctx.globalAlpha=1;
+    if(gh>h+3){ctx.strokeStyle=T['ink-2'];ctx.setLineDash([3,3]);ctx.beginPath();
+      [[cx-a,by],[cx,by+dy],[cx+a,by]].forEach(p=>{ctx.moveTo(p[0],p[1]-h);ctx.lineTo(p[0],p[1]-gh)});ctx.stroke();ctx.setLineDash([]);
+      poly([[cx-a,by-gh],[cx,by+dy-gh],[cx+a,by-gh],[cx,by-dy-gh]],null,T['ink-2'],[3,3])}
+    const rk=R.rank.findIndex(x=>x.id===b.id),ty=by-Math.max(h,gh)-dy-8;
+    if(frozen||gone){ctx.fillStyle=T.bad;ctx.font='500 10.5px "IBM Plex Mono",monospace';ctx.fillText(frozen?'FROZEN':'WENT BUST',cx,ty)}
+    else if(rk===0){ctx.fillStyle=T.blue;ctx.font='500 10.5px "IBM Plex Mono",monospace';ctx.fillText('▼ BEST FIT',cx,ty)}
+    ctx.font='11px "IBM Plex Mono",ui-monospace,monospace';ctx.fillStyle=sel?T.blue:T['ink-2'];ctx.fillText(fmt(v),cx,by+Ld+31);
+    if(S.playing&&!reduce&&!frozen&&Math.random()<Math.min(.7,at(o.feeM)*70))parts.push({x:cx+a+2+Math.random()*5,y:by-h*(.3+Math.random()*.6),vy:0,g:by+4});
+  });
+  ctx.fillStyle=T.leak;parts=parts.filter(p=>{p.vy+=.25;p.y+=p.vy;if(p.y>=p.g)return false;ctx.fillRect(p.x,p.y,2.5,4);return true});
+  const yr=S.cursor/12;$('#yearOut').textContent='Year '+yr.toFixed(1);$('#scrub').value=Math.round(S.cursor);
+}
+let last=0;
+function tick(t){
+  if(S.playing){const dt=Math.min(50,t-last||16);S.cursor+=dt*M/11000;if(S.cursor>=M){S.cursor=M;S.playing=false;$('#play').textContent='▶ Play 20 years'}}
+  last=t;draw();if(S.playing||parts.length)requestAnimationFrame(tick)}
+function kick(){last=0;requestAnimationFrame(tick)}
+function play(from){S.cursor=from;S.playing=true;$('#play').textContent='❚❚ Pause';kick()}
+
+/* ---------- panels ---------- */
+function feeLine(b,id){const k=b.a[id];if(!k)return '<span class="na">Not offered</span>';const p=[];
+  if(k.flat)p.push(fmt(k.flat)+' a trade');if(k.c)p.push(pct(k.c)+(k.min?' (min '+fmt(k.min)+')':''));else if(k.min)p.push('min '+fmt(k.min));
+  if(!k.flat&&!k.c&&!k.min)p.push('No commission');if(k.s)p.push('~'+pct(k.s,3)+' spread');if(k.carry)p.push(pct(k.carry,1)+'/yr financing');return p.join(' · ')}
+function renderBoard(){
+  const top=R.rank[0];$('#boardNote').textContent=R.rank.length+' of '+B.length+' open in '+C().name;
+  $('#bustBtn').textContent=S.sel?B.find(b=>b.id===S.sel).short+' goes bust':'Broker goes bust';
+  $('#board').innerHTML=R.rank.map((b,i)=>{const o=R.out[b.id];
+    return `<li><button class="row" data-id="${b.id}" aria-pressed="${b.id===S.sel}"><span class="num">${i+1}</span><span class="nm">${b.name}<small>${b.kind}${o.missing.length?' · no '+o.missing.map(m=>ASSETS.find(a=>a.id===m).name.toLowerCase()).join(', '):''}</small></span><span class="meter" title="Fit ${o.fit}"><i style="width:${o.fit}%"></i></span><span class="r num">${fmt(o.end)}</span><span class="r num">${Math.round(o.keep*100)}%</span></button></li>`}).join('')
+   +B.filter(b=>!R.out[b.id].avail).map(b=>`<li><div class="row off"><span class="num">–</span><span class="nm">${b.name}<small>Not open to residents of ${C().name}</small></span><span class="meter"></span><span></span><span></span></div></li>`).join('');
+  const b=B.find(x=>x.id===S.sel);if(!b){$('#insp').innerHTML='<p>No broker in town serves this country yet.</p>';return}
+  const o=R.out[b.id],rk=R.rank.findIndex(x=>x.id===b.id)+1,cats=Object.entries(o.fees).filter(e=>e[1]>.5).sort((x,y)=>y[1]-x[1]),mx=cats[0]?cats[0][1]:1;
+  const rest=Math.max(0,o.own-o.end-o.paid),luck=R.ghost[M]-o.own;
+  let v=`Over 20 years ${b.name} keeps <strong>${Math.round(o.keep*100)}%</strong> of what its shelves earned for this investor.`;
+  if(cats[0])v+=` The biggest bite is ${CATS[cats[0][0]].toLowerCase()}: ${WHY[cats[0][0]]}.`;
+  if(o.missing.length)v+=` It doesn't offer ${o.missing.map(m=>ASSETS.find(a=>a.id===m).name.toLowerCase()).join(' or ')}, so ${Math.round((1-o.covered)*100)}% of the plan sat in cash. In this future that ${luck>0?'cost '+fmt(luck):'happened to save '+fmt(-luck)}; press New future to see how much of that is luck.`;
+  if(top&&top.id!==b.id)v+=` ${top.name} fits better and would finish with ${fmt(R.out[top.id].end)}.`;
+  $('#insp').innerHTML=`<div><div class="label">Ranked ${rk} of ${R.rank.length} · ${b.kind}</div><h3>${b.name}</h3><p>${b.blurb}</p><p>${v}</p>
+   <div class="stats"><div><span class="label">Ends with</span><b>${fmt(o.end)}</b></div><div><span class="label">Full plan, no fees</span><b>${fmt(R.ghost[M])}</b></div><div><span class="label">Fees paid</span><b>${fmt(o.paid)}</b></div><div><span class="label">Fit</span><b>${o.fit}/100</b></div></div>
+   <div class="bars">${cats.map(([k,x])=>`<div class="bar"><span>${CATS[k]}</span><span>${fmt(x)}</span><div class="meter"><i style="width:${x/mx*100}%"></i></div></div>`).join('')||'<span class="label">No fees charged on this plan</span>'}
+   ${rest>1?`<div class="bar"><span>Growth those fees would have earned</span><span>${fmt(rest)}</span></div>`:''}</div></div>
+  <div><div class="label" style="margin-bottom:6px">Price list</div><table>${ASSETS.map(a=>`<tr><td>${a.name}</td><td>${feeLine(b,a.id)}</td></tr>`).join('')}
+   <tr><td>Currency</td><td>${pct(b.fxConv)} conversion${b.home.includes(S.country)?'':' · no '+C().cur.trim()+' account, deposits convert'}</td></tr>
+   <tr><td>Account</td><td>${[b.custody&&pct(b.custody)+'/yr of holdings',b.annual&&fmt(b.annual)+'/yr',b.platform&&fmt(b.platform)+'/mo under '+b.waive+' trades',b.inact&&fmt(b.inact)+'/mo after '+b.inactAfter+' idle months',b.withdraw&&fmt(b.withdraw)+' per withdrawal'].filter(Boolean).join(' · ')||'No account fees'}</td></tr>
+   <tr><td>Idle cash</td><td>earns ${pct(b.cashInt,1)}/yr</td></tr>
+   <tr><td>If it fails</td><td>${b.protect?'protected up to '+fmt(b.protect):'<span class="na">no protection</span>'} · ${b.reg}</td></tr>
+   <tr><td>Scores</td><td class="num">safety ${b.safety} · tools ${b.tools} · ease ${b.ease}</td></tr></table></div>`;
+}
+const EV={crash:'Market crash',bust:'goes bust',dormant:'Account forgotten',binge:'Trading binge'};
+function renderEvents(){$('#events').innerHTML=S.events.map((e,i)=>`<button class="ev" data-i="${i}" title="Remove">Year ${(e.m/12).toFixed(1)} · ${e.type==='bust'?B.find(b=>b.id===e.target).short+' ':''}${EV[e.type]} ✕</button>`).join('')}
+function syncControls(){
+  $('#country').value=S.country;
+  for(const k of ['start','monthly','trades']){$('#'+k).value=STEPS[k].indexOf(S[k])}
+  $('#startO').textContent=fmt(S.start);$('#monthlyO').textContent=fmt(S.monthly);
+  $('#tradesO').textContent=S.trades===1?'once a month':S.trades+' a month';
+  const tot=ASSETS.reduce((s,a)=>s+S.mix[a.id],0)||1;
+  ASSETS.forEach(a=>{$('#mix_'+a.id).value=S.mix[a.id];$('#mixO_'+a.id).textContent=Math.round(S.mix[a.id]/tot*100)+'%'});
+  Object.keys(PRI).forEach(k=>{$('#pri_'+k).value=S.pri[k];$('#priO_'+k).textContent=S.pri[k]});
+  document.querySelectorAll('#chars .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.id===S.char));
+  $('#seedO').textContent=S.seed;
+}
+function update(){simulate();syncControls();renderBoard();renderEvents();kick()}
+
+/* ---------- wiring ---------- */
+$('#country').innerHTML=COUNTRIES.map(c=>`<option value="${c.id}">${c.name}</option>`).join('');
+$('#chars').insertAdjacentHTML('beforeend',CHARS.map(c=>`<button class="chip" data-id="${c.id}">${c.name}</button>`).join(''));
+$('#mixF').insertAdjacentHTML('beforeend',ASSETS.map(a=>`<div class="ctl"><label for="mix_${a.id}">${a.name}</label><output id="mixO_${a.id}"></output><input type="range" id="mix_${a.id}" min="0" max="10"></div>`).join(''));
+$('#priF').insertAdjacentHTML('beforeend',Object.entries(PRI).map(([k,n])=>`<div class="ctl"><label for="pri_${k}">${n}</label><output id="priO_${k}"></output><input type="range" id="pri_${k}" min="0" max="10"></div>`).join(''));
+$('#chars').onclick=e=>{const c=CHARS.find(x=>x.id===e.target.dataset.id);if(!c)return;Object.assign(S,structuredClone(c),{char:c.id});update()};
+$('#country').onchange=e=>{S.country=e.target.value;S.events=S.events.filter(x=>x.type!=='bust');update()};
+document.querySelector('aside').addEventListener('input',e=>{const id=e.target.id,v=+e.target.value;
+  if(STEPS[id])S[id]=STEPS[id][v];else if(id.startsWith('mix_'))S.mix[id.slice(4)]=v;else if(id.startsWith('pri_'))S.pri[id.slice(4)]=v;else return;
+  S.char=null;update()});
+$('#play').onclick=()=>{if(S.playing){S.playing=false;$('#play').textContent='▶ Resume'}else play(S.cursor>=M?0:S.cursor)};
+$('#scrub').oninput=e=>{S.playing=false;$('#play').textContent='▶ Resume';S.cursor=+e.target.value;parts=[];draw()};
+$('#reroll').onclick=()=>{S.seed=S.seed%99+1;update();if(!reduce)play(0)};
+document.querySelector('.disasters').onclick=e=>{const t=e.target.dataset.ev;if(!t)return;
+  const m=S.cursor>=M-24?Math.round(M*.4):Math.round(S.cursor),ev={type:t,m};
+  if(t==='bust'){if(!S.sel)return;ev.target=S.sel;S.events=S.events.filter(x=>!(x.type==='bust'&&x.target===S.sel))}
+  S.events.push(ev);update();if(reduce){S.cursor=M;draw()}else play(Math.max(0,m-18))};
+$('#events').onclick=e=>{const i=e.target.dataset.i;if(i==null)return;S.events.splice(+i,1);update()};
+$('#board').onclick=e=>{const r=e.target.closest('button.row');if(!r)return;S.sel=r.dataset.id;renderBoard();kick()};
+cv.onclick=e=>{const r=cv.getBoundingClientRect(),i=Math.floor((e.clientY-r.top)/geo.rowH)*geo.cols+Math.floor((e.clientX-r.left)/geo.cellW),b=B[i];
+  if(b&&R.out[b.id].avail){S.sel=b.id;renderBoard();kick()}};
+addEventListener('resize',kick);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',kick);
+new MutationObserver(kick).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(kick);
+update();
+</script>
