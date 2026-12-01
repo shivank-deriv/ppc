@@ -61,6 +61,7 @@ for (const id of ids) {
     fs.writeFileSync(path.join(dir, file), res.text);
     // Links seen on the page, so an extractor can name real addresses for the next crawl.
     fs.writeFileSync(path.join(dir, file.replace('.txt', '.links.txt')), [...new Map((res.links || []).filter((l) => /^https:/.test(l.href)).map((l) => [l.href.split('#')[0], l.text.replace(/\s+/g, ' ')])).entries()].map(([h, t]) => `${t} -> ${h}`).join('\n'));
+    if (prev.bytes !== res.text.length) L.fresh = true; // new or changed evidence
     L.pages[url] = { ...prev, topic, state: 'ok', status: res.status, bytes: res.text.length, file, title: res.title, entities: serving.filter((e) => mentions(res.text, e)).map((e) => e.id), fails: 0, at: TODAY };
     return true;
   };
@@ -122,6 +123,8 @@ for (const id of ids) {
     if (body) digest += `\n## ${pg.topic} | ${u}\n(names entity: ${(pg.entities || []).join(', ') || 'NONE of the serving entities'})\n(full text: research/cache/${id}/${pg.file}; links on this page: research/cache/${id}/${pg.file.replace('.txt', '.links.txt')})\n${body}\n`;
   }
   fs.writeFileSync(path.join(dir, 'digest.md'), digest);
+  // New evidence reopens parked fields: they were parked against the old pages, not these.
+  if (L.fresh) { for (const f of Object.values(L.fields)) if (f.state === 'unresolved') f.attempts = Math.min(f.attempts, 1); delete L.fresh; }
   L.homeFails = home ? 0 : (L.homeFails || 0) + 1;
   L.lastCrawl = { at: TODAY, home: !!home, tried: picked.length, ok, digestBytes: digest.length };
   console.log(id.padEnd(16), home ? (L.entryMissing ? 'WRONG ENTITY SITE' : 'home ok') : 'HOME FAILED', `pages ${ok}/${picked.length}`, `digest ${digest.length}b`);

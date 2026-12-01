@@ -89,7 +89,8 @@
      "bytes": 11718,
      "file": "b48431aa211e.txt",
      "title": "Australia's leading online forex and CFD broker | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": []
     },
     "https://pepperstone.com/en-au/create-account": {
      "fails": 0,
@@ -187,7 +188,7 @@
      "status": 200,
      "bytes": 13646,
      "file": "3bdb7f35d108.txt",
-     "title": "The trading week ahead: Do Nvidia’s earnings even matter? Anthropic’s IPO and the battle to price risk | Pepperstone",
+     "title": "The trading week ahead: Do Nvidia\u2019s earnings even matter? Anthropic\u2019s IPO and the battle to price risk | Pepperstone",
      "at": "2026-12-01"
     },
     "https://pepperstone.com/en-au/insights/market-analysis/equities/nvidia-leadership-crisis-ai-stocks-anthropic-pre-ipo-pricing-holds": {
@@ -210,7 +211,10 @@
      "bytes": 10649,
      "file": "16a000ab5d85.txt",
      "title": "Online forex and CFD broker | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-bs"
+     ]
     },
     "https://pepperstone.com/en-ae/create-account": {
      "fails": 0,
@@ -232,7 +236,10 @@
      "bytes": 14838,
      "file": "5c311223c540.txt",
      "title": "Pepperstone trading accounts | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-bs"
+     ]
     },
     "https://pepperstone.com/en-ae/trading/demo-account": {
      "fails": 0,
@@ -253,10 +260,13 @@
      "topic": "fees",
      "state": "ok",
      "status": 200,
-     "bytes": 16749,
+     "bytes": 29931,
      "file": "212bf86a29db.txt",
      "title": "Trading costs and fees: spreads, commissions, swaps | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-bs"
+     ]
     },
     "https://pepperstone.com/en-ae/trading/funding-methods": {
      "fails": 0,
@@ -267,7 +277,10 @@
      "bytes": 10346,
      "file": "c93b5782550e.txt",
      "title": "Funding methods | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-bs"
+     ]
     },
     "https://pepperstone.com/en-ae/trading/withdrawals": {
      "fails": 0,
@@ -278,7 +291,10 @@
      "bytes": 10788,
      "file": "f4e6fac70c26.txt",
      "title": "Withdrawals | Pepperstone | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-bs"
+     ]
     },
     "https://pepperstone.com/en-ae/about-us/policies/legal": {
      "fails": 0,
@@ -289,7 +305,10 @@
      "bytes": 5487,
      "file": "5defca773cbd.txt",
      "title": "Legal documents | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-bs"
+     ]
     },
     "https://pepperstone.com/en-ae/intermediate-licence-selection": {
      "fails": 0,
@@ -300,7 +319,10 @@
      "bytes": 3948,
      "file": "39f2a25726fc.txt",
      "title": "Intermediate Licence Selection Page | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-bs"
+     ]
     },
     "https://pepperstone.com/en-af/": {
      "fails": 0,
@@ -311,7 +333,10 @@
      "bytes": 7901,
      "file": "b8cc437541e9.txt",
      "title": "Forex Broker & CFD Trading Platform | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-ke"
+     ]
     },
     "https://pepperstone.com/en-af/trading/funding-methods": {
      "fails": 1,
@@ -345,7 +370,7 @@
      "status": 200,
      "bytes": 11040,
      "file": "72c61d1d4a7e.txt",
-     "title": "Trading accounts  | Pepperstone",
+     "title": "Trading accounts\u00a0 | Pepperstone",
      "at": "2026-12-01"
     },
     "https://pepperstone.com/en-af/ways-to-trade/trading-accounts/": {
@@ -354,10 +379,13 @@
      "topic": "accounts",
      "state": "ok",
      "status": 200,
-     "bytes": 11040,
+     "bytes": 11682,
      "file": "eb07f758eeea.txt",
-     "title": "Trading accounts  | Pepperstone",
-     "at": "2026-12-01"
+     "title": "Trading accounts\u00a0 | Pepperstone",
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-ke"
+     ]
     },
     "https://pepperstone.com/en-af/ways-to-trade/demo-accounts/": {
      "fails": 0,
@@ -365,10 +393,13 @@
      "topic": "accounts",
      "state": "ok",
      "status": 200,
-     "bytes": 6159,
+     "bytes": 8098,
      "file": "48647be5947a.txt",
      "title": "Practice Trading on Pepperstone Demo Account | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-ke"
+     ]
     },
     "https://pepperstone.com/en-af/ways-to-trade/cfd-trading/": {
      "fails": 0,
@@ -376,10 +407,13 @@
      "topic": "fees",
      "state": "ok",
      "status": 200,
-     "bytes": 9524,
+     "bytes": 11588,
      "file": "0efe825844cf.txt",
      "title": "CFD Trading | Trade Global Markets with Competitive Spreads | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-ke"
+     ]
     },
     "https://pepperstone.com/en-af/ways-to-trade/pricing/": {
      "fails": 0,
@@ -387,10 +421,13 @@
      "topic": "fees",
      "state": "ok",
      "status": 200,
-     "bytes": 10397,
+     "bytes": 15127,
      "file": "a0841cf81b1d.txt",
      "title": "Trading Spreads, Swap Rates and Commissions | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-ke"
+     ]
     },
     "https://pepperstone.com/en-af/legal-documents/": {
      "fails": 0,
@@ -398,10 +435,13 @@
      "topic": "legal",
      "state": "ok",
      "status": 200,
-     "bytes": 3794,
+     "bytes": 5487,
      "file": "ea4e73445361.txt",
      "title": "Legal documents | Pepperstone",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "pepperstone-ke"
+     ]
     }
    },
    "fields": {
@@ -412,199 +452,199 @@
      "url": "https://pepperstone.com/en-ae/trading/costs-and-fees"
     },
     "entities.pepperstone-bs.compensation": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no compensation scheme or insurance is mentioned; the en-af pages also name only Pepperstone Markets Kenya Limited in their text, not Pepperstone Markets Limited"
     },
     "offer.default.min_withdrawal_usd": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: pricing page says only \"0 fees for deposits or withdrawals\" and its \"Deposits and withdrawals\" section is collapsed (content not captured); no minimum withdrawal amount stated"
     },
     "entities.pepperstone-ke.compensation": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no page naming Pepperstone Markets Kenya Limited mentions a compensation scheme or insurance; legal-documents page shows only a collapsed \"Kenya legal documentation\" dropdown"
     },
     "entities.pepperstone-ke.negative_balance_protection": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "en-af pricing page lists the FAQ \"Is negative balance protection available?\" and cfd-trading lists \"Can I lose more money than I deposit?\" but both answers are collapsed and were not captured"
     },
     "offer.by_country.NG.local_methods": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "en-af home page shows funding methods only as logo labels (Mastercard, Googlepay, Applepay, Paypal, Bank transfer, MPESA, Visa) with no country attribution; MPESA is Kenyan and nothing local to NG is named; en-af funding-methods page returned 404"
     },
     "offer.by_country.ZA.local_methods": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "en-af home page shows funding methods only as logo labels (Mastercard, Googlepay, Applepay, Paypal, Bank transfer, MPESA, Visa) with no country attribution; MPESA is Kenyan and nothing local to ZA is named; en-af funding-methods page returned 404"
     },
     "offer.by_country.IN.local_methods": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to IN; no en-af payments page was fetched (funding-methods 404)"
     },
     "offer.by_country.ID.local_methods": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to ID; no en-af payments page was fetched (funding-methods 404)"
     },
     "offer.by_country.MY.local_methods": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to MY; no en-af payments page was fetched (funding-methods 404)"
     },
     "offer.by_country.VN.local_methods": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to VN; no en-af payments page was fetched (funding-methods 404)"
     },
     "offer.by_country.BR.local_methods": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to BR; no en-af payments page was fetched (funding-methods 404)"
     },
     "offer.by_country.MX.local_methods": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to MX; no en-af payments page was fetched (funding-methods 404)"
     },
     "offer.by_country.CO.local_methods": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "en-af pages are the Kenya-entity site: funding methods appear only as logo labels (cards, Paypal, Bank transfer, MPESA) with no country attribution and nothing local to CO; no en-af payments page was fetched (funding-methods 404)"
     },
     "offer.by_country.NG.local_currency_account": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a NG local-currency account exists"
     },
     "offer.by_country.KE.local_currency_account": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a KE local-currency account exists"
     },
     "offer.by_country.ZA.local_currency_account": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a ZA local-currency account exists"
     },
     "offer.by_country.IN.local_currency_account": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a IN local-currency account exists"
     },
     "offer.by_country.ID.local_currency_account": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a ID local-currency account exists"
     },
     "offer.by_country.MY.local_currency_account": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a MY local-currency account exists"
     },
     "offer.by_country.VN.local_currency_account": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a VN local-currency account exists"
     },
     "offer.by_country.BR.local_currency_account": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a BR local-currency account exists"
     },
     "offer.by_country.MX.local_currency_account": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a MX local-currency account exists"
     },
     "offer.by_country.CO.local_currency_account": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: no list of account base currencies; pages say only \"$10 or your local equivalent\" for funding and \"your chosen account currency\", which does not state that a CO local-currency account exists"
     },
     "offer.by_country.NG.accepts_local_id": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
     },
     "offer.by_country.KE.accepts_local_id": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
     },
     "offer.by_country.ZA.accepts_local_id": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
     },
     "offer.by_country.IN.accepts_local_id": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
     },
     "offer.by_country.ID.accepts_local_id": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
     },
     "offer.by_country.MY.accepts_local_id": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
     },
     "offer.by_country.VN.accepts_local_id": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
     },
     "offer.by_country.BR.accepts_local_id": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
     },
     "offer.by_country.MX.accepts_local_id": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
     },
     "offer.by_country.CO.accepts_local_id": {
-     "attempts": 2,
+     "attempts": 1,
      "state": "unresolved",
      "last": "2026-12-01",
      "reason": "not on any fetched en-af page: application steps say only \"Verify your identity\"; no page lists accepted identity documents"
@@ -615,7 +655,7 @@
     "home": true,
     "tried": 11,
     "ok": 11,
-    "digestBytes": 110655
+    "digestBytes": 60534
    },
    "entry": {
     "pepperstone-bs": "https://pepperstone.com/en-ae"
@@ -686,10 +726,14 @@
      "topic": "home",
      "state": "ok",
      "status": 200,
-     "bytes": 9249,
+     "bytes": 9463,
      "file": "c5b805b343ad.txt",
      "title": "Trade with Tickmill | Multi-Asset Class Broker | CFDs on Forex, Stocks, Commodities, Indices and more | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/safety-of-funds": {
      "fails": 0,
@@ -697,10 +741,14 @@
      "topic": "legal",
      "state": "ok",
      "status": 200,
-     "bytes": 6938,
+     "bytes": 7041,
      "file": "3c5c2ba51918.txt",
      "title": "Trade with Tickmill | Multi-Asset Class Broker | CFDs on Forex, Stocks, Commodities, Indices and more | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/terms-conditions": {
      "fails": 0,
@@ -708,10 +756,14 @@
      "topic": "legal",
      "state": "ok",
      "status": 200,
-     "bytes": 13712,
+     "bytes": 13815,
      "file": "cf1cd33ac011.txt",
      "title": "Trade with Tickmill | Multi-Asset Class Broker | CFDs on Forex, Stocks, Commodities, Indices and more | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/conditions/spreads-swaps": {
      "fails": 0,
@@ -719,10 +771,14 @@
      "topic": "fees",
      "state": "ok",
      "status": 200,
-     "bytes": 7425,
+     "bytes": 7528,
      "file": "0a4a0fdd3635.txt",
      "title": "Tight Spread Forex Broker: Spreads from 0.0 pips & low swaps | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/conditions/deposit-and-withdrawal": {
      "fails": 0,
@@ -730,10 +786,14 @@
      "topic": "payments",
      "state": "ok",
      "status": 200,
-     "bytes": 11625,
+     "bytes": 11846,
      "file": "0ea40d813766.txt",
      "title": "Fast Deposits & Withdrawals | Zero Fees | Tickmill | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/about/licences-and-regulation": {
      "fails": 0,
@@ -741,10 +801,14 @@
      "topic": "legal",
      "state": "ok",
      "status": 200,
-     "bytes": 8896,
+     "bytes": 8999,
      "file": "9eaf2904f1f5.txt",
      "title": "Group Licenses and Regulation | Financial Jurisdictions | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/trading/accounts-overview": {
      "fails": 0,
@@ -754,10 +818,14 @@
      "topic": "accounts",
      "state": "ok",
      "status": 200,
-     "bytes": 10356,
+     "bytes": 10483,
      "file": "6822ea5c1656.txt",
      "title": "Trading Accounts Overview | Compare Forex & CFD Accounts | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/trading/demo-account": {
      "fails": 0,
@@ -765,10 +833,14 @@
      "topic": "accounts",
      "state": "ok",
      "status": 200,
-     "bytes": 20503,
+     "bytes": 20644,
      "file": "d11191632354.txt",
      "title": "CFD Demo Account: Risk-Free CFD Practice on MT4 & MT5 | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/trading/islamic-account": {
      "fails": 0,
@@ -776,10 +848,14 @@
      "topic": "accounts",
      "state": "ok",
      "status": 200,
-     "bytes": 9932,
+     "bytes": 10212,
      "file": "8a545b7794f2.txt",
      "title": "Islamic Account | Swap-Free Islamic Trading Account | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/partners/ib-bonus-program": {
      "fails": 0,
@@ -787,10 +863,14 @@
      "topic": "bonus",
      "state": "ok",
      "status": 200,
-     "bytes": 6521,
+     "bytes": 6656,
      "file": "9a50775a8742.txt",
      "title": "IB Bonus Program | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/promotions/tradingview-free-subscriptions": {
      "fails": 0,
@@ -798,10 +878,14 @@
      "topic": "bonus",
      "state": "ok",
      "status": 200,
-     "bytes": 8910,
+     "bytes": 9044,
      "file": "a69fd6f5647b.txt",
      "title": "TradingView Free Subscriptions | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     },
     "https://www.tickmill.com/promotions/trader-of-the-month": {
      "fails": 0,
@@ -809,10 +893,14 @@
      "topic": "bonus",
      "state": "ok",
      "status": 200,
-     "bytes": 7644,
+     "bytes": 7843,
      "file": "c5257f745795.txt",
      "title": "Become Tickmill's next trader of the month | Tickmill",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "tickmill-sc",
+      "tickmill-za"
+     ]
     }
    },
    "fields": {
@@ -1017,8 +1105,9 @@
     "home": true,
     "tried": 11,
     "ok": 11,
-    "digestBytes": 27392
-   }
+    "digestBytes": 30947
+   },
+   "homeFails": 0
   },
   "avatrade": {
    "pages": {
@@ -1076,10 +1165,13 @@
      "topic": "home",
      "state": "ok",
      "status": 200,
-     "bytes": 7817,
+     "bytes": 8063,
      "file": "bee6500e4ee4.txt",
      "title": "Online Trading with Our Award-winning Platform | Capital.com",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "capital-bs"
+     ]
     },
     "https://capital.com/en-int/terms-and-policies": {
      "fails": 0,
@@ -1090,7 +1182,10 @@
      "bytes": 3131,
      "file": "ea4db7637aa3.txt",
      "title": "Compliance & Legals: SCB | Capital.com",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "capital-bs"
+     ]
     },
     "https://capital.com/en-int/trading-platforms/demo-account": {
      "fails": 0,
@@ -1101,7 +1196,10 @@
      "bytes": 4088,
      "file": "5608fce292ea.txt",
      "title": "Open a Free Demo Trading Account | Capital.com",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "capital-bs"
+     ]
     },
     "https://capital.com/en-int/ways-to-trade/fees-and-charges": {
      "fails": 0,
@@ -1114,7 +1212,10 @@
      "bytes": 9731,
      "file": "29197722114f.txt",
      "title": "Charges & Fees | Capital.com",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "capital-bs"
+     ]
     },
     "https://capital.com/en-int/security-measures": {
      "fails": 0,
@@ -1125,10 +1226,13 @@
      "topic": "legal",
      "state": "ok",
      "status": 200,
-     "bytes": 4123,
+     "bytes": 4158,
      "file": "262d01e240a3.txt",
      "title": "Is Capital.com Safe? Platform Security Explained | Capital.com",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "capital-bs"
+     ]
     },
     "https://capital.com/en-int/professional": {
      "fails": 0,
@@ -1136,10 +1240,13 @@
      "topic": "accounts",
      "state": "ok",
      "status": 200,
-     "bytes": 8272,
+     "bytes": 8315,
      "file": "9704f78b01c2.txt",
      "title": "Professional Trading: Open a Pro Account with Capital.com | Capital.com",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "capital-bs"
+     ]
     }
    },
    "fields": {
@@ -1326,8 +1433,9 @@
     "home": true,
     "tried": 5,
     "ok": 5,
-    "digestBytes": 15402
-   }
+    "digestBytes": 16350
+   },
+   "homeFails": 0
   },
   "admirals": {
    "pages": {
@@ -1385,10 +1493,14 @@
      "topic": "home",
      "state": "ok",
      "status": 200,
-     "bytes": 5495,
+     "bytes": 8297,
      "file": "b779a56e06be.txt",
      "title": "Leading Global Trading Broker | Trade Forex, Stocks & More with FXTM",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ]
     },
     "https://www.fxtm.com/en/rewards-promos/": {
      "fails": 0,
@@ -1396,10 +1508,14 @@
      "topic": "bonus",
      "state": "ok",
      "status": 200,
-     "bytes": 3257,
+     "bytes": 3786,
      "file": "e16574274bd8.txt",
      "title": "Rewards & Promotions | FXTM",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ]
     },
     "https://www.fxtm.com/en/trading/accounts/": {
      "fails": 0,
@@ -1410,10 +1526,14 @@
      "topic": "accounts",
      "state": "ok",
      "status": 200,
-     "bytes": 9562,
+     "bytes": 12959,
      "file": "ed7aef05da69.txt",
      "title": "Trading Accounts for Every Trader | Tight Spreads | FXTM",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ]
     },
     "https://www.fxtm.com/en/trading/terms/": {
      "fails": 0,
@@ -1421,10 +1541,14 @@
      "topic": "legal",
      "state": "ok",
      "status": 200,
-     "bytes": 4345,
+     "bytes": 6464,
      "file": "92a9e63b96bb.txt",
      "title": "Trading Terms Overview for FXTM | Fees, Margins, Deposits & More",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ]
     },
     "https://www.fxtm.com/en/about/terms-conditions/": {
      "fails": 0,
@@ -1454,10 +1578,14 @@
      "topic": "bonus",
      "state": "ok",
      "status": 200,
-     "bytes": 5996,
+     "bytes": 7941,
      "file": "1495d4785525.txt",
      "title": "Earn more from trading | FXTM Rewards | FXTM",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ]
     },
     "https://www.fxtm.com/en/rewards-promos/refer-a-friend/": {
      "fails": 0,
@@ -1465,10 +1593,14 @@
      "topic": "bonus",
      "state": "ok",
      "status": 200,
-     "bytes": 4483,
+     "bytes": 6746,
      "file": "ab54accbe9eb.txt",
      "title": "Refer a Friend | Earn up to $100 per Friend | FXTM",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ]
     },
     "https://www.fxtm.com/en/trading/accounts/micro/": {
      "fails": 0,
@@ -1476,10 +1608,14 @@
      "topic": "accounts",
      "state": "ok",
      "status": 200,
-     "bytes": 6830,
+     "bytes": 9297,
      "file": "9bf315897582.txt",
      "title": "Micro Trading Account - Cent-Based | FXTM",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ]
     },
     "https://www.fxtm.com/en/trading/accounts/rewards-plus/": {
      "fails": 0,
@@ -1498,10 +1634,14 @@
      "topic": "fees",
      "state": "ok",
      "status": 200,
-     "bytes": 4041,
+     "bytes": 5417,
      "file": "7ac39af61b02.txt",
      "title": "Trading Fees and Charges | Fees for Trading | FXTM",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ]
     },
     "https://www.fxtm.com/en/trading/terms/deposits-withdrawals/": {
      "fails": 0,
@@ -1509,10 +1649,14 @@
      "topic": "payments",
      "state": "ok",
      "status": 200,
-     "bytes": 4188,
+     "bytes": 9230,
      "file": "37070201aae9.txt",
      "title": "FXTM Payment Options | How to deposit and withdraw | FXTM",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ]
     },
     "https://www.fxtm.com/en/trading/terms/fees/contract-specifications/": {
      "fails": 0,
@@ -1520,9 +1664,58 @@
      "topic": "fees",
      "state": "ok",
      "status": 200,
-     "bytes": 4735,
+     "bytes": 8273,
      "file": "8f02d0b59315.txt",
      "title": "FXTM Contract Specifications for Trading Forex, Metals & More",
+     "at": "2026-12-01",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ]
+    },
+    "https://www.fxtm.com/en/trading/accounts/demo-trading/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 7537,
+     "file": "2455151e6b33.txt",
+     "title": "Demo Account | Up to $20,000 Free Demo Trading | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/trading/terms/dividends-calendar/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 6366,
+     "file": "1fbbcd675224.txt",
+     "title": "Dividend Adjustment Dates | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
+     "at": "2026-12-01"
+    },
+    "https://www.fxtm.com/en/trading/terms/leverage-margin-calculator/": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 6754,
+     "file": "8ed90686465b.txt",
+     "title": "Leverage and Margin | Understand our requirements | FXTM",
+     "entities": [
+      "exinity-mu",
+      "exinity-ke"
+     ],
      "at": "2026-12-01"
     }
    },
@@ -1740,8 +1933,9 @@
     "home": true,
     "tried": 12,
     "ok": 12,
-    "digestBytes": 31997
-   }
+    "digestBytes": 47702
+   },
+   "homeFails": 0
   },
   "fxpro": {
    "pages": {
@@ -1781,10 +1975,13 @@
      "topic": "home",
      "state": "ok",
      "status": 200,
-     "bytes": 8012,
+     "bytes": 8839,
      "file": "d71645383265.txt",
      "title": "Online broker for trading anytime, anywhere | Deriv",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "deriv-bvi"
+     ]
     },
     "https://deriv.com/payment-methods": {
      "fails": 0,
@@ -1792,10 +1989,13 @@
      "topic": "payments",
      "state": "ok",
      "status": 200,
-     "bytes": 4072,
+     "bytes": 4273,
      "file": "0cd7f3ac3e0f.txt",
      "title": "Payment Methods | Deposits and Withdrawals | Deriv",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "deriv-bvi"
+     ]
     },
     "https://deriv.com/promotions": {
      "fails": 0,
@@ -1803,10 +2003,13 @@
      "topic": "bonus",
      "state": "ok",
      "status": 200,
-     "bytes": 3821,
+     "bytes": 4022,
      "file": "bbd4df9b16a3.txt",
      "title": "Deriv promotions and trading bonuses",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "deriv-bvi"
+     ]
     },
     "https://deriv.com/spread-advantage-hours": {
      "fails": 0,
@@ -1814,10 +2017,13 @@
      "topic": "fees",
      "state": "ok",
      "status": 200,
-     "bytes": 5215,
+     "bytes": 5416,
      "file": "268f573804ec.txt",
      "title": "Spread advantage hours: Benefit from reduced spreads on Deriv!",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "deriv-bvi"
+     ]
     },
     "https://deriv.com/regulatory": {
      "fails": 0,
@@ -1825,10 +2031,13 @@
      "topic": "legal",
      "state": "ok",
      "status": 200,
-     "bytes": 7234,
+     "bytes": 7435,
      "file": "7136c7789d51.txt",
      "title": "Financial Regulators Information | Deriv",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "deriv-bvi"
+     ]
     },
     "https://deriv.com/terms-and-conditions": {
      "fails": 0,
@@ -1836,10 +2045,13 @@
      "topic": "legal",
      "state": "ok",
      "status": 200,
-     "bytes": 3858,
+     "bytes": 4059,
      "file": "88227ffd8fd4.txt",
      "title": "Terms and conditions | Legal policies | Deriv",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "deriv-bvi"
+     ]
     },
     "https://deriv.com/privacy-policy": {
      "fails": 0,
@@ -1847,13 +2059,16 @@
      "topic": "legal",
      "state": "ok",
      "status": 200,
-     "bytes": 30065,
+     "bytes": 30266,
      "file": "54a9ff30b921.txt",
      "title": "Deriv Privacy Policy",
-     "at": "2026-12-01"
+     "at": "2026-12-01",
+     "entities": [
+      "deriv-bvi"
+     ]
     },
     "https://home.deriv.com/dashboard/signup?lang=en": {
-     "fails": 1,
+     "fails": 2,
      "yielded": [],
      "topic": "accounts",
      "state": "error",
@@ -1992,8 +2207,9 @@
     "home": true,
     "tried": 7,
     "ok": 6,
-    "digestBytes": 19300
-   }
+    "digestBytes": 22465
+   },
+   "homeFails": 0
   }
  },
  "tokens": {

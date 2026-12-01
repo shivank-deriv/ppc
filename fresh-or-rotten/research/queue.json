@@ -225,5 +225,677 @@
    }
   ],
   "parked": []
+ },
+ {
+  "broker": "capital-com",
+  "name": "Capital.com",
+  "domains": [
+   "capital.com"
+  ],
+  "served": [
+   "NG",
+   "KE",
+   "ZA",
+   "MY",
+   "VN",
+   "BR",
+   "MX",
+   "CO"
+  ],
+  "entities": [
+   "capital-bs",
+   "capital-ke",
+   "capital-za"
+  ],
+  "unrated": 8,
+  "pointsToVerdict": 9,
+  "value": 107.20000000000003,
+  "fields": [
+   {
+    "path": "offer.default.swap_free",
+    "type": "boolean",
+    "unlocks": 24,
+    "movesCompleteness": true
+   },
+   {
+    "path": "entities.capital-bs.compensation",
+    "type": "boolean",
+    "unlocks": 7.2,
+    "movesCompleteness": false
+   },
+   {
+    "path": "offer.by_country.NG.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.KE.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ZA.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MY.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.VN.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.BR.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MX.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.CO.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.KE.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ZA.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.NG.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.KE.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ZA.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MY.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.VN.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.BR.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MX.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.CO.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "entities.capital-ke.compensation",
+    "type": "boolean",
+    "unlocks": 1.2,
+    "movesCompleteness": false
+   },
+   {
+    "path": "entities.capital-za.compensation",
+    "type": "boolean",
+    "unlocks": 1.2,
+    "movesCompleteness": false
+   },
+   {
+    "path": "entities.capital-ke.segregation",
+    "type": "boolean",
+    "unlocks": 0.9,
+    "movesCompleteness": false
+   },
+   {
+    "path": "entities.capital-ke.negative_balance_protection",
+    "type": "boolean",
+    "unlocks": 0.9,
+    "movesCompleteness": false
+   },
+   {
+    "path": "entities.capital-za.segregation",
+    "type": "boolean",
+    "unlocks": 0.9,
+    "movesCompleteness": false
+   },
+   {
+    "path": "entities.capital-za.negative_balance_protection",
+    "type": "boolean",
+    "unlocks": 0.9,
+    "movesCompleteness": false
+   }
+  ],
+  "parked": []
+ },
+ {
+  "broker": "tickmill",
+  "name": "Tickmill",
+  "domains": [
+   "tickmill.com"
+  ],
+  "served": [
+   "NG",
+   "KE",
+   "ZA",
+   "IN",
+   "ID",
+   "MY",
+   "VN",
+   "BR",
+   "MX",
+   "CO"
+  ],
+  "entities": [
+   "tickmill-sc",
+   "tickmill-za"
+  ],
+  "unrated": 8,
+  "pointsToVerdict": 10,
+  "value": 145.8,
+  "fields": [
+   {
+    "path": "offer.default.eurusd_allin_pips",
+    "type": "number",
+    "unlocks": 70,
+    "movesCompleteness": true
+   },
+   {
+    "path": "entities.tickmill-sc.compensation",
+    "type": "boolean",
+    "unlocks": 10.8,
+    "movesCompleteness": false
+   },
+   {
+    "path": "offer.by_country.NG.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.KE.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ZA.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.IN.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.BR.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MX.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.CO.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.NG.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.KE.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ZA.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.IN.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ID.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MY.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.VN.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.BR.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MX.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.CO.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "entities.tickmill-za.compensation",
+    "type": "boolean",
+    "unlocks": 1.2,
+    "movesCompleteness": false
+   },
+   {
+    "path": "entities.tickmill-za.segregation",
+    "type": "boolean",
+    "unlocks": 0.9,
+    "movesCompleteness": false
+   },
+   {
+    "path": "entities.tickmill-za.negative_balance_protection",
+    "type": "boolean",
+    "unlocks": 0.9,
+    "movesCompleteness": false
+   }
+  ],
+  "parked": []
+ },
+ {
+  "broker": "fxtm",
+  "name": "FXTM",
+  "domains": [
+   "fxtm.com",
+   "forextime.com"
+  ],
+  "served": [
+   "NG",
+   "KE",
+   "ZA",
+   "IN",
+   "ID",
+   "MY",
+   "VN",
+   "BR",
+   "MX",
+   "CO"
+  ],
+  "entities": [
+   "exinity-mu",
+   "exinity-ke"
+  ],
+  "unrated": 8,
+  "pointsToVerdict": 13,
+  "value": 209.1,
+  "fields": [
+   {
+    "path": "offer.default.eurusd_allin_pips",
+    "type": "number",
+    "unlocks": 70,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.default.withdrawal_processing_hours",
+    "type": "number",
+    "unlocks": 40,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.default.min_withdrawal_usd",
+    "type": "number",
+    "unlocks": 20,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.default.deposit_bonus_lockin",
+    "type": "boolean",
+    "unlocks": 6,
+    "movesCompleteness": false
+   },
+   {
+    "path": "offer.by_country.ZA.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.IN.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ID.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MY.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.VN.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.BR.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MX.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.CO.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.IN.local_currency_account",
+    "type": "boolean",
+    "unlocks": 3,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.NG.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.KE.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ZA.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.IN.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ID.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MY.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.VN.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.BR.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MX.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.CO.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "entities.exinity-ke.compensation",
+    "type": "boolean",
+    "unlocks": 1.2,
+    "movesCompleteness": false
+   },
+   {
+    "path": "entities.exinity-ke.negative_balance_protection",
+    "type": "boolean",
+    "unlocks": 0.9,
+    "movesCompleteness": false
+   }
+  ],
+  "parked": []
+ },
+ {
+  "broker": "deriv",
+  "name": "Deriv",
+  "domains": [
+   "deriv.com"
+  ],
+  "served": [
+   "NG",
+   "KE",
+   "ZA",
+   "IN",
+   "ID",
+   "VN",
+   "BR",
+   "MX",
+   "CO"
+  ],
+  "entities": [
+   "deriv-bvi"
+  ],
+  "unrated": 9,
+  "pointsToVerdict": 18,
+  "value": 153,
+  "fields": [
+   {
+    "path": "offer.default.eurusd_allin_pips",
+    "type": "number",
+    "unlocks": 63,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.default.min_withdrawal_usd",
+    "type": "number",
+    "unlocks": 18,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.NG.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.KE.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ZA.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.IN.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ID.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.VN.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.BR.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MX.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.CO.local_methods",
+    "type": "array",
+    "unlocks": 6,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.NG.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.KE.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ZA.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.IN.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.ID.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.VN.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.BR.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.MX.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   },
+   {
+    "path": "offer.by_country.CO.accepts_local_id",
+    "type": "boolean",
+    "unlocks": 2,
+    "movesCompleteness": true
+   }
+  ],
+  "parked": []
  }
 ]
