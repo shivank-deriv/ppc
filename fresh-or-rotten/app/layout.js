@@ -1,6 +1,6 @@
 import './globals.css';
 import Link from 'next/link';
-import { DATA_DATE, VERSION } from '@/lib/methodology';
+import { DATA_DATE } from '@/lib/methodology';
 
 const indexable = process.env.NEXT_PUBLIC_INDEXABLE === '1';
 export const metadata = {
@@ -26,9 +26,8 @@ export default function RootLayout({ children }) {
         <main>{children}</main>
         <footer>
           <div className="wrap">
-            <p>Trading with borrowed money, such as CFDs, carries a high risk of losing money, and most people who do it lose. Nothing here is personal financial advice.</p>
-            <p>Methodology v{VERSION}, data as of {DATA_DATE}. These are first, provisional verdicts built from public sources. Some facts have not yet been re-checked against the regulator&apos;s own register, and every such check says so. Brokers can correct a fact with evidence, never a verdict.</p>
-            <p>Disclosure: the person who runs this site works for Deriv, a broker rated here. Deriv gets the same automated checks as everyone else, with no manual override. <Link href="/how">How we decide</Link>.</p>
+            <p>Trading with borrowed money is risky and most people who do it lose. This is not personal financial advice.</p>
+            <p>First, provisional verdicts from public sources, as of {new Date(DATA_DATE + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}. Brokers can correct a fact with evidence, never a verdict. The person who runs this site works for Deriv, which is rated here by the same checks as everyone else. <Link href="/how">How we decide</Link></p>
           </div>
         </footer>
       </body>

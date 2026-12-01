@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { verdict } from './engine.js';
 import { VERSION, DATA_DATE } from './methodology.js';
+import { brief } from './copy.js';
 
 const dir = path.join(process.cwd(), 'data');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
@@ -17,7 +18,7 @@ export function load() {
   const brokers = fs.readdirSync(path.join(dir, 'brokers')).filter((f) => f.endsWith('.json')).map((f) => read('brokers/' + f)).sort((a, b) => a.name.localeCompare(b.name));
   const ctx = { regulators, countries, homeWarnings: homeWarnings.entries, appRatings, version: VERSION, today: DATA_DATE };
   const V = {};
-  for (const cc of Object.keys(countries)) { V[cc] = {}; for (const b of brokers) V[cc][b.id] = verdict(b, cc, ctx); }
+  for (const cc of Object.keys(countries)) { countries[cc].code = cc; V[cc] = {}; for (const b of brokers) V[cc][b.id] = verdict(b, cc, ctx); }
   cache = { regulators, countries, excluded, homeWarnings, brokers, V, bySlug: Object.fromEntries(Object.entries(countries).map(([k, c]) => [c.slug, k])) };
   return cache;
 }
@@ -32,6 +33,6 @@ export function ranked(cc) {
 export function index() {
   const { countries, brokers, V } = load();
   const out = {};
-  for (const cc of Object.keys(countries)) out[cc] = ranked(cc).map(({ b, v }) => ({ id: b.id, name: b.name, v: v.verdict, f: v.freshness ?? null, s: v.safety ?? null, min: v.offer?.min_deposit_usd ?? null, local: Array.isArray(v.offer?.local_methods) && v.offer.local_methods.length > 0, cost: v.offer?.eurusd_allin_pips ?? null }));
+  for (const cc of Object.keys(countries)) out[cc] = ranked(cc).map(({ b, v }) => ({ id: b.id, name: b.name, v: v.verdict, why: brief(b, v, countries[cc]), f: v.freshness ?? null, s: v.safety ?? null, min: v.offer?.min_deposit_usd ?? null, local: Array.isArray(v.offer?.local_methods) && v.offer.local_methods.length > 0, cost: v.offer?.eurusd_allin_pips ?? null }));
   return out;
 }
