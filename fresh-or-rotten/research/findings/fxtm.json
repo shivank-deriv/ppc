@@ -1,0 +1,151 @@
+{
+ "findings": [
+  {
+   "path": "offer.default.withdrawal_fee",
+   "value": true,
+   "url": "https://www.fxtm.com/en/trading/terms/",
+   "quote": "Deposits and withdrawals less than $30 incur a $3 processing fee."
+  },
+  {
+   "path": "offer.default.deposit_fee",
+   "value": true,
+   "url": "https://www.fxtm.com/en/trading/terms/",
+   "quote": "Deposits and withdrawals less than $30 incur a $3 processing fee."
+  },
+  {
+   "path": "offer.default.inactivity_fee_first_12m",
+   "value": true,
+   "url": "https://www.fxtm.com/en/trading/terms/deposits-withdrawals/",
+   "quote": "When an account has been deemed inactive (no trading activity) for a period of 3 months, we will apply an inactivity fee of 10 EUR/ USD/ GBP."
+  }
+ ],
+ "unresolved": [
+  {
+   "path": "offer.default.eurusd_allin_pips",
+   "reason": "only 'from'/minimum figures on fetched pages (Rewards Plus 'From 1.5 pips'; contract-specifications row for EURUSD is under a 'Min Spread' column for Advantage MT5); no typical or average EURUSD spread"
+  },
+  {
+   "path": "offer.default.withdrawal_processing_hours",
+   "reason": "deposits-withdrawals page gives no figure: it says 'Processing times differ for each payment method. Refer to the details when logged in to FXTM.', so the times are behind the login"
+  },
+  {
+   "path": "offer.default.min_withdrawal_usd",
+   "reason": "no minimum stated: the FAQ 'What are the minimum and maximum withdrawal amounts?' was captured this time but answers only 'You can withdraw as much as like'; the trading-terms page says withdrawals under $30 incur a $3 fee, which is a fee threshold not a minimum"
+  },
+  {
+   "path": "offer.default.deposit_bonus_lockin",
+   "reason": "home page advertises a 100% first-deposit welcome bonus in trading credit but no fetched page states its withdrawal conditions; the 'FXTM Welcome Bonus' terms document is only named on the terms-conditions page and was not fetched"
+  },
+  {
+   "path": "offer.by_country.ZA.local_methods",
+   "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
+  },
+  {
+   "path": "offer.by_country.IN.local_methods",
+   "reason": "fxtm.com footer states Exinity Limited does not provide services to residents of India, so no India offer is described on any fetched page"
+  },
+  {
+   "path": "offer.by_country.ID.local_methods",
+   "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
+  },
+  {
+   "path": "offer.by_country.MY.local_methods",
+   "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
+  },
+  {
+   "path": "offer.by_country.VN.local_methods",
+   "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
+  },
+  {
+   "path": "offer.by_country.BR.local_methods",
+   "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
+  },
+  {
+   "path": "offer.by_country.MX.local_methods",
+   "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
+  },
+  {
+   "path": "offer.by_country.CO.local_methods",
+   "reason": "deposits-withdrawals page names no local methods or countries; it says 'Register or log in to FXTM to see the options available in your region', so the list is behind the login"
+  },
+  {
+   "path": "offer.by_country.IN.local_currency_account",
+   "reason": "fxtm.com footer states Exinity Limited does not provide services to residents of India, so no India offer is described on any fetched page"
+  },
+  {
+   "path": "offer.by_country.NG.accepts_local_id",
+   "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.KE.accepts_local_id",
+   "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.ZA.accepts_local_id",
+   "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.IN.accepts_local_id",
+   "reason": "fxtm.com footer states Exinity Limited does not provide services to residents of India, so no India offer is described on any fetched page"
+  },
+  {
+   "path": "offer.by_country.ID.accepts_local_id",
+   "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.MY.accepts_local_id",
+   "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.VN.accepts_local_id",
+   "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.BR.accepts_local_id",
+   "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.MX.accepts_local_id",
+   "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
+  },
+  {
+   "path": "offer.by_country.CO.accepts_local_id",
+   "reason": "not on any fetched page; pages only say 'verify your identity' and no KYC/verification document page was fetched"
+  },
+  {
+   "path": "entities.exinity-ke.compensation",
+   "reason": "not on any fetched page; Exinity Capital East Africa Ltd appears only in the footer licence line and the fund-safety page was not fetched"
+  },
+  {
+   "path": "entities.exinity-ke.negative_balance_protection",
+   "reason": "not on any fetched page; no page mentions negative balance protection and the fund-safety page was not fetched"
+  }
+ ],
+ "fetch_next": [
+  {
+   "url": "https://www.fxtm.com/en/trading/markets/forex/",
+   "topic": "fees",
+   "why": "forex market page may show a typical or average EURUSD spread per account, not just 'from' figures"
+  },
+  {
+   "url": "https://www.fxtm.com/en/help/",
+   "topic": "payments",
+   "why": "Help Centre: withdrawal processing times, minimum withdrawal, accepted identity documents and local payment methods by country"
+  },
+  {
+   "url": "https://www.fxtm.com/en/about/fund-safety/",
+   "topic": "legal",
+   "why": "negative balance protection and any compensation scheme or insurance, and which Exinity entity they apply to (exinity-ke)"
+  },
+  {
+   "url": "https://www.fxtm.com/en/about/terms-conditions/",
+   "topic": "bonus",
+   "why": "lists the 'FXTM Welcome Bonus' terms and 'Regulations for Non-Trading Operations'; fetched before without links, so the document URLs for bonus withdrawal conditions and withdrawal rules are still unknown"
+  },
+  {
+   "url": "https://www.fxtm.com/en/trading/accounts/rewards/",
+   "topic": "accounts",
+   "why": "Rewards account page: check for a typical EURUSD spread and deposit-bonus conditions"
+  }
+ ]
+}

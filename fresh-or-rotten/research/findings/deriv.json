@@ -1,0 +1,119 @@
+{
+ "findings": [
+  {
+   "path": "offer.default.deposit_bonus_lockin",
+   "value": false,
+   "url": "https://deriv.com/promotions",
+   "quote": "we'll automatically add 20% in trading credit \u2014 up to $100 \u2014 with no minimum volume requirements"
+  }
+ ],
+ "unresolved": [
+  {
+   "path": "offer.default.eurusd_allin_pips",
+   "reason": "not on any fetched page; no forex spread table or trading-specifications page was fetched (the only fees page is the Synthetic Indices spread promotion)"
+  },
+  {
+   "path": "offer.default.min_withdrawal_usd",
+   "reason": "page gives a range per method, no single figure (cards and Neteller 10, Mpesa/MTN/Vodafone/Airtel/Orange/Moov 5, Deriv P2P no minimum) and only 10 of 72 methods were captured"
+  },
+  {
+   "path": "offer.by_country.NG.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
+  },
+  {
+   "path": "offer.by_country.KE.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
+  },
+  {
+   "path": "offer.by_country.ZA.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
+  },
+  {
+   "path": "offer.by_country.IN.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
+  },
+  {
+   "path": "offer.by_country.ID.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
+  },
+  {
+   "path": "offer.by_country.VN.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
+  },
+  {
+   "path": "offer.by_country.BR.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
+  },
+  {
+   "path": "offer.by_country.MX.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
+  },
+  {
+   "path": "offer.by_country.CO.local_methods",
+   "reason": "payment-methods page lists methods (Deriv P2P in 'Your local currency', Mpesa, MTN, Vodafone, Airtel, Orange Money, Moov) without saying which countries each is available in; only 10 of 72 rows captured (page 1 of 8)"
+  },
+  {
+   "path": "offer.by_country.NG.accepts_local_id",
+   "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
+  },
+  {
+   "path": "offer.by_country.KE.accepts_local_id",
+   "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
+  },
+  {
+   "path": "offer.by_country.ZA.accepts_local_id",
+   "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
+  },
+  {
+   "path": "offer.by_country.IN.accepts_local_id",
+   "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
+  },
+  {
+   "path": "offer.by_country.ID.accepts_local_id",
+   "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
+  },
+  {
+   "path": "offer.by_country.VN.accepts_local_id",
+   "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
+  },
+  {
+   "path": "offer.by_country.BR.accepts_local_id",
+   "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
+  },
+  {
+   "path": "offer.by_country.MX.accepts_local_id",
+   "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
+  },
+  {
+   "path": "offer.by_country.CO.accepts_local_id",
+   "reason": "only the privacy policy's generic list of data collected across all Deriv entities ('passports, driving licences, national IDs, and/or resident permits'); not a statement of which documents are accepted for verification in this country"
+  }
+ ],
+ "fetch_next": [
+  {
+   "url": "https://deriv.com/trading-specifications",
+   "topic": "fees",
+   "why": "per-instrument spec table; should give the EURUSD spread on the standard MT5 account"
+  },
+  {
+   "url": "https://deriv.com/markets/forex",
+   "topic": "fees",
+   "why": "forex market page; may state typical or average EURUSD spread"
+  },
+  {
+   "url": "https://deriv.com/terms-and-conditions/funds-and-transfers",
+   "topic": "payments",
+   "why": "funds and transfers terms; may state a single minimum withdrawal and withdrawal rules"
+  },
+  {
+   "url": "https://deriv.com/help-centre",
+   "topic": "payments",
+   "why": "help centre: accepted identity documents per country and which payment methods are available where"
+  },
+  {
+   "url": "https://deriv.com/p2p",
+   "topic": "payments",
+   "why": "Deriv P2P page; may list the countries and local currencies / local methods it supports"
+  }
+ ]
+}
