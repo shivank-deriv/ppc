@@ -1,0 +1,345 @@
+<title>Receipts Broker Picker</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a till counter. Controls on the left, a printed paper receipt on the right; everything below is the back office that proves the receipt. */
+:root{
+  --ground:#EEF1F4; --paper:#FFFFFF; --ink:#0E1420; --muted:#5A6474; --line:#D3DAE3;
+  --accent:#2440E6; --on-accent:#FFFFFF; --marker:#FFE14A; --on-marker:#0E1420;
+  --good:#0B7F57; --bad:#C0342B; --warn-bg:#FFF4C7; --chip:#E3E8EE;
+  --display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --ground:#0C1016; --paper:#161B24; --ink:#E9EDF3; --muted:#98A2B3; --line:#2A323F;
+  --accent:#93A5FF; --on-accent:#0C1016; --marker:#FFE14A; --on-marker:#0E1420;
+  --good:#4FD1A1; --bad:#FF8479; --warn-bg:#3A3210; --chip:#222A36; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --ground:#0C1016; --paper:#161B24; --ink:#E9EDF3; --muted:#98A2B3; --line:#2A323F;
+  --accent:#93A5FF; --on-accent:#0C1016; --marker:#FFE14A; --on-marker:#0E1420;
+  --good:#4FD1A1; --bad:#FF8479; --warn-bg:#3A3210; --chip:#222A36; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(2.3rem,5.6vw,4.1rem);line-height:.98;font-weight:800}
+h2{font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.05;font-weight:700}
+h3{font-size:1.1rem;font-weight:700}
+p{margin:0;max-width:62ch}
+.muted{color:var(--muted)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.mark{background:var(--marker);color:var(--on-marker);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.demo{background:var(--warn-bg);font-size:.85rem}
+.demo .wrap{padding-block:.5rem}
+header.top .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;padding-block:1rem}
+.logo{font-family:var(--mono);font-weight:500;font-size:1.05rem;letter-spacing:.2em;text-transform:uppercase;border:1.5px dashed var(--ink);padding:.2rem .6rem}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;margin-left:auto;font-size:.92rem}
+nav a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent}
+nav a:hover{border-bottom-color:var(--ink)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:2.5rem;padding-block:2rem 3.5rem;align-items:start}
+.hero-l{display:flex;flex-direction:column;gap:1.4rem;min-width:0}
+.lede{font-size:1.12rem}
+.q{display:flex;flex-direction:column;gap:.45rem}
+.q-label{font-weight:600;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{font:inherit;font-size:.9rem;padding:.42rem .8rem;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--ground);border-color:var(--ink)}
+
+.receipt{position:relative;background:var(--paper);font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:.86rem;line-height:1.5;padding:1.4rem 1.25rem 1.6rem;min-width:0;filter:drop-shadow(0 10px 18px rgba(14,20,32,.14))}
+.receipt::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:linear-gradient(135deg,var(--paper) 50%,transparent 50%) 0 0/14px 10px,linear-gradient(225deg,var(--paper) 50%,transparent 50%) 0 0/14px 10px}
+.r-head{text-align:center;letter-spacing:.3em;text-transform:uppercase;font-weight:500}
+.r-sub{text-align:center;color:var(--muted);font-size:.74rem}
+.r-rule{border:0;border-top:1.5px dashed var(--line);margin:.8rem 0}
+.r-pick{font-family:var(--display);font-size:1.9rem;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.r-row{display:flex;justify-content:space-between;gap:1rem}
+.r-row span:first-child{min-width:0}
+.r-total{font-weight:500;font-size:1rem}
+.r-good{color:var(--good)} .r-bad{color:var(--bad)}
+.r-tag{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.btn{font:600 .95rem var(--body);background:var(--accent);color:var(--on-accent);border:0;border-radius:6px;padding:.75rem 1rem;width:100%;cursor:pointer;margin-top:.9rem}
+.btn:hover{filter:brightness(1.1)}
+.toast{font-family:var(--body);font-size:.8rem;color:var(--muted);margin-top:.5rem;min-height:1.2em}
+
+section.band{padding-block:3rem;border-top:1px solid var(--line)}
+.sec-head{display:flex;flex-direction:column;gap:.6rem;margin-bottom:1.6rem}
+.two{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:2rem;align-items:start}
+.controls{display:flex;flex-direction:column;gap:1.1rem;min-width:0}
+.ctl label{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;font-weight:600}
+.ctl output{font-family:var(--mono);font-weight:400}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.bars{display:flex;flex-direction:column;gap:.55rem;min-width:0}
+.bar{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr) 5.2rem;gap:.7rem;align-items:center;font-size:.9rem}
+.bar-name{overflow-wrap:anywhere}
+.track{height:18px;background:var(--chip);border-radius:3px;overflow:hidden}
+.fill{height:100%;background:var(--ink);border-radius:3px;transition:width .25s}
+.bar.best .fill{background:var(--accent)} .bar.bad .fill{background:var(--bad)}
+.bar-val{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){.fill{transition:none}}
+
+.scroll{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:.9rem}
+th,td{padding:.6rem .8rem;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+th button{font:600 .78rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:none;border:0;padding:0;cursor:pointer}
+th button:hover{color:var(--ink)}
+td.num,th.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.pill{display:inline-block;font:500 .72rem var(--mono);padding:.1rem .45rem;border-radius:3px;background:var(--chip)}
+.pill.t1{color:var(--good)} .pill.t3{color:var(--bad)}
+
+.scam{display:flex;flex-wrap:wrap;gap:.6rem;max-width:620px}
+.scam input{flex:1 1 220px;min-width:0;font:inherit;padding:.7rem .9rem;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink)}
+.scam button{font:600 .95rem var(--body);padding:.7rem 1.1rem;border-radius:6px;border:0;background:var(--ink);color:var(--ground);cursor:pointer}
+.verdict{margin-top:1rem;font-family:var(--mono);font-size:.9rem;background:var(--paper);border:1.5px dashed var(--line);padding:.9rem 1rem;max-width:620px}
+.try{font-size:.85rem;margin-top:.6rem}
+.try button{font:inherit;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}
+
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 2rem}
+.rules > div{display:flex;flex-direction:column;gap:.4rem;min-width:0}
+.rules .n{font-family:var(--display);font-size:2.2rem;font-weight:800;line-height:1}
+footer .wrap{padding-block:2rem 3rem;font-size:.82rem;color:var(--muted);border-top:1px solid var(--line)}
+
+@media (max-width:820px){
+  .hero,.two{grid-template-columns:minmax(0,1fr)}
+  .rules{grid-template-columns:minmax(0,1fr)}
+  nav{margin-left:0}
+  .bar{grid-template-columns:minmax(0,6.5rem) minmax(0,1fr) 4.6rem;font-size:.82rem}
+}
+</style>
+
+<div class="demo"><div class="wrap"><strong>Prototype.</strong> The 12 brokers on this page are invented. We didn't want to print made-up fees next to real company names. Every number here is sample data.</div></div>
+
+<header class="top"><div class="wrap">
+  <span class="logo">Receipts</span>
+  <nav aria-label="Sections">
+    <a href="#cost">Real cost</a><a href="#compare">Compare</a><a href="#race">Withdrawal race</a><a href="#scam">Scam check</a><a href="#paid">How we get paid</a>
+  </nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div class="hero-l">
+    <span class="eyebrow">Broker picker, 4 taps</span>
+    <h1>Pick a broker in 60 seconds. <span class="mark">See what they paid us</span> to say it.</h1>
+    <p class="lede">Every comparison site gets paid by the brokers it ranks. Most hide it in the footer. We print it on your receipt, and then we send you half.</p>
+
+    <div class="q"><span class="q-label">Where do you live?</span><div class="chips" data-key="region">
+      <button class="chip" data-v="US">United States</button><button class="chip" data-v="UK">UK</button><button class="chip" data-v="EU">Europe</button><button class="chip" data-v="AU">Australia</button><button class="chip" data-v="ROW">Somewhere else</button></div></div>
+    <div class="q"><span class="q-label">What are you buying?</span><div class="chips" data-key="asset">
+      <button class="chip" data-v="stocks">Stocks &amp; ETFs</button><button class="chip" data-v="options">Options</button><button class="chip" data-v="forex">Forex &amp; CFDs</button><button class="chip" data-v="crypto">Crypto</button></div></div>
+    <div class="q"><span class="q-label">How often?</span><div class="chips" data-key="freq">
+      <button class="chip" data-v="hold">Buy and forget</button><button class="chip" data-v="monthly">A few times a month</button><button class="chip" data-v="daily">Most days</button></div></div>
+    <div class="q"><span class="q-label">How much are you starting with?</span><div class="chips" data-key="amount">
+      <button class="chip" data-v="small">Under $500</button><button class="chip" data-v="mid">$500 to $10k</button><button class="chip" data-v="big">Over $10k</button></div></div>
+  </div>
+
+  <aside class="receipt" aria-live="polite" id="receipt"></aside>
+</div>
+
+<section class="band" id="cost"><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Real cost</span>
+    <h2>"Zero commission" is a headline. This is the bill.</h2>
+    <p class="muted">Drag the sliders. We add up trading fees, currency conversion and inactivity charges into one number: dollars per year.</p>
+  </div>
+  <div class="two">
+    <div class="controls">
+      <div class="ctl"><label for="s-n">Trades per month <output id="o-n"></output></label><input type="range" id="s-n" min="0" max="60" step="1"></div>
+      <div class="ctl"><label for="s-size">Average trade <output id="o-size"></output></label><input type="range" id="s-size" min="50" max="20000" step="50"></div>
+      <div class="ctl"><label for="s-fx">In a foreign currency <output id="o-fx"></output></label><input type="range" id="s-fx" min="0" max="100" step="5"></div>
+      <p class="muted" style="font-size:.85rem" id="cost-note"></p>
+    </div>
+    <div class="bars" id="bars"></div>
+  </div>
+</div></section>
+
+<section class="band" id="compare"><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Compare</span>
+    <h2>All twelve, one table, no stars.</h2>
+    <p class="muted">Star ratings are vibes. These are the five numbers that decide it. Click a column to sort.</p>
+  </div>
+  <div class="scroll"><table id="table"><thead><tr>
+    <th><button data-sort="name">Broker</button></th>
+    <th><button data-sort="tier">Licence</button></th>
+    <th class="num"><button data-sort="cost">Your cost / yr</button></th>
+    <th class="num"><button data-sort="min">Min deposit</button></th>
+    <th class="num"><button data-sort="fxc">FX fee</button></th>
+    <th class="num"><button data-sort="wd">Withdrawal</button></th>
+    <th class="num"><button data-sort="pay">Pays us</button></th>
+  </tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" id="race"><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Withdrawal race</span>
+    <h2>We put in $1,000. Then we ask for it back.</h2>
+    <p class="muted">Getting money in is always easy. The test of a broker is getting it out. We open a real account at every broker, fund it, hit withdraw and start a stopwatch. Hours until the cash lands:</p>
+  </div>
+  <div class="bars" id="racebars"></div>
+</div></section>
+
+<section class="band" id="scam"><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Scam check</span>
+    <h2>Got a DM about a "guaranteed 3% a day" broker?</h2>
+    <p class="muted">Type the name before you send a cent. We check it against regulator registers and warning lists.</p>
+  </div>
+  <form class="scam" id="scam-form">
+    <input id="scam-name" type="text" placeholder="Broker name" aria-label="Broker name" autocomplete="off" value="Zenda FX">
+    <button type="submit">Check it</button>
+  </form>
+  <div class="verdict" id="verdict"></div>
+  <p class="try muted">Try: <button type="button" data-try="Northlight">Northlight</button>, <button type="button" data-try="Yieldzilla">Yieldzilla</button>, <button type="button" data-try="Some random name">Some random name</button></p>
+</div></section>
+
+<section class="band" id="paid"><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">How we get paid</span>
+    <h2>The broker that pays us most is ranked last.</h2>
+    <p class="muted">That's not an accident. The worst brokers pay the biggest bounties, because nobody would send them customers otherwise. So we wrote three rules and we print them on every page.</p>
+  </div>
+  <div class="rules">
+    <div><span class="n">1</span><h3>The payout is on the receipt.</h3><p class="muted">If a broker pays us when you sign up, you see the dollar amount before you click.</p></div>
+    <div><span class="n">2</span><h3>You get half.</h3><p class="muted">We split the referral fee with you, in cash, once your account is funded. Now we're on the same side of the table.</p></div>
+    <div><span class="n">3</span><h3>Payout never touches rank.</h3><p class="muted">Rank is your yearly cost, the licence and the withdrawal test. Here is the proof, live for your answers:</p></div>
+  </div>
+  <div class="scroll" style="margin-top:1.5rem"><table id="paytable" style="min-width:420px"><thead><tr>
+    <th><span class="eyebrow">Broker</span></th><th class="num"><span class="eyebrow">Pays us</span></th><th class="num"><span class="eyebrow">Our rank for you</span></th>
+  </tr></thead><tbody></tbody></table></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Receipts is a concept prototype. All brokers, fees, timings and payouts shown are fictional sample data. Nothing here is financial advice.</div></footer>
+
+<script>
+// tier: 1 = top-tier regulator, 2 = mid, 3 = offshore only. fxc = currency conversion %. wd = hours in our withdrawal test. pay = referral fee to us, $.
+const B=[
+ {name:"Northlight",tier:1,reg:"SEC, FCA, ASIC",regions:["US","UK","EU","AU","ROW"],min:0,fxc:0.03,inact:0,wd:7,pay:110,a:{stocks:{fee:1,pct:0.005},options:{c:0.65},forex:{bps:0.4},crypto:{pct:0.18}}},
+ {name:"Harbor & Vane",tier:1,reg:"SEC, FINRA",regions:["US"],min:0,fxc:1.0,inact:0,wd:26,pay:150,a:{stocks:{fee:0,pct:0},options:{c:0.65}}},
+ {name:"Finch",tier:1,reg:"SEC, FINRA",regions:["US"],min:0,fxc:0,inact:0,wd:4,pay:40,a:{stocks:{fee:0,pct:0},options:{c:0},crypto:{pct:0.85}}},
+ {name:"Tallyho",tier:1,reg:"FCA",regions:["UK"],min:1,fxc:0.15,inact:0,wd:18,pay:55,a:{stocks:{fee:0,pct:0}}},
+ {name:"Oakline Invest",tier:1,reg:"FCA",regions:["UK"],min:100,fxc:1.0,inact:48,wd:52,pay:180,a:{stocks:{fee:8.95,pct:0}}},
+ {name:"Copperleaf",tier:1,reg:"BaFin",regions:["EU"],min:0,fxc:0.25,inact:0,wd:22,pay:70,a:{stocks:{fee:1,pct:0},crypto:{pct:1.0}}},
+ {name:"Meridian Direct",tier:1,reg:"AFM, FCA",regions:["EU","UK"],min:0,fxc:0.25,inact:0,wd:30,pay:60,a:{stocks:{fee:2,pct:0.03},options:{c:0.75}}},
+ {name:"Kestrel Markets",tier:1,reg:"FCA, ASIC",regions:["UK","EU","AU","ROW"],min:100,fxc:0.5,inact:120,wd:9,pay:400,a:{stocks:{fee:3,pct:0.1},forex:{bps:0.9}}},
+ {name:"Bluepeg",tier:2,reg:"CySEC, ASIC",regions:["EU","AU","ROW"],min:50,fxc:0.7,inact:60,wd:41,pay:350,a:{stocks:{fee:0,pct:0},forex:{bps:1.1},crypto:{pct:1.0}}},
+ {name:"Quanta Pro",tier:2,reg:"ASIC",regions:["AU","ROW"],min:200,fxc:0.6,inact:0,wd:12,pay:300,a:{forex:{bps:0.6},stocks:{fee:5,pct:0.08}}},
+ {name:"Lumen Trade",tier:2,reg:"CySEC",regions:["EU","ROW"],min:10,fxc:0.5,inact:0,wd:15,pay:90,a:{stocks:{fee:0,pct:0.12},crypto:{pct:0.6},forex:{bps:1.3}}},
+ {name:"Zenda FX",tier:3,reg:"Offshore only",regions:["US","UK","EU","AU","ROW"],min:10,fxc:1.5,inact:180,wd:212,pay:900,a:{forex:{bps:2.4},crypto:{pct:2.0},stocks:{fee:0,pct:0.4},options:{c:1.5}}}
+];
+const FLAGGED={"yieldzilla":"On 3 regulator warning lists. No licence anywhere.","moonpeg capital":"Clone firm. Uses the licence number of a real company.","fortuna 10x":"Blocks withdrawals until you pay a 'tax'. Classic."};
+const PRE={freq:{hold:6,monthly:36,daily:400},amount:{small:{dep:300,size:100},mid:{dep:5000,size:1000},big:{dep:50000,size:5000}}};
+const S={region:"UK",asset:"stocks",freq:"monthly",amount:"mid",n:36,size:1000,foreign:.5,dep:5000,sort:"cost",dir:1};
+const $=n=>n.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});
+const el=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function cost(b){
+  const a=b.a[S.asset]; if(!a) return null;
+  let trade=0,fx=0;
+  if(S.asset==="stocks"){trade=S.n*Math.max(a.fee,a.pct/100*S.size); fx=S.n*S.size*S.foreign*b.fxc/100;}
+  else if(S.asset==="options") trade=S.n*2*a.c;
+  else if(S.asset==="forex") trade=S.n*S.size*10*a.bps/10000;
+  else trade=S.n*S.size*a.pct/100;
+  const inact=S.n<6?b.inact:0;
+  return {trade,fx,inact,total:trade+fx+inact};
+}
+// everyone you could actually open an account with, cheapest first; offshore-only always sinks to the bottom
+function ranked(){
+  return B.filter(b=>b.regions.includes(S.region)&&b.a[S.asset])
+    .map(b=>({b,c:cost(b)}))
+    .sort((x,y)=>(x.b.tier===3)-(y.b.tier===3)||(x.b.min>S.dep)-(y.b.min>S.dep)||x.c.total-y.c.total||x.b.wd-y.b.wd);
+}
+const hrs=h=>h<48?h+"h":Math.round(h/24)+" days";
+
+function renderReceipt(R){
+  const ok=R.filter(r=>r.b.tier<3&&r.b.min<=S.dep);
+  const r=el("receipt");
+  if(!ok.length){r.innerHTML=`<div class="r-head">Receipts</div><hr class="r-rule"><p>Nobody on our list sells that where you live. That's an answer too: be suspicious of anyone who says they do.</p>`;return;}
+  const p=ok[0],bk=ok[1],skip=R[R.length-1]!==p?R[R.length-1]:null;
+  const half=p.b.pay/2;
+  r.innerHTML=`
+   <div class="r-head">Receipts</div>
+   <div class="r-sub">sample data &middot; ${ok.length} of ${B.length} brokers fit you</div>
+   <hr class="r-rule">
+   <div class="r-tag">Your pick</div>
+   <div class="r-pick">${esc(p.b.name)}</div>
+   <div class="r-sub" style="text-align:left">${esc(p.b.reg)} &middot; cash back in ${hrs(p.b.wd)}</div>
+   <hr class="r-rule">
+   <div class="r-row"><span>Trading fees</span><span>${$(p.c.trade)}</span></div>
+   <div class="r-row"><span>Currency conversion</span><span>${$(p.c.fx)}</span></div>
+   <div class="r-row"><span>Inactivity charge</span><span>${$(p.c.inact)}</span></div>
+   <div class="r-row r-total"><span>YOUR COST / YEAR</span><span>${$(p.c.total)}</span></div>
+   <hr class="r-rule">
+   <div class="r-row"><span>${esc(p.b.name)} pays us</span><span>${$(p.b.pay)}</span></div>
+   <div class="r-row r-good"><span>We send you half</span><span>-${$(half)}</span></div>
+   <div class="r-row r-total"><span>FIRST YEAR, NET</span><span>${$(p.c.total-half)}</span></div>
+   <hr class="r-rule">
+   ${bk?`<div class="r-row"><span><span class="r-tag">Backup</span> ${esc(bk.b.name)}</span><span>${$(bk.c.total)}</span></div>`:""}
+   ${skip?`<div class="r-row r-bad"><span><span class="r-tag" style="color:inherit">Skip</span> ${esc(skip.b.name)}</span><span>${$(skip.c.total)}</span></div>
+   <div class="r-sub" style="text-align:left">${skip.b.tier===3?`Offshore licence only. Took ${hrs(skip.b.wd)} to give our money back. Pays us ${$(skip.b.pay)}, which we don't take.`:skip.b.min>S.dep?`Wants ${$(skip.b.min)} to open.`:`Costs you ${$(skip.c.total-p.c.total)} more a year for the same thing.`}</div>`:""}
+   <button class="btn" id="go" type="button">Open an account at ${esc(p.b.name)}</button>
+   <div class="toast" id="toast"></div>`;
+  el("go").onclick=()=>{el("toast").textContent="Demo only. In the real thing this opens the broker's sign-up with your cashback attached.";};
+}
+function bars(node,rows,val,fmt,cls){
+  const max=Math.max(1,...rows.map(val));
+  node.innerHTML=rows.map((r,i)=>`<div class="bar ${cls(r,i)}"><span class="bar-name">${esc(r.b.name)}</span><span class="track"><span class="fill" style="display:block;width:${Math.max(1.5,val(r)/max*100)}%"></span></span><span class="bar-val">${fmt(val(r))}</span></div>`).join("");
+}
+function renderTable(R){
+  const rankOf=new Map(R.map((r,i)=>[r.b.name,i+1]));
+  const rows=B.map(b=>({b,c:cost(b),avail:b.regions.includes(S.region)}));
+  const key={name:r=>r.b.name,tier:r=>r.b.tier,cost:r=>r.c&&r.avail?r.c.total:Infinity,min:r=>r.b.min,fxc:r=>r.b.fxc,wd:r=>r.b.wd,pay:r=>r.b.pay}[S.sort];
+  rows.sort((x,y)=>{const a=key(x),b=key(y);return (a<b?-1:a>b?1:0)*S.dir;});
+  el("table").tBodies[0].innerHTML=rows.map(r=>`<tr><td><strong>${esc(r.b.name)}</strong></td>
+   <td><span class="pill t${r.b.tier}">Tier ${r.b.tier}</span> <span class="muted">${esc(r.b.reg)}</span></td>
+   <td class="num">${!r.avail?'<span class="muted">not in your country</span>':!r.c?'<span class="muted">doesn\'t offer it</span>':$(r.c.total)}</td>
+   <td class="num">${$(r.b.min)}</td><td class="num">${r.b.fxc.toFixed(2)}%</td><td class="num">${hrs(r.b.wd)}</td><td class="num">${$(r.b.pay)}</td></tr>`).join("");
+  el("paytable").tBodies[0].innerHTML=[...B].sort((a,b)=>b.pay-a.pay).map(b=>`<tr><td>${esc(b.name)}</td><td class="num">${$(b.pay)}</td><td class="num">${rankOf.has(b.name)?"#"+rankOf.get(b.name)+" of "+R.length:'<span class="muted">not offered to you</span>'}</td></tr>`).join("");
+}
+function render(){
+  document.querySelectorAll(".chips").forEach(g=>g.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",String(S[g.dataset.key]===c.dataset.v))));
+  el("s-n").value=Math.min(60,Math.round(S.n/12)); el("s-size").value=S.size; el("s-fx").value=S.foreign*100;
+  el("o-n").textContent=(S.n/12>60?"60+":Math.round(S.n/12*10)/10); el("o-size").textContent=$(S.size); el("o-fx").textContent=Math.round(S.foreign*100)+"%";
+  el("cost-note").textContent={stocks:"Stocks and ETFs. Fee per trade plus conversion on the foreign share.",options:"Options, assuming 2 contracts per trade.",forex:"Forex and CFDs at 10x leverage, so each trade moves 10 times your stake. Cost is the spread.",crypto:"Crypto. Cost is the percentage taken on each trade."}[S.asset];
+  const R=ranked();
+  renderReceipt(R);
+  bars(el("bars"),R,r=>r.c.total,$,(r,i)=>r.b.tier===3?"bad":i===0?"best":"");
+  if(!R.length) el("bars").innerHTML='<p class="muted">No broker on our list offers this in your country.</p>';
+  renderTable(R);
+}
+document.querySelectorAll(".chips").forEach(g=>g.addEventListener("click",e=>{
+  const c=e.target.closest(".chip"); if(!c) return;
+  const k=g.dataset.key; S[k]=c.dataset.v;
+  if(k==="freq") S.n=PRE.freq[S.freq];
+  if(k==="amount"){S.dep=PRE.amount[S.amount].dep;S.size=PRE.amount[S.amount].size;}
+  render();
+}));
+el("s-n").oninput=e=>{S.n=e.target.value*12;render();};
+el("s-size").oninput=e=>{S.size=+e.target.value;render();};
+el("s-fx").oninput=e=>{S.foreign=e.target.value/100;render();};
+el("table").tHead.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.dir=S.sort===b.dataset.sort?-S.dir:1;S.sort=b.dataset.sort;render();});
+
+function check(name){
+  const q=name.trim().toLowerCase(), v=el("verdict");
+  if(!q){v.textContent="Type a name first.";return;}
+  const b=B.find(b=>b.name.toLowerCase()===q);
+  if(FLAGGED[q]) v.innerHTML=`<strong class="r-bad">DO NOT SEND MONEY.</strong><br>${esc(FLAGGED[q])}`;
+  else if(b&&b.tier===3) v.innerHTML=`<strong class="r-bad">WE WOULDN'T.</strong><br>${esc(b.name)} holds an offshore licence only. Nobody with teeth is watching it. Our withdrawal took ${hrs(b.wd)}.`;
+  else if(b) v.innerHTML=`<strong class="r-good">LEGIT.</strong><br>${esc(b.name)} is licensed by ${esc(b.reg)} (tier ${b.tier}). Our withdrawal came back in ${hrs(b.wd)}.`;
+  else v.innerHTML=`<strong>NOT IN THE DEMO LIST.</strong><br>The real version looks this up live on regulator registers. Until then: if you can't find the licence number yourself, that's your answer.`;
+}
+el("scam-form").addEventListener("submit",e=>{e.preventDefault();check(el("scam-name").value);});
+document.querySelectorAll("[data-try]").forEach(b=>b.onclick=()=>{el("scam-name").value=b.dataset.try;check(b.dataset.try);});
+
+bars(el("racebars"),[...B].sort((a,b)=>a.wd-b.wd).map(b=>({b})),r=>r.b.wd,hrs,(r,i)=>r.b.tier===3?"bad":i===0?"best":"");
+check("Zenda FX");
+render();
+</script>
