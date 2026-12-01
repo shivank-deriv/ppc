@@ -1,0 +1,113 @@
+{
+  "id": "avo-markets",
+  "name": "AVO Markets",
+  "listing_name": "AVO MARKETS Ltd",
+  "group_parent": null,
+  "domains": [],
+  "founded": null,
+  "parent_status": {
+    "value": null,
+    "detail": "",
+    "source": null
+  },
+  "entities": [],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "No retail brokerage offering by 'AVO MARKETS Ltd' could be identified; see notes."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "No retail brokerage offering by 'AVO MARKETS Ltd' could be identified; see notes."
+    },
+    "ZA": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "No retail brokerage offering by 'AVO MARKETS Ltd' could be identified; see notes."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "No retail brokerage offering by 'AVO MARKETS Ltd' could be identified; see notes."
+    },
+    "ID": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "No retail brokerage offering by 'AVO MARKETS Ltd' could be identified; see notes."
+    },
+    "MY": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "No retail brokerage offering by 'AVO MARKETS Ltd' could be identified; see notes."
+    },
+    "VN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "No retail brokerage offering by 'AVO MARKETS Ltd' could be identified; see notes."
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "No retail brokerage offering by 'AVO MARKETS Ltd' could be identified; see notes."
+    },
+    "MX": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "No retail brokerage offering by 'AVO MARKETS Ltd' could be identified; see notes."
+    },
+    "CO": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "No retail brokerage offering by 'AVO MARKETS Ltd' could be identified; see notes."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": null,
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": null,
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": null,
+      "products": {
+        "fx_majors": null,
+        "indices": null,
+        "gold": null
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": null,
+      "digital_onboarding": null,
+      "support_languages": null
+    },
+    "by_entity": {},
+    "by_country": {},
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": null
+    }
+  },
+  "signals": [],
+  "notes": "NOT ESTABLISHED AS A RETAIL BROKER. Searches for 'AVO MARKETS Ltd' (listed as based in Limassol, Cyprus) found no CySEC-authorised investment firm of that name, no regulator register entry, no official website and no trade-press coverage, so no legal entity could be confirmed and none is recorded. It may be a non-licensed Cyprus company (service, technology, marketing or B2B firm) or a brand too small to surface; the Cyprus Registrar of Companies and the CySEC register could not be opened from this environment. All 'serves' entries are null. Similar-sounding names found, none of which could be tied to the listed company and none of which is recorded: (1) 'avo-market.com', an anonymous CFD site claiming to be 'globally regulated' without naming a regulator; (2) a WikiFX profile for a broker called 'AVO' described as unregulated with an unverified New Zealand FSPR registration; (3) 'Avo Investing Ltd' (avo.trading / avoinvesting.online, London address), subject of a Swedish Finansinspektionen investor warning in May 2025 (https://www.iosco.org/i-scan/?id=37724). Do not attribute those to AVO MARKETS Ltd without proof. A reviewer should check the CySEC register and the Cyprus company registry by exact name before publishing any verdict. Web search budget ran out before further checks could be made. SECOND PASS (offer data): no web searches were available in this pass (shared search budget exhausted), so no broker-domain source was seen; offer fields from prior knowledge rather than a source: none (no offer data recorded). All other offer fields remain null because they did not meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

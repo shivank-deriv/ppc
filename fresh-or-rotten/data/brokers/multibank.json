@@ -1,0 +1,246 @@
+{
+  "id": "multibank",
+  "name": "MultiBank Group",
+  "listing_name": "MultiBank Group",
+  "group_parent": "MultiBank Group",
+  "domains": [
+    "multibankfx.com",
+    "multibankgroup.com"
+  ],
+  "founded": 2005,
+  "parent_status": {
+    "value": null,
+    "detail": "Privately held.",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "multibank-ky",
+      "legal_name": "MEX Atlantic Corporation",
+      "regulator": "CIMA",
+      "licence_no": "1811316",
+      "register_url": "https://www.cima.ky/search-entities-cima",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "multibank-vg",
+      "legal_name": "MultiBank FX International Corporation",
+      "regulator": "FSC_BVI",
+      "licence_no": "SIBA/L/14/1068",
+      "register_url": "https://www.bvifsc.vg/regulated-entities",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "multibank-vu",
+      "legal_name": "MEX Pacific (V) Ltd",
+      "regulator": "VFSC",
+      "licence_no": "700443",
+      "register_url": "https://www.vfsc.vu/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "multibank-ky",
+      "confidence": "low",
+      "evidence": "https://multibankfx.com/en",
+      "note": "MultiBank's own brochures list several offshore entities (MEX Atlantic Corporation - CIMA, MultiBank FX International Corporation - BVI FSC, MEX Pacific (V) Ltd - VFSC); a third-party review says global accounts sit with MEX Atlantic. Entity for this country and acceptance of its residents not verified."
+    },
+    "KE": {
+      "entity": "multibank-ky",
+      "confidence": "low",
+      "evidence": "https://multibankfx.com/en",
+      "note": "MultiBank's own brochures list several offshore entities (MEX Atlantic Corporation - CIMA, MultiBank FX International Corporation - BVI FSC, MEX Pacific (V) Ltd - VFSC); a third-party review says global accounts sit with MEX Atlantic. Entity for this country and acceptance of its residents not verified."
+    },
+    "ZA": {
+      "entity": "multibank-ky",
+      "confidence": "low",
+      "evidence": "https://multibankfx.com/en",
+      "note": "MultiBank's own brochures list several offshore entities (MEX Atlantic Corporation - CIMA, MultiBank FX International Corporation - BVI FSC, MEX Pacific (V) Ltd - VFSC); a third-party review says global accounts sit with MEX Atlantic. Entity for this country and acceptance of its residents not verified."
+    },
+    "IN": {
+      "entity": "multibank-ky",
+      "confidence": "low",
+      "evidence": "https://multibankfx.com/en",
+      "note": "MultiBank's own brochures list several offshore entities (MEX Atlantic Corporation - CIMA, MultiBank FX International Corporation - BVI FSC, MEX Pacific (V) Ltd - VFSC); a third-party review says global accounts sit with MEX Atlantic. Entity for this country and acceptance of its residents not verified. Not authorised in India."
+    },
+    "ID": {
+      "entity": "multibank-ky",
+      "confidence": "low",
+      "evidence": "https://multibankfx.com/en",
+      "note": "MultiBank's own brochures list several offshore entities (MEX Atlantic Corporation - CIMA, MultiBank FX International Corporation - BVI FSC, MEX Pacific (V) Ltd - VFSC); a third-party review says global accounts sit with MEX Atlantic. Entity for this country and acceptance of its residents not verified."
+    },
+    "MY": {
+      "entity": "multibank-ky",
+      "confidence": "low",
+      "evidence": "https://multibankfx.com/en",
+      "note": "MultiBank's own brochures list several offshore entities (MEX Atlantic Corporation - CIMA, MultiBank FX International Corporation - BVI FSC, MEX Pacific (V) Ltd - VFSC); a third-party review says global accounts sit with MEX Atlantic. Entity for this country and acceptance of its residents not verified."
+    },
+    "VN": {
+      "entity": "multibank-ky",
+      "confidence": "low",
+      "evidence": "https://multibankfx.com/en",
+      "note": "MultiBank's own brochures list several offshore entities (MEX Atlantic Corporation - CIMA, MultiBank FX International Corporation - BVI FSC, MEX Pacific (V) Ltd - VFSC); a third-party review says global accounts sit with MEX Atlantic. Entity for this country and acceptance of its residents not verified."
+    },
+    "BR": {
+      "entity": "multibank-ky",
+      "confidence": "low",
+      "evidence": "https://multibankfx.com/en",
+      "note": "MultiBank's own brochures list several offshore entities (MEX Atlantic Corporation - CIMA, MultiBank FX International Corporation - BVI FSC, MEX Pacific (V) Ltd - VFSC); a third-party review says global accounts sit with MEX Atlantic. Entity for this country and acceptance of its residents not verified."
+    },
+    "MX": {
+      "entity": "multibank-ky",
+      "confidence": "low",
+      "evidence": "https://multibankfx.com/en",
+      "note": "MultiBank's own brochures list several offshore entities (MEX Atlantic Corporation - CIMA, MultiBank FX International Corporation - BVI FSC, MEX Pacific (V) Ltd - VFSC); a third-party review says global accounts sit with MEX Atlantic. Entity for this country and acceptance of its residents not verified."
+    },
+    "CO": {
+      "entity": "multibank-ky",
+      "confidence": "low",
+      "evidence": "https://multibankfx.com/en",
+      "note": "MultiBank's own brochures list several offshore entities (MEX Atlantic Corporation - CIMA, MultiBank FX International Corporation - BVI FSC, MEX Pacific (V) Ltd - VFSC); a third-party review says global accounts sit with MEX Atlantic. Entity for this country and acceptance of its residents not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 50,
+      "eurusd_allin_pips": 1.5,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": 24,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": true,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "ar",
+        "es",
+        "zh",
+        "vi",
+        "id",
+        "ms",
+        "pt"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://multibankfx.com/en",
+      "payments": "https://multibankfx.com/en",
+      "accounts": "https://multibankfx.com/en"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "UAE Securities and Commodities Authority (now Capital Market Authority)",
+      "country": "AE",
+      "date": "2025-06-30",
+      "target": "MEX Atlantic Corporation",
+      "summary": "The UAE regulator warned against dealing with MEX Atlantic Corporation as it is not licensed to conduct any SCA-regulated activity (published via IOSCO I-SCAN on 22 Aug 2025).",
+      "url": "https://www.iosco.org/i-scan/?id=40292"
+    }
+  ],
+  "notes": "Licence numbers (CIMA 1811316, BVI SIBA/L/14/1068, VFSC 700443) are as printed in MultiBank's own brochures on cdn.multibankfx.com (via search results); none was checked on the regulator's register, and one MultiBank token page prints the CIMA number as 181136. Other group entities: MEX Australia Pty Ltd (ASIC), MEX Europe Ltd (CySEC 430/23), MEX Asset Management GmbH (BaFin), MEX Global Financial Services LLC (UAE SCA), MEX Global Markets Pte Ltd (MAS), plus Austrian FMA and others. Standard account USD 50 / spreads from 1.5 pips, no commission, is consistent across third-party reviews (1.5 is 'from', so the typical cost may be higher). Recalled but NOT verified, so left null: an inactivity fee (reported as about USD 60/month after roughly 3 months), (deposit bonus lock-in now set true from prior knowledge, see below). Withdrawal 24h is the firm's stated processing claim from memory. Leads not recorded: a FastBull page says the UK FCA flagged MultiBank Group for offering services without authorisation (not verified on fca.org.uk); DFSA notice (2022) that MEX Australia Pty Ltd voluntarily withdrew its DFSA licence. Local-regulator alert lists for the 10 countries were not exhaustively checked (web-search budget ran out). SECOND PASS (offer data): no web searches were possible (shared search budget exhausted), so nothing was added from a source in this pass; swap_free, withdrawal_processing_hours, platforms and deposit_bonus_lockin (true: long-running percentage deposit bonus whose release is tied to traded lots) are from prior knowledge; min deposit 50 and 1.5 pips are from third-party reviews seen in search results. Fields left null are ones where recollection was not firm enough to meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

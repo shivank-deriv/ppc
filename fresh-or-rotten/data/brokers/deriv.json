@@ -1,0 +1,292 @@
+{
+  "id": "deriv",
+  "name": "Deriv",
+  "listing_name": "Deriv",
+  "group_parent": "Deriv Group",
+  "domains": [
+    "deriv.com"
+  ],
+  "founded": 1999,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "deriv-bvi",
+      "legal_name": "Deriv (BVI) Ltd",
+      "regulator": "FSC_BVI",
+      "licence_no": "SIBA/L/18/1114",
+      "register_url": "https://www.bvifsc.vg/regulated-entities",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "deriv-v",
+      "legal_name": "Deriv (V) Ltd",
+      "regulator": "VFSC",
+      "licence_no": null,
+      "register_url": "https://www.vfsc.vu/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "deriv-svg",
+      "legal_name": "Deriv (SVG) LLC",
+      "regulator": "NONE",
+      "licence_no": null,
+      "register_url": null,
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "deriv-fx",
+      "legal_name": "Deriv (FX) Ltd",
+      "regulator": "LFSA",
+      "licence_no": "MB/18/0024",
+      "register_url": "https://www.labuanfsa.gov.my/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "deriv-mu",
+      "legal_name": "Deriv (Mauritius) Ltd",
+      "regulator": "FSC_MU",
+      "licence_no": null,
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "deriv-eu",
+      "legal_name": "Deriv Investments (Europe) Limited",
+      "regulator": "EU_OTHER",
+      "licence_no": "IS/70156",
+      "register_url": "https://www.mfsa.mt/financial-services-register/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Malta Investor Compensation Scheme",
+        "source": null
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "deriv-bvi",
+      "confidence": "low",
+      "evidence": "https://community.deriv.com/t/mt5-migration-from-svg-to-bvi-and-vanuatu/70899",
+      "note": "Deriv lets the client's MT5 account sit under one of several group entities. Per Deriv's own community notice, MT5 accounts were migrated from Deriv (SVG) LLC to the BVI and Vanuatu entities; routed here to Deriv (BVI) Ltd as the Standard-account entity, but the exact entity for this country was not verified (could be Deriv (V) Ltd). Options/multipliers accounts remain under Deriv (SVG) LLC, which holds no brokerage licence."
+    },
+    "KE": {
+      "entity": "deriv-bvi",
+      "confidence": "low",
+      "evidence": "https://community.deriv.com/t/mt5-migration-from-svg-to-bvi-and-vanuatu/70899",
+      "note": "Deriv lets the client's MT5 account sit under one of several group entities. Per Deriv's own community notice, MT5 accounts were migrated from Deriv (SVG) LLC to the BVI and Vanuatu entities; routed here to Deriv (BVI) Ltd as the Standard-account entity, but the exact entity for this country was not verified (could be Deriv (V) Ltd). Options/multipliers accounts remain under Deriv (SVG) LLC, which holds no brokerage licence."
+    },
+    "ZA": {
+      "entity": "deriv-bvi",
+      "confidence": "low",
+      "evidence": "https://community.deriv.com/t/mt5-migration-from-svg-to-bvi-and-vanuatu/70899",
+      "note": "Deriv lets the client's MT5 account sit under one of several group entities. Per Deriv's own community notice, MT5 accounts were migrated from Deriv (SVG) LLC to the BVI and Vanuatu entities; routed here to Deriv (BVI) Ltd as the Standard-account entity, but the exact entity for this country was not verified (could be Deriv (V) Ltd). Options/multipliers accounts remain under Deriv (SVG) LLC, which holds no brokerage licence. No FSCA licence for the group was found."
+    },
+    "IN": {
+      "entity": "deriv-bvi",
+      "confidence": "low",
+      "evidence": "https://community.deriv.com/t/mt5-migration-from-svg-to-bvi-and-vanuatu/70899",
+      "note": "Deriv lets the client's MT5 account sit under one of several group entities. Per Deriv's own community notice, MT5 accounts were migrated from Deriv (SVG) LLC to the BVI and Vanuatu entities; routed here to Deriv (BVI) Ltd as the Standard-account entity, but the exact entity for this country was not verified (could be Deriv (V) Ltd). Options/multipliers accounts remain under Deriv (SVG) LLC, which holds no brokerage licence."
+    },
+    "ID": {
+      "entity": "deriv-bvi",
+      "confidence": "low",
+      "evidence": "https://community.deriv.com/t/mt5-migration-from-svg-to-bvi-and-vanuatu/70899",
+      "note": "Deriv lets the client's MT5 account sit under one of several group entities. Per Deriv's own community notice, MT5 accounts were migrated from Deriv (SVG) LLC to the BVI and Vanuatu entities; routed here to Deriv (BVI) Ltd as the Standard-account entity, but the exact entity for this country was not verified (could be Deriv (V) Ltd). Options/multipliers accounts remain under Deriv (SVG) LLC, which holds no brokerage licence."
+    },
+    "MY": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://deriv.com/terms-and-conditions/general-terms-of-use",
+      "note": "Deriv's terms have long excluded residents of Malaysia (the group has large offices there). From prior knowledge; the current restricted-country list was not re-read."
+    },
+    "VN": {
+      "entity": "deriv-bvi",
+      "confidence": "low",
+      "evidence": "https://community.deriv.com/t/mt5-migration-from-svg-to-bvi-and-vanuatu/70899",
+      "note": "Deriv lets the client's MT5 account sit under one of several group entities. Per Deriv's own community notice, MT5 accounts were migrated from Deriv (SVG) LLC to the BVI and Vanuatu entities; routed here to Deriv (BVI) Ltd as the Standard-account entity, but the exact entity for this country was not verified (could be Deriv (V) Ltd). Options/multipliers accounts remain under Deriv (SVG) LLC, which holds no brokerage licence."
+    },
+    "BR": {
+      "entity": "deriv-bvi",
+      "confidence": "low",
+      "evidence": "https://community.deriv.com/t/mt5-migration-from-svg-to-bvi-and-vanuatu/70899",
+      "note": "Deriv lets the client's MT5 account sit under one of several group entities. Per Deriv's own community notice, MT5 accounts were migrated from Deriv (SVG) LLC to the BVI and Vanuatu entities; routed here to Deriv (BVI) Ltd as the Standard-account entity, but the exact entity for this country was not verified (could be Deriv (V) Ltd). Options/multipliers accounts remain under Deriv (SVG) LLC, which holds no brokerage licence."
+    },
+    "MX": {
+      "entity": "deriv-bvi",
+      "confidence": "low",
+      "evidence": "https://community.deriv.com/t/mt5-migration-from-svg-to-bvi-and-vanuatu/70899",
+      "note": "Deriv lets the client's MT5 account sit under one of several group entities. Per Deriv's own community notice, MT5 accounts were migrated from Deriv (SVG) LLC to the BVI and Vanuatu entities; routed here to Deriv (BVI) Ltd as the Standard-account entity, but the exact entity for this country was not verified (could be Deriv (V) Ltd). Options/multipliers accounts remain under Deriv (SVG) LLC, which holds no brokerage licence."
+    },
+    "CO": {
+      "entity": "deriv-bvi",
+      "confidence": "low",
+      "evidence": "https://community.deriv.com/t/mt5-migration-from-svg-to-bvi-and-vanuatu/70899",
+      "note": "Deriv lets the client's MT5 account sit under one of several group entities. Per Deriv's own community notice, MT5 accounts were migrated from Deriv (SVG) LLC to the BVI and Vanuatu entities; routed here to Deriv (BVI) Ltd as the Standard-account entity, but the exact entity for this country was not verified (could be Deriv (V) Ltd). Options/multipliers accounts remain under Deriv (SVG) LLC, which holds no brokerage licence."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard (Deriv MT5)",
+      "min_deposit_usd": 5,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": 24,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT5",
+        "cTrader",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "fr",
+        "id",
+        "vi",
+        "th",
+        "ru",
+        "ar",
+        "sw",
+        "bn",
+        "zh",
+        "de",
+        "it",
+        "pl",
+        "tr"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": "https://deriv.com/terms-and-conditions/general-terms-of-use"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "National Securities and Stock Market Commission (Ukraine)",
+      "country": "UA",
+      "date": "2024-03-21",
+      "target": "DERIV",
+      "summary": "Ukraine's NSSMC listed DERIV as an unregistered/unlicensed entity offering financial services to Ukrainian consumers.",
+      "url": "https://www.iosco.org/i-scan/?id=29791"
+    }
+  ],
+  "notes": "Formerly Binary.com / BetOnMarkets (founded 1999; Deriv brand from 2020). Multi-entity structure: the client's wallet/options account is with Deriv (SVG) LLC (no brokerage licence), while MT5 CFD accounts sit under a licensed entity chosen at account creation (BVI, Vanuatu, Labuan, Mauritius). Routing of each country to Deriv (BVI) Ltd is LOW confidence. BVI licence number SIBA/L/18/1114 is from prior knowledge of Deriv's regulatory page; one aggregator prints 'SIBA/L/18/114' - verify on the BVI FSC register. Vanuatu and Mauritius licence numbers not established. Other group entities not recorded: a UAE SCA-licensed entity (onboards UAE clients), Deriv Investments (Cayman) Limited. Leads not recorded as signals: Chile CMF alert on DERIV dated 2023-04-22 (https://www.iosco.org/i-scan/?id=38507; outside 36 months, not one of the 10 countries); several regulator warnings concern clones (deriv-trades.ltd, derivtradinglive.net), not Deriv. No entry for Deriv was found on the SC Malaysia alert list, CVM, Bappebti or RBI lists in the searches run, but those searches were snippet-level and not exhaustive. Offer: USD 5 minimum is method-dependent; dormant-account fee applies only after 12 months of inactivity; typical EURUSD cost on the Standard account not established (null). Android package com.deriv.app is the Deriv GO app (options/multipliers) and was not used as the main CFD app id. Local payment methods (Deriv P2P, payment agents, mobile money) were not verified per country. Web search budget ran out before all checks were finished. SECOND PASS (offer data): no web searches were available in this pass (shared search budget exhausted), so no broker-domain source was seen; offer fields from prior knowledge rather than a source: min_deposit_usd, swap_free, withdrawal_fee, deposit_fee, inactivity_fee_first_12m, withdrawal_processing_hours, platforms, demo_free, products, execution_policy_published, deposit_bonus_lockin, live_chat, digital_onboarding, by_country local_currency_account (fiat accounts are USD/EUR/GBP/AUD only); support_languages partly from deriv.com URLs seen in search. All other offer fields remain null because they did not meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

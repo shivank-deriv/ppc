@@ -1,0 +1,200 @@
+{
+  "id": "plus500",
+  "name": "Plus500",
+  "listing_name": "Plus500",
+  "group_parent": "Plus500 Ltd",
+  "domains": [
+    "plus500.com"
+  ],
+  "founded": 2008,
+  "parent_status": {
+    "value": "listed",
+    "detail": "LSE: PLUS (FTSE 250)",
+    "source": "https://www.plus500.com/"
+  },
+  "entities": [
+    {
+      "id": "plus500-sc",
+      "legal_name": "Plus500SEY Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD039",
+      "register_url": "https://fsaseychelles.sc/search-business/plus500sey-ltd",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "plus500-za",
+      "legal_name": "Plus500AU Pty Ltd",
+      "regulator": "FSCA",
+      "licence_no": "47546",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "A third-party list says Plus500 does not accept residents of this country; Plus500 publishes no official list, so this is unconfirmed."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "A third-party list says Plus500 does not accept residents of this country; Plus500 publishes no official list, so this is unconfirmed."
+    },
+    "ZA": {
+      "entity": "plus500-za",
+      "confidence": "high",
+      "evidence": "https://www.plus500.com/en-za/help/offices",
+      "note": "Plus500AU Pty Ltd is the authorised FSP (No. 47546) for South Africa per Plus500's site and FSCA statements; SA retail clients contract with Plus500AU Pty Ltd (also ASIC AFSL 417727)."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "A third-party list says Plus500 does not accept residents of this country; Plus500 publishes no official list, so this is unconfirmed. Plus500 acquired Indian futures broker Mehta Equities in 2025 (recollection), which is a separate onshore business."
+    },
+    "ID": {
+      "entity": "plus500-sc",
+      "confidence": "low",
+      "evidence": "https://www.plus500.com/en-za/help/offices",
+      "note": "Plus500SEY Ltd (Seychelles) serves international clients outside the EEA/UK/Australia/Singapore/Israel etc.; acceptance of residents of this country was not verified."
+    },
+    "MY": {
+      "entity": "plus500-sc",
+      "confidence": "low",
+      "evidence": "https://www.plus500.com/en-za/help/offices",
+      "note": "Plus500SEY Ltd (Seychelles) serves international clients outside the EEA/UK/Australia/Singapore/Israel etc.; acceptance of residents of this country was not verified. SC Malaysia listed 'Plus500 / Plus500 Trading' for unlicensed dealing in derivatives (June 2025)."
+    },
+    "VN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "A third-party list says Plus500 does not accept residents of this country; Plus500 publishes no official list, so this is unconfirmed."
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "A third-party list says Plus500 does not accept residents of this country; Plus500 publishes no official list, so this is unconfirmed."
+    },
+    "MX": {
+      "entity": "plus500-sc",
+      "confidence": "low",
+      "evidence": "https://www.plus500.com/en-za/help/offices",
+      "note": "Plus500SEY Ltd (Seychelles) serves international clients outside the EEA/UK/Australia/Singapore/Israel etc.; acceptance of residents of this country was not verified."
+    },
+    "CO": {
+      "entity": "plus500-sc",
+      "confidence": "low",
+      "evidence": "https://www.plus500.com/en-za/help/offices",
+      "note": "Plus500SEY Ltd (Seychelles) serves international clients outside the EEA/UK/Australia/Singapore/Israel etc.; acceptance of residents of this country was not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard (single retail CFD account)",
+      "min_deposit_usd": 100,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": true,
+      "withdrawal_processing_hours": 72,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": "com.Plus500",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "ar",
+        "zh",
+        "ms",
+        "id",
+        "fr",
+        "de",
+        "it"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.plus500.com/",
+      "payments": "https://www.plus500.com/",
+      "accounts": "https://www.plus500.com/"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Securities Commission Malaysia",
+      "country": "MY",
+      "date": "2025-06-09",
+      "target": "Plus500 / Plus500 Trading",
+      "summary": "SC Malaysia alert (published via IOSCO I-SCAN) naming 'Plus500 / Plus500 Trading' for unlicensed dealing in derivatives in Malaysia.",
+      "url": "https://www.iosco.org/i-scan/?id=38373"
+    }
+  ],
+  "notes": "CFD-only provider (plus share dealing/futures in some entities). SD039 confirmed on the FSA Seychelles site; FSP 47546 belongs to Plus500AU Pty Ltd per FSCA statements and Plus500's own text (a separate 'Plus500SA Pty Ltd' subsidiary was announced years ago but the FSP on the site is Plus500AU's). Other entities: Plus500UK Ltd (FCA 509909), Plus500CY Ltd (CySEC 250/14), Plus500AU (ASIC 417727), Plus500SG (MAS), Plus500AE (DFSA), a UAE SCA entity, Plus500 Futures (US/Canada). Offer figures from prior knowledge, not re-verified this session: USD 100 minimum deposit, no deposit/withdrawal fees, inactivity fee of up to USD 10/month after 3 months without login (hence inactivity_fee_first_12m true), withdrawals usually processed in 1-3 business days, negative balance protection group-wide. EURUSD typical spread (dynamic; recalled between about 0.8 and 1.5 pips depending on entity/date), swap-free availability, minimum withdrawal and whether Plus500SEY's first-deposit bonus is volume-locked were not established and are null. The SC Malaysia entry was not inspected directly; the May 2025 SC list also has a clone entry 'plus500invest.pro'. Not a regulator sanction: in Dec 2025 the Federal Court of Australia refused to stay a class action against Plus500AU in favour of arbitration. Country acceptance for NG/KE/IN/VN/BR rests on one third-party page; no data for ID/CO/MX. Web-search budget ran out. SECOND PASS (offer data): no web searches were possible (shared search budget exhausted), so nothing was added from a source in this pass; all filled offer.default values are from prior knowledge. Fields left null are ones where recollection was not firm enough to meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

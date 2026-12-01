@@ -1,0 +1,224 @@
+{
+  "id": "tradequo",
+  "name": "TradeQuo",
+  "listing_name": "TradeQuo Global",
+  "group_parent": "TradeQuo",
+  "domains": [
+    "tradequo.com"
+  ],
+  "founded": null,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "tradequo-sc",
+      "legal_name": "Trade Quo Global Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD140",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "tradequo-sv",
+      "legal_name": "Quo Markets LLC",
+      "regulator": "NONE",
+      "licence_no": null,
+      "register_url": null,
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "low"
+    },
+    {
+      "id": "tradequo-dm",
+      "legal_name": "Tradequomarkets Ltd",
+      "regulator": "OFFSHORE_OTHER",
+      "licence_no": "2023/C0010-0001",
+      "register_url": null,
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "low"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "tradequo-sc",
+      "confidence": "low",
+      "evidence": "https://www.tradequo.com/fsu/legal-documents/",
+      "note": "Assumed: Trade Quo Global Ltd (Seychelles FSA, SD140) per tradequo.com. Forum reports say the client agreement also names Quo Markets LLC (St Vincent and the Grenadines, unlicensed) and that support described the Seychelles licence as covering only some countries; the contracting entity for this country, and whether the country is accepted, was not verified."
+    },
+    "KE": {
+      "entity": "tradequo-sc",
+      "confidence": "low",
+      "evidence": "https://www.tradequo.com/fsu/legal-documents/",
+      "note": "Assumed: Trade Quo Global Ltd (Seychelles FSA, SD140) per tradequo.com. Forum reports say the client agreement also names Quo Markets LLC (St Vincent and the Grenadines, unlicensed) and that support described the Seychelles licence as covering only some countries; the contracting entity for this country, and whether the country is accepted, was not verified."
+    },
+    "ZA": {
+      "entity": "tradequo-sc",
+      "confidence": "low",
+      "evidence": "https://www.tradequo.com/fsu/legal-documents/",
+      "note": "Assumed: Trade Quo Global Ltd (Seychelles FSA, SD140) per tradequo.com. Forum reports say the client agreement also names Quo Markets LLC (St Vincent and the Grenadines, unlicensed) and that support described the Seychelles licence as covering only some countries; the contracting entity for this country, and whether the country is accepted, was not verified. TradeQuo marketing also cites a South African FSP 54827 held by a related entity whose legal name was not established."
+    },
+    "IN": {
+      "entity": "tradequo-sc",
+      "confidence": "low",
+      "evidence": "https://www.tradequo.com/fsu/legal-documents/",
+      "note": "Assumed: Trade Quo Global Ltd (Seychelles FSA, SD140) per tradequo.com. Forum reports say the client agreement also names Quo Markets LLC (St Vincent and the Grenadines, unlicensed) and that support described the Seychelles licence as covering only some countries; the contracting entity for this country, and whether the country is accepted, was not verified."
+    },
+    "ID": {
+      "entity": "tradequo-sc",
+      "confidence": "low",
+      "evidence": "https://www.tradequo.com/fsu/legal-documents/",
+      "note": "Assumed: Trade Quo Global Ltd (Seychelles FSA, SD140) per tradequo.com. Forum reports say the client agreement also names Quo Markets LLC (St Vincent and the Grenadines, unlicensed) and that support described the Seychelles licence as covering only some countries; the contracting entity for this country, and whether the country is accepted, was not verified."
+    },
+    "MY": {
+      "entity": "tradequo-sc",
+      "confidence": "low",
+      "evidence": "https://www.tradequo.com/fsu/legal-documents/",
+      "note": "Assumed: Trade Quo Global Ltd (Seychelles FSA, SD140) per tradequo.com. Forum reports say the client agreement also names Quo Markets LLC (St Vincent and the Grenadines, unlicensed) and that support described the Seychelles licence as covering only some countries; the contracting entity for this country, and whether the country is accepted, was not verified."
+    },
+    "VN": {
+      "entity": "tradequo-sc",
+      "confidence": "low",
+      "evidence": "https://www.tradequo.com/fsu/legal-documents/",
+      "note": "Assumed: Trade Quo Global Ltd (Seychelles FSA, SD140) per tradequo.com. Forum reports say the client agreement also names Quo Markets LLC (St Vincent and the Grenadines, unlicensed) and that support described the Seychelles licence as covering only some countries; the contracting entity for this country, and whether the country is accepted, was not verified."
+    },
+    "BR": {
+      "entity": "tradequo-sc",
+      "confidence": "low",
+      "evidence": "https://www.tradequo.com/fsu/legal-documents/",
+      "note": "Assumed: Trade Quo Global Ltd (Seychelles FSA, SD140) per tradequo.com. Forum reports say the client agreement also names Quo Markets LLC (St Vincent and the Grenadines, unlicensed) and that support described the Seychelles licence as covering only some countries; the contracting entity for this country, and whether the country is accepted, was not verified."
+    },
+    "MX": {
+      "entity": "tradequo-sc",
+      "confidence": "low",
+      "evidence": "https://www.tradequo.com/fsu/legal-documents/",
+      "note": "Assumed: Trade Quo Global Ltd (Seychelles FSA, SD140) per tradequo.com. Forum reports say the client agreement also names Quo Markets LLC (St Vincent and the Grenadines, unlicensed) and that support described the Seychelles licence as covering only some countries; the contracting entity for this country, and whether the country is accepted, was not verified."
+    },
+    "CO": {
+      "entity": "tradequo-sc",
+      "confidence": "low",
+      "evidence": "https://www.tradequo.com/fsu/legal-documents/",
+      "note": "Assumed: Trade Quo Global Ltd (Seychelles FSA, SD140) per tradequo.com. Forum reports say the client agreement also names Quo Markets LLC (St Vincent and the Grenadines, unlicensed) and that support described the Seychelles licence as covering only some countries; the contracting entity for this country, and whether the country is accepted, was not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT5"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": null,
+      "products": {
+        "fx_majors": null,
+        "indices": null,
+        "gold": null
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": null,
+      "digital_onboarding": null,
+      "support_languages": []
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": "https://new.tradequo.com/features/accounts/"
+    }
+  },
+  "signals": [],
+  "notes": "Weakly documented broker; most facts could not be confirmed from regulator registers. SD140 and company registration 8430709-1 are stated on tradequo.com and by an LEI record for Trade Quo Global Ltd; a search of the Seychelles FSA capital-markets page did not surface the name (inconclusive). Quo Markets LLC (formerly DVenture Markets) is an SVG registration (reported as 3171 LLC 2023/2024) with no brokerage licence. Tradequomarkets Ltd licence 2023/C0010-0001 appears in a tradequo.com legal PDF and looks like a Dominica/offshore licence - jurisdiction not confirmed. The site also cites a UAE SCA/CMA Category 5 entity (Tradequomarkets Financial Services L.L.C; licence number shown inconsistently) and a South African FSP 54827. Offer: third-party reviews say minimum deposit USD 1, Standard spread from 0.4 pips, no broker withdrawal fees, MT5 (some say MT4 too) and disagree on swap-free; none was confirmed on the broker's own pages, so left null. No regulator warnings found in search results (not proof of absence). Founding year not established. Pass 2 (offer fill, no web searches available: budget exhausted): offer fields from prior knowledge rather than a source seen in this pass: platforms only; everything else is null because nothing could be confirmed.",
+  "observed": "2026-12-01"
+}

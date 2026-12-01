@@ -1,0 +1,287 @@
+{
+  "id": "avatrade",
+  "name": "AvaTrade",
+  "listing_name": "AvaTrade",
+  "group_parent": "AvaTrade Group (Ava Trade Ltd)",
+  "domains": [
+    "avatrade.com",
+    "avatrade.co.za"
+  ],
+  "founded": 2006,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "avatrade-bvi",
+      "legal_name": "Ava Trade Markets Ltd",
+      "regulator": "FSC_BVI",
+      "licence_no": "SIBA/L/13/1049",
+      "register_url": "https://www.bvifsc.vg/regulated-entities",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "avatrade-za",
+      "legal_name": "Ava Capital Markets Pty Ltd",
+      "regulator": "FSCA",
+      "licence_no": "45984",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "avatrade-ie",
+      "legal_name": "AVA Trade EU Ltd",
+      "regulator": "CBI",
+      "licence_no": "C53877",
+      "register_url": "http://registers.centralbank.ie/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Irish Investor Compensation Company (ICCL), 90% up to EUR 20,000",
+        "source": "https://www.investorcompensation.ie/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "avatrade-au",
+      "legal_name": "Ava Capital Markets Australia Pty Ltd",
+      "regulator": "ASIC",
+      "licence_no": "406684",
+      "register_url": "https://connectonline.asic.gov.au/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme for CFD clients in Australia; AFCA dispute resolution only",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "avatrade-ae",
+      "legal_name": "Ava Trade Middle East Ltd",
+      "regulator": "ADGM_FSRA",
+      "licence_no": "190018",
+      "register_url": "https://www.adgm.com/public-registers/fsra/firms/financial-firms/ava-trade-middle-east-limited-190018",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "avatrade-bvi",
+      "confidence": "low",
+      "evidence": "https://www.avatrade.com/about-avatrade/compare-regulation",
+      "note": "Assumed: international clients outside the EU, Australia, South Africa, Japan and the Middle East are onboarded by Ava Trade Markets Ltd (BVI FSC, SIBA/L/13/1049). Not verified per country."
+    },
+    "KE": {
+      "entity": "avatrade-bvi",
+      "confidence": "low",
+      "evidence": "https://www.avatrade.com/about-avatrade/compare-regulation",
+      "note": "Assumed: international clients outside the EU, Australia, South Africa, Japan and the Middle East are onboarded by Ava Trade Markets Ltd (BVI FSC, SIBA/L/13/1049). Not verified per country."
+    },
+    "ZA": {
+      "entity": "avatrade-za",
+      "confidence": "high",
+      "evidence": "https://www.avatrade.co.za/about-avatrade/why-avatrade/regulation",
+      "note": "Ava Capital Markets Pty Ltd (FSCA FSP 45984) runs AvaTrade's South African operations via avatrade.co.za."
+    },
+    "IN": {
+      "entity": "avatrade-bvi",
+      "confidence": "low",
+      "evidence": "https://www.avatrade.com/about-avatrade/compare-regulation",
+      "note": "Assumed: international clients outside the EU, Australia, South Africa, Japan and the Middle East are onboarded by Ava Trade Markets Ltd (BVI FSC, SIBA/L/13/1049). Not verified per country. Ava Trade is on the RBI Alert List."
+    },
+    "ID": {
+      "entity": "avatrade-bvi",
+      "confidence": "low",
+      "evidence": "https://www.avatrade.com/about-avatrade/compare-regulation",
+      "note": "Assumed: international clients outside the EU, Australia, South Africa, Japan and the Middle East are onboarded by Ava Trade Markets Ltd (BVI FSC, SIBA/L/13/1049). Not verified per country."
+    },
+    "MY": {
+      "entity": "avatrade-bvi",
+      "confidence": "low",
+      "evidence": "https://www.avatrade.com/about-avatrade/compare-regulation",
+      "note": "Assumed: international clients outside the EU, Australia, South Africa, Japan and the Middle East are onboarded by Ava Trade Markets Ltd (BVI FSC, SIBA/L/13/1049). Not verified per country."
+    },
+    "VN": {
+      "entity": "avatrade-bvi",
+      "confidence": "low",
+      "evidence": "https://www.avatrade.com/about-avatrade/compare-regulation",
+      "note": "Assumed: international clients outside the EU, Australia, South Africa, Japan and the Middle East are onboarded by Ava Trade Markets Ltd (BVI FSC, SIBA/L/13/1049). Not verified per country."
+    },
+    "BR": {
+      "entity": "avatrade-bvi",
+      "confidence": "low",
+      "evidence": "https://www.avatrade.com/about-avatrade/compare-regulation",
+      "note": "Assumed: international clients outside the EU, Australia, South Africa, Japan and the Middle East are onboarded by Ava Trade Markets Ltd (BVI FSC, SIBA/L/13/1049). Not verified per country. CVM declared Ava Trade Ltd not authorised to solicit Brazil-resident clients (2020)."
+    },
+    "MX": {
+      "entity": "avatrade-bvi",
+      "confidence": "low",
+      "evidence": "https://www.avatrade.com/about-avatrade/compare-regulation",
+      "note": "Assumed: international clients outside the EU, Australia, South Africa, Japan and the Middle East are onboarded by Ava Trade Markets Ltd (BVI FSC, SIBA/L/13/1049). Not verified per country."
+    },
+    "CO": {
+      "entity": "avatrade-bvi",
+      "confidence": "high",
+      "evidence": "https://www.avatrade.com/about-avatrade/compare-regulation",
+      "note": "Ava Trade Markets Ltd is authorised by the Superintendencia Financiera de Colombia to promote its products in Colombia through a representative office (Res. 0261 of 2024). This is a promotion authorisation, not a local brokerage licence; the contract is with the BVI entity."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard (Retail)",
+      "min_deposit_usd": 100,
+      "eurusd_allin_pips": 0.9,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": true,
+      "withdrawal_processing_hours": 48,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": "com.avatrade.mobile",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "ar",
+        "zh",
+        "fr",
+        "id",
+        "ms",
+        "vi",
+        "th"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.avatrade.com/about-avatrade/compare-regulation",
+      "payments": null,
+      "accounts": "https://www.avatrade.com/about-avatrade/compare-regulation"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "CVM",
+      "country": "BR",
+      "date": "2020-05-06",
+      "target": "Ava Trade Ltd (avatrade.com, avatradeportuguese.com)",
+      "summary": "Ato Declaratorio CVM 17.837: Ava Trade Ltd is not authorised to solicit clients resident in Brazil; immediate suspension ordered (stop order).",
+      "url": "https://monitormercantil.com.br/cvm-alerta-sobre-atuacao-irregular-da-ava-trade/"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Reserve Bank of India",
+      "country": "IN",
+      "date": "2022-09-07",
+      "target": "Ava Trade",
+      "summary": "Named on the RBI Alert List of entities not authorised to deal in forex or operate electronic forex trading platforms in India. On the original list of 34 entities published 7 September 2022.",
+      "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+    }
+  ],
+  "notes": "Inactivity: AvaTrade charges an inactivity fee after 3 consecutive months of non-use (plus an annual administration fee after 12 months), hence inactivity_fee_first_12m true. eurusd_allin_pips is the advertised 0.9 pip fixed/typical retail spread. The BVI entity offers welcome/deposit bonuses whose release requires trading volume; whether a bonus is currently offered in the in-scope countries was not confirmed, so deposit_bonus_lockin is null (likely true where offered). Withdrawal processing (1-2 business days) and other offer details are from prior knowledge and were not re-confirmed (search budget ran out). CVM date 2020-05-06 is taken from the CVM news listing as reported. Colombia: SFC representative-office authorisation Res. 0261 of 2024 (https://www.financemagnates.com/forex/avatrade-expands-to-latin-america-with-colombian-regulatory-approval/). AvaTrade also reports offices in Nigeria and Mexico; no local licence was found for either. An FCA clone warning ('Ava Capital Markets clone') concerns impostors. Japanese entities not listed. iOS app id not confirmed. Pass 2 (offer fill, no web searches available: budget exhausted): offer fields from prior knowledge rather than a source seen in this pass: all filled offer.default fields (0.9 is AvaTrade's published typical EURUSD retail spread).",
+  "observed": "2026-12-01"
+}

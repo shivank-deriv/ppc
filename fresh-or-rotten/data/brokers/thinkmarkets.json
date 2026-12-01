@@ -1,0 +1,269 @@
+{
+  "id": "thinkmarkets",
+  "name": "ThinkMarkets",
+  "listing_name": "ThinkMarkets",
+  "group_parent": "TF Global Markets group (ThinkMarkets)",
+  "domains": [
+    "thinkmarkets.com"
+  ],
+  "founded": 2010,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held; no listed or bank parent",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "tm-sc",
+      "legal_name": "TF Global Markets Int Limited",
+      "regulator": "FSA_SC",
+      "licence_no": "SD060",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No compensation scheme under the Seychelles licence (third-party statement)",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "tm-za",
+      "legal_name": "TF Global Markets (South Africa) (Pty) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "49835",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No compensation scheme in South Africa",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "tm-uk",
+      "legal_name": "TF Global Markets (UK) Limited",
+      "regulator": "FCA",
+      "licence_no": "629628",
+      "register_url": "https://register.fca.org.uk/s/search?q=629628&type=Companies",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "tm-au",
+      "legal_name": "TF Global Markets (Aust) Pty Ltd",
+      "regulator": "ASIC",
+      "licence_no": "424700",
+      "register_url": "https://connectonline.asic.gov.au/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme in Australia",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "tm-cy",
+      "legal_name": "TF Global Markets (Europe) Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "215/13",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
+        "source": null
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "tm-sc",
+      "confidence": "low",
+      "evidence": "https://support.thinkmarkets.com/hc/en-gb/articles/11613109671569-ThinkMarkets-Licences-and-Regulations",
+      "note": "Clients from regions without a local ThinkMarkets entity are reported (third-party sources, consistent with ThinkMarkets' entity list) to contract with TF Global Markets Int Limited, Seychelles (FSA SD060). Acceptance of this specific country not confirmed from ThinkMarkets' own documents."
+    },
+    "KE": {
+      "entity": "tm-sc",
+      "confidence": "low",
+      "evidence": "https://support.thinkmarkets.com/hc/en-gb/articles/11613109671569-ThinkMarkets-Licences-and-Regulations",
+      "note": "Clients from regions without a local ThinkMarkets entity are reported (third-party sources, consistent with ThinkMarkets' entity list) to contract with TF Global Markets Int Limited, Seychelles (FSA SD060). Acceptance of this specific country not confirmed from ThinkMarkets' own documents. No Kenyan CMA licence found."
+    },
+    "ZA": {
+      "entity": "tm-za",
+      "confidence": "high",
+      "evidence": "https://www.thinkmarkets.com/getmedia/97347f32-e385-4ff9-a549-02429c78e906/ThinkMarkets_ZA_FAIS_Disclosure_Statement.pdf?ext=.pdf",
+      "note": "ThinkMarkets publishes South Africa-specific legal documents (FAIS disclosure, risk disclosure, complaints policy) naming TF Global Markets (South Africa) (Pty) Ltd, FSP 49835."
+    },
+    "IN": {
+      "entity": "tm-sc",
+      "confidence": "low",
+      "evidence": "https://support.thinkmarkets.com/hc/en-gb/articles/11613109671569-ThinkMarkets-Licences-and-Regulations",
+      "note": "Clients from regions without a local ThinkMarkets entity are reported (third-party sources, consistent with ThinkMarkets' entity list) to contract with TF Global Markets Int Limited, Seychelles (FSA SD060). Acceptance of this specific country not confirmed from ThinkMarkets' own documents. Lead: 'Think Markets' is believed to be on the RBI Alert List (not verified here)."
+    },
+    "ID": {
+      "entity": "tm-sc",
+      "confidence": "low",
+      "evidence": "https://support.thinkmarkets.com/hc/en-gb/articles/11613109671569-ThinkMarkets-Licences-and-Regulations",
+      "note": "Clients from regions without a local ThinkMarkets entity are reported (third-party sources, consistent with ThinkMarkets' entity list) to contract with TF Global Markets Int Limited, Seychelles (FSA SD060). Acceptance of this specific country not confirmed from ThinkMarkets' own documents. One aggregator lists Indonesia as not served."
+    },
+    "MY": {
+      "entity": "tm-sc",
+      "confidence": "low",
+      "evidence": "https://support.thinkmarkets.com/hc/en-gb/articles/11613109671569-ThinkMarkets-Licences-and-Regulations",
+      "note": "Clients from regions without a local ThinkMarkets entity are reported (third-party sources, consistent with ThinkMarkets' entity list) to contract with TF Global Markets Int Limited, Seychelles (FSA SD060). Acceptance of this specific country not confirmed from ThinkMarkets' own documents."
+    },
+    "VN": {
+      "entity": "tm-sc",
+      "confidence": "low",
+      "evidence": "https://support.thinkmarkets.com/hc/en-gb/articles/11613109671569-ThinkMarkets-Licences-and-Regulations",
+      "note": "Clients from regions without a local ThinkMarkets entity are reported (third-party sources, consistent with ThinkMarkets' entity list) to contract with TF Global Markets Int Limited, Seychelles (FSA SD060). Acceptance of this specific country not confirmed from ThinkMarkets' own documents."
+    },
+    "BR": {
+      "entity": "tm-sc",
+      "confidence": "low",
+      "evidence": "https://support.thinkmarkets.com/hc/en-gb/articles/11613109671569-ThinkMarkets-Licences-and-Regulations",
+      "note": "Clients from regions without a local ThinkMarkets entity are reported (third-party sources, consistent with ThinkMarkets' entity list) to contract with TF Global Markets Int Limited, Seychelles (FSA SD060). Acceptance of this specific country not confirmed from ThinkMarkets' own documents."
+    },
+    "MX": {
+      "entity": "tm-sc",
+      "confidence": "low",
+      "evidence": "https://support.thinkmarkets.com/hc/en-gb/articles/11613109671569-ThinkMarkets-Licences-and-Regulations",
+      "note": "Clients from regions without a local ThinkMarkets entity are reported (third-party sources, consistent with ThinkMarkets' entity list) to contract with TF Global Markets Int Limited, Seychelles (FSA SD060). Acceptance of this specific country not confirmed from ThinkMarkets' own documents."
+    },
+    "CO": {
+      "entity": "tm-sc",
+      "confidence": "low",
+      "evidence": "https://support.thinkmarkets.com/hc/en-gb/articles/11613109671569-ThinkMarkets-Licences-and-Regulations",
+      "note": "Clients from regions without a local ThinkMarkets entity are reported (third-party sources, consistent with ThinkMarkets' entity list) to contract with TF Global Markets Int Limited, Seychelles (FSA SD060). Acceptance of this specific country not confirmed from ThinkMarkets' own documents."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 50,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "TradingView",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": "com.riflexo.tradeinterceptormobile",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "vi",
+        "id",
+        "th",
+        "ar",
+        "zh",
+        "ja",
+        "de",
+        "it"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.thinkmarkets.com/en/help-centre/deposits-withdrawals-and-transfers/",
+      "payments": "https://www.thinkmarkets.com/en/help-centre/deposits-withdrawals-and-transfers/",
+      "accounts": "https://www.thinkmarkets.com/en/account-types/"
+    }
+  },
+  "signals": [],
+  "notes": "Standard account is spread-only (no commission). Minimum deposit left null because ThinkMarkets' own pages disagree (0, 50 and 250 USD on different pages; the support article says 50 USD). Typical EURUSD spread on Standard not established (marketing says 'from 0.4'). Swap-free accounts exist but carry an administration fee on positions held 5+ days. Android package is the ThinkTrader app (formerly Trade Interceptor). Leads not recorded as signals: (1) Bermuda Monetary Authority public warning of Sept 2021 after ThinkMarkets falsely claimed a BMA licence (bma.bm; older than 36 months, not one of the 10 countries); (2) 'Think Markets' believed added to the RBI Alert List in 2024, could not be confirmed on rbi.org.in in this session; (3) a Bank of Russia warning-list entry and a Japan FSA warning are mentioned by aggregators, unverified. Third parties also mention Mauritius FSC and CIMA authorisations in the group, unverified. No ASIC/FCA/CySEC fine since Dec 2023 found. Second pass (no web search was available; search budget exhausted): min_deposit_usd set to 50 because two ThinkMarkets-domain pages seen in pass one (support article 'Standard account' and the /en/account-types page) give 50 USD; note the /en/standard-account page said 250 and the AU page 0, so this may vary by entity. From prior knowledge: platforms, Android package, swap-free, demo, products, execution policy, live chat, onboarding, languages. Deposit fee false was seen on thinkmarkets.com. Still unknown: EURUSD typical spread, withdrawal fee/time/minimum, inactivity fee, bonus, all per-country payment data.",
+  "observed": "2026-12-01"
+}

@@ -1,0 +1,263 @@
+{
+  "id": "naga",
+  "name": "NAGA",
+  "listing_name": "NAGA",
+  "group_parent": "The NAGA Group AG",
+  "domains": [
+    "naga.com"
+  ],
+  "founded": 2015,
+  "parent_status": {
+    "value": "listed",
+    "detail": "Frankfurt Stock Exchange: N4G (The NAGA Group AG)",
+    "source": "https://naga.com/en/regulated-broker"
+  },
+  "entities": [
+    {
+      "id": "naga-sc",
+      "legal_name": "NAGA Capital Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD026",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "naga-za",
+      "legal_name": "JME Financial Services (Pty) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "37166",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No compensation scheme in South Africa",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "naga-cy",
+      "legal_name": "NAGA Markets Europe Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "204/13",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "naga-ae",
+      "legal_name": "Key Way Markets Ltd",
+      "regulator": "ADGM_FSRA",
+      "licence_no": "190005",
+      "register_url": "https://www.adgm.com/public-registers/fsra",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "naga-sc",
+      "confidence": "low",
+      "evidence": "https://naga.com/en/regulated-broker",
+      "note": "NAGA's regulated-broker page says NAGA Capital Ltd (Seychelles FSA SD026) serves clients globally outside the EU and UAE, subject to a restricted-countries list that was only partly visible (it names e.g. Canada, New Zealand, US, UK and some EU states). Acceptance of this specific country not confirmed."
+    },
+    "KE": {
+      "entity": "naga-sc",
+      "confidence": "low",
+      "evidence": "https://naga.com/en/regulated-broker",
+      "note": "NAGA's regulated-broker page says NAGA Capital Ltd (Seychelles FSA SD026) serves clients globally outside the EU and UAE, subject to a restricted-countries list that was only partly visible (it names e.g. Canada, New Zealand, US, UK and some EU states). Acceptance of this specific country not confirmed."
+    },
+    "ZA": {
+      "entity": "naga-za",
+      "confidence": "low",
+      "evidence": "https://naga.com/en/regulated-broker",
+      "note": "NAGA's regulated-broker page says JME Financial Services (Pty) Ltd (FSCA FSP 37166, inherited from the 2024 CAPEX.com merger) serves South African clients, and a naga.com/za site exists. Not confirmed from the client agreement whether trades are booked with JME or with NAGA Capital Ltd as principal."
+    },
+    "IN": {
+      "entity": "naga-sc",
+      "confidence": "low",
+      "evidence": "https://naga.com/en/regulated-broker",
+      "note": "NAGA's regulated-broker page says NAGA Capital Ltd (Seychelles FSA SD026) serves clients globally outside the EU and UAE, subject to a restricted-countries list that was only partly visible (it names e.g. Canada, New Zealand, US, UK and some EU states). Acceptance of this specific country not confirmed."
+    },
+    "ID": {
+      "entity": "naga-sc",
+      "confidence": "low",
+      "evidence": "https://naga.com/en/regulated-broker",
+      "note": "NAGA's regulated-broker page says NAGA Capital Ltd (Seychelles FSA SD026) serves clients globally outside the EU and UAE, subject to a restricted-countries list that was only partly visible (it names e.g. Canada, New Zealand, US, UK and some EU states). Acceptance of this specific country not confirmed."
+    },
+    "MY": {
+      "entity": "naga-sc",
+      "confidence": "low",
+      "evidence": "https://naga.com/en/regulated-broker",
+      "note": "NAGA's regulated-broker page says NAGA Capital Ltd (Seychelles FSA SD026) serves clients globally outside the EU and UAE, subject to a restricted-countries list that was only partly visible (it names e.g. Canada, New Zealand, US, UK and some EU states). Acceptance of this specific country not confirmed."
+    },
+    "VN": {
+      "entity": "naga-sc",
+      "confidence": "low",
+      "evidence": "https://naga.com/en/regulated-broker",
+      "note": "NAGA's regulated-broker page says NAGA Capital Ltd (Seychelles FSA SD026) serves clients globally outside the EU and UAE, subject to a restricted-countries list that was only partly visible (it names e.g. Canada, New Zealand, US, UK and some EU states). Acceptance of this specific country not confirmed."
+    },
+    "BR": {
+      "entity": "naga-sc",
+      "confidence": "low",
+      "evidence": "https://naga.com/en/regulated-broker",
+      "note": "NAGA's regulated-broker page says NAGA Capital Ltd (Seychelles FSA SD026) serves clients globally outside the EU and UAE, subject to a restricted-countries list that was only partly visible (it names e.g. Canada, New Zealand, US, UK and some EU states). Acceptance of this specific country not confirmed."
+    },
+    "MX": {
+      "entity": "naga-sc",
+      "confidence": "low",
+      "evidence": "https://naga.com/en/regulated-broker",
+      "note": "NAGA's regulated-broker page says NAGA Capital Ltd (Seychelles FSA SD026) serves clients globally outside the EU and UAE, subject to a restricted-countries list that was only partly visible (it names e.g. Canada, New Zealand, US, UK and some EU states). Acceptance of this specific country not confirmed. A naga.com/lat site exists."
+    },
+    "CO": {
+      "entity": "naga-sc",
+      "confidence": "low",
+      "evidence": "https://naga.com/en/regulated-broker",
+      "note": "NAGA's regulated-broker page says NAGA Capital Ltd (Seychelles FSA SD026) serves clients globally outside the EU and UAE, subject to a restricted-countries list that was only partly visible (it names e.g. Canada, New Zealand, US, UK and some EU states). Acceptance of this specific country not confirmed. A naga.com/lat site exists."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Iron",
+      "min_deposit_usd": 250,
+      "eurusd_allin_pips": 1.1,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "de",
+        "es",
+        "pt",
+        "it",
+        "pl",
+        "ar",
+        "zh",
+        "vi",
+        "id",
+        "th"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://naga.com/en/vip-user-levels",
+      "payments": "https://naga.com/en/vip-user-levels",
+      "accounts": "https://naga.com/en/vip-user-levels"
+    }
+  },
+  "signals": [
+    {
+      "type": "fine",
+      "regulator": "CySEC",
+      "country": "CY",
+      "date": "2024-01-02",
+      "target": "NAGA Markets Europe Ltd",
+      "summary": "CySEC reached a EUR 150,000 settlement with NAGA Markets Europe Ltd over possible violations of the investment services law (authorisation conditions, organisational requirements, client information, suitability/appropriateness, reporting) for Jan 2021 to Apr 2022; date is the approximate announcement date (late Dec 2023 / early Jan 2024).",
+      "url": "https://www.financemagnates.com/forex/naga-markets-settles-with-cysec-for-150k-over-violations/"
+    }
+  ],
+  "notes": "Social/copy-trading broker; merged with CAPEX.com (Key Way group) in 2024, which brought the ADGM and FSCA entities. Iron is the entry VIP level: NAGA pages give a 250 USD minimum and EURUSD 1.1 pips as the Iron example spread (a NAGA lead-trader page mentions 10 USD in another context). Withdrawal fee left null: the EU cost policy shows 0-5 USD/EUR per withdrawal depending on VIP level (5 at Iron) while NAGA marketing says withdrawals are free. Inactivity fee not established for NAGA Capital (an old 2020 EU agreement allowed USD 50/month after 3 months). The CySEC settlement concerns the EU entity, not the Seychelles entity that serves the 10 countries. Also a EUR 9,000 Cyprus data-protection fine on NAGA Markets Europe (GDPR, not recorded as a signal). No warnings from the 10 countries' regulators found in the searches run (not exhaustive). Second pass (no web search was available; search budget exhausted): swap_free=true (NAGA has long advertised an Islamic account) and platforms, demo, products, execution policy, live chat, onboarding, languages are from prior knowledge; 250 USD minimum and EURUSD 1.1 (Iron example spread, not a measured average) were seen on naga.com in pass one. Withdrawal fee, inactivity fee, processing time, app identifiers, bonus and per-country payment data still unknown.",
+  "observed": "2026-12-01"
+}

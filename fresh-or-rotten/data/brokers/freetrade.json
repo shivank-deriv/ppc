@@ -1,0 +1,135 @@
+{
+  "id": "freetrade",
+  "name": "Freetrade",
+  "listing_name": "Freetrade",
+  "group_parent": "IG Group Holdings plc",
+  "domains": [
+    "freetrade.io"
+  ],
+  "founded": 2018,
+  "parent_status": {
+    "value": "listed",
+    "detail": "Owned by IG Group Holdings plc (LSE: IGG) since 2025",
+    "source": "https://www.iggroup.com/"
+  },
+  "entities": [
+    {
+      "id": "freetrade-uk",
+      "legal_name": "Freetrade Limited",
+      "regulator": "FCA",
+      "licence_no": "783189",
+      "register_url": "https://register.fca.org.uk/s/search?q=783189&type=Companies",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000 for investments",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://freetrade.io/",
+      "note": "Freetrade only accepts UK residents; no leveraged FX/CFD product."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://freetrade.io/",
+      "note": "Freetrade only accepts UK residents; no leveraged FX/CFD product."
+    },
+    "ZA": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://freetrade.io/",
+      "note": "Freetrade only accepts UK residents; no leveraged FX/CFD product."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://freetrade.io/",
+      "note": "Freetrade only accepts UK residents; no leveraged FX/CFD product."
+    },
+    "ID": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://freetrade.io/",
+      "note": "Freetrade only accepts UK residents; no leveraged FX/CFD product."
+    },
+    "MY": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://freetrade.io/",
+      "note": "Freetrade only accepts UK residents; no leveraged FX/CFD product."
+    },
+    "VN": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://freetrade.io/",
+      "note": "Freetrade only accepts UK residents; no leveraged FX/CFD product."
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://freetrade.io/",
+      "note": "Freetrade only accepts UK residents; no leveraged FX/CFD product."
+    },
+    "MX": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://freetrade.io/",
+      "note": "Freetrade only accepts UK residents; no leveraged FX/CFD product."
+    },
+    "CO": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://freetrade.io/",
+      "note": "Freetrade only accepts UK residents; no leveraged FX/CFD product."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Basic (General Investment Account)",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": "io.freetrade.android",
+      "demo_free": false,
+      "products": {
+        "fx_majors": false,
+        "indices": false,
+        "gold": false
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {},
+    "sources": {
+      "fees": "https://freetrade.io/pricing",
+      "payments": "https://freetrade.io/pricing",
+      "accounts": "https://freetrade.io/pricing"
+    }
+  },
+  "signals": [],
+  "notes": "UK-only commission-free stock and ETF investing app (GIA, ISA, SIPP). Not a leveraged FX/CFD broker, so eurusd_allin_pips is null and the fx/indices/gold product flags are false (ETFs on indices and gold exist, but no CFDs). Not available to residents of any of the 10 countries in scope. Company incorporated 2016, app launched 2018. Acquired by IG Group (completed 2025). FX conversion fee applies on non-GBP trades (tiered by plan). No fines or sanctions since Dec 2023 known; none searched exhaustively. Second pass (no web search was available; search budget exhausted): no change (serves none of the 10 countries); all offer fields are from prior knowledge.",
+  "observed": "2026-12-01"
+}

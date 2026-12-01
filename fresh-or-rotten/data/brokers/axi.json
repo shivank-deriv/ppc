@@ -1,0 +1,290 @@
+{
+  "id": "axi",
+  "name": "Axi",
+  "listing_name": "Axi",
+  "group_parent": "Axi group (AxiCorp), privately held",
+  "domains": [
+    "axi.com"
+  ],
+  "founded": 2007,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held; no listed or bank parent",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "axi-svg",
+      "legal_name": "AxiTrader LLC",
+      "regulator": "NONE",
+      "licence_no": null,
+      "register_url": "https://www.svgfsa.com/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No compensation scheme; SVG registration only",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "axi-mu",
+      "legal_name": "Axi Markets (Mauritius) Limited",
+      "regulator": "FSC_MU",
+      "licence_no": null,
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "axi-au",
+      "legal_name": "AxiCorp Financial Services Pty Ltd",
+      "regulator": "ASIC",
+      "licence_no": "318232",
+      "register_url": "https://connectonline.asic.gov.au/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme in Australia",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "axi-uk",
+      "legal_name": "Axi Financial Services (UK) Limited",
+      "regulator": "FCA",
+      "licence_no": "466201",
+      "register_url": "https://register.fca.org.uk/s/search?q=466201&type=Companies",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "axi-svg",
+      "confidence": "low",
+      "evidence": "https://www.axi.com/int/legal-documentation",
+      "note": "Axi's international site (axi.com/int) is operated by AxiTrader LLC, incorporated in St Vincent and the Grenadines, which holds no brokerage licence (SVG does not license forex brokers); older documents name AxiTrader Limited (SVG). Axi Markets (Mauritius) Limited obtained an FSC Mauritius Investment Dealer licence in mid-2026 and may now onboard some emerging-market clients; which entity contracts with residents of this country was not confirmed."
+    },
+    "KE": {
+      "entity": "axi-svg",
+      "confidence": "low",
+      "evidence": "https://www.axi.com/int/legal-documentation",
+      "note": "Axi's international site (axi.com/int) is operated by AxiTrader LLC, incorporated in St Vincent and the Grenadines, which holds no brokerage licence (SVG does not license forex brokers); older documents name AxiTrader Limited (SVG). Axi Markets (Mauritius) Limited obtained an FSC Mauritius Investment Dealer licence in mid-2026 and may now onboard some emerging-market clients; which entity contracts with residents of this country was not confirmed."
+    },
+    "ZA": {
+      "entity": "axi-svg",
+      "confidence": "low",
+      "evidence": "https://www.axi.com/int/legal-documentation",
+      "note": "Axi's international site (axi.com/int) is operated by AxiTrader LLC, incorporated in St Vincent and the Grenadines, which holds no brokerage licence (SVG does not license forex brokers); older documents name AxiTrader Limited (SVG). Axi Markets (Mauritius) Limited obtained an FSC Mauritius Investment Dealer licence in mid-2026 and may now onboard some emerging-market clients; which entity contracts with residents of this country was not confirmed."
+    },
+    "IN": {
+      "entity": "axi-svg",
+      "confidence": "low",
+      "evidence": "https://www.axi.com/int/legal-documentation",
+      "note": "Axi's international site (axi.com/int) is operated by AxiTrader LLC, incorporated in St Vincent and the Grenadines, which holds no brokerage licence (SVG does not license forex brokers); older documents name AxiTrader Limited (SVG). Axi Markets (Mauritius) Limited obtained an FSC Mauritius Investment Dealer licence in mid-2026 and may now onboard some emerging-market clients; which entity contracts with residents of this country was not confirmed."
+    },
+    "ID": {
+      "entity": "axi-svg",
+      "confidence": "low",
+      "evidence": "https://www.axi.com/int/legal-documentation",
+      "note": "Axi's international site (axi.com/int) is operated by AxiTrader LLC, incorporated in St Vincent and the Grenadines, which holds no brokerage licence (SVG does not license forex brokers); older documents name AxiTrader Limited (SVG). Axi Markets (Mauritius) Limited obtained an FSC Mauritius Investment Dealer licence in mid-2026 and may now onboard some emerging-market clients; which entity contracts with residents of this country was not confirmed."
+    },
+    "MY": {
+      "entity": "axi-svg",
+      "confidence": "low",
+      "evidence": "https://www.axi.com/int/legal-documentation",
+      "note": "Axi's international site (axi.com/int) is operated by AxiTrader LLC, incorporated in St Vincent and the Grenadines, which holds no brokerage licence (SVG does not license forex brokers); older documents name AxiTrader Limited (SVG). Axi Markets (Mauritius) Limited obtained an FSC Mauritius Investment Dealer licence in mid-2026 and may now onboard some emerging-market clients; which entity contracts with residents of this country was not confirmed."
+    },
+    "VN": {
+      "entity": "axi-svg",
+      "confidence": "low",
+      "evidence": "https://www.axi.com/int/legal-documentation",
+      "note": "Axi's international site (axi.com/int) is operated by AxiTrader LLC, incorporated in St Vincent and the Grenadines, which holds no brokerage licence (SVG does not license forex brokers); older documents name AxiTrader Limited (SVG). Axi Markets (Mauritius) Limited obtained an FSC Mauritius Investment Dealer licence in mid-2026 and may now onboard some emerging-market clients; which entity contracts with residents of this country was not confirmed."
+    },
+    "BR": {
+      "entity": "axi-svg",
+      "confidence": "low",
+      "evidence": "https://www.axi.com/int/legal-documentation",
+      "note": "Axi's international site (axi.com/int) is operated by AxiTrader LLC, incorporated in St Vincent and the Grenadines, which holds no brokerage licence (SVG does not license forex brokers); older documents name AxiTrader Limited (SVG). Axi Markets (Mauritius) Limited obtained an FSC Mauritius Investment Dealer licence in mid-2026 and may now onboard some emerging-market clients; which entity contracts with residents of this country was not confirmed."
+    },
+    "MX": {
+      "entity": "axi-svg",
+      "confidence": "low",
+      "evidence": "https://www.axi.com/int/legal-documentation",
+      "note": "Axi's international site (axi.com/int) is operated by AxiTrader LLC, incorporated in St Vincent and the Grenadines, which holds no brokerage licence (SVG does not license forex brokers); older documents name AxiTrader Limited (SVG). Axi Markets (Mauritius) Limited obtained an FSC Mauritius Investment Dealer licence in mid-2026 and may now onboard some emerging-market clients; which entity contracts with residents of this country was not confirmed."
+    },
+    "CO": {
+      "entity": "axi-svg",
+      "confidence": "low",
+      "evidence": "https://www.axi.com/int/legal-documentation",
+      "note": "Axi's international site (axi.com/int) is operated by AxiTrader LLC, incorporated in St Vincent and the Grenadines, which holds no brokerage licence (SVG does not license forex brokers); older documents name AxiTrader Limited (SVG). Axi Markets (Mauritius) Limited obtained an FSC Mauritius Investment Dealer licence in mid-2026 and may now onboard some emerging-market clients; which entity contracts with residents of this country was not confirmed."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 5,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "id",
+        "vi",
+        "th",
+        "ms",
+        "ar",
+        "zh",
+        "ko",
+        "de",
+        "pl"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": [
+          "Local online banking / local bank transfer"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": [
+          "Local online banking / local bank transfer"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": [
+          "Local online banking / local bank transfer"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": [
+          "PIX"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.axi.com/int/trading-accounts",
+      "payments": "https://www.axi.com/int/trading-accounts",
+      "accounts": "https://www.axi.com/int/trading-accounts"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Japan FSA",
+      "country": "JP",
+      "date": "2024-01-01",
+      "target": "AxiTrader Limited (St Vincent and the Grenadines)",
+      "summary": "Japan's Financial Services Agency warning (January 2024) against AxiTrader Limited as an unregistered entity offering financial products or services, per IOSCO I-SCAN; exact day not confirmed.",
+      "url": "https://www.iosco.org/i-scan/?id=28566"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "CONSOB",
+      "country": "IT",
+      "date": "2026-01-01",
+      "target": "AxiTrader LLC",
+      "summary": "Italy's CONSOB alert (2026) listing AxiTrader LLC among unregistered entities, per IOSCO I-SCAN; only the year is known, exact day not confirmed.",
+      "url": "https://www.iosco.org/i-scan/?id=55299"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "SC Malaysia",
+      "country": "MY",
+      "date": null,
+      "target": "Axitrader",
+      "summary": "Finance Magnates reports that the Securities Commission Malaysia Investor Alert List contains 'Axitrader' among other well-known broker brands; the entry was not seen on sc.com.my directly and its date is not established.",
+      "url": "https://www.financemagnates.com/forex/regulation/malaysian-regulator-flags-instaforex-and-instatrade-in-latest-warning-list/"
+    }
+  ],
+  "notes": "Formerly AxiTrader. Standard account is spread-only: Axi's international table shows a 5 USD minimum (other Axi pages say no minimum / 100 recommended) and EURUSD 'from 0.68 pips' on one official page; typical spread not established so eurusd_allin_pips is null. Withdrawals are free for amounts over 50 USD or full-balance withdrawals (a 25 USD fee is reported for smaller partial ones); an inactivity fee of about 10 USD/month applies only after 12 months without activity (third-party sourced). An Axi page states negative balance protection does not apply to clients of the SVG entity; left null pending the current client agreement. Mauritius licence: Category SEC-2.1B Investment Dealer, reported as granted 14 May 2026 and announced 17 June 2026; licence number not found. Axi also has a DFSA-regulated entity (not listed, number not verified). A review mentions a UK licence restriction in 2020 (unverified, older than 36 months). No Bappebti, CVM or CNBV warning found in the searches run (not exhaustive). Second pass (no web search was available; search budget exhausted): from prior knowledge: swap-free, no deposit fee, inactivity fee only after 12 months, platforms, demo, products, execution policy, live chat, onboarding, languages, and local_methods for MY/VN/ID (local online banking) and BR (PIX), which Axi has long advertised; exact providers not verified. Seen on axi.com in pass one: 5 USD minimum in the international table. EURUSD typical spread, processing time, minimum withdrawal, app identifiers, bonus and other countries' payment data still unknown. Signal dates for Japan FSA and CONSOB set to the first day of the known period; the SC Malaysia entry date stays null (period unknown).",
+  "observed": "2026-12-01"
+}

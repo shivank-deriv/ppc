@@ -1,0 +1,212 @@
+{
+  "id": "ig",
+  "name": "IG",
+  "listing_name": "IG Group",
+  "group_parent": "IG Group Holdings plc",
+  "domains": [
+    "ig.com",
+    "iggroup.com"
+  ],
+  "founded": 1974,
+  "parent_status": {
+    "value": "listed",
+    "detail": "LSE: IGG (FTSE 250)",
+    "source": "https://www.iggroup.com/"
+  },
+  "entities": [
+    {
+      "id": "ig-bm",
+      "legal_name": "IG International Limited",
+      "regulator": "BMA",
+      "licence_no": null,
+      "register_url": "https://www.bma.bm/regulated-entities",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in Bermuda; UK FSCS does not apply to this entity",
+        "source": "https://www.ig.com/uk/about-us/international-offering"
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "ig-bm",
+      "confidence": "low",
+      "evidence": "https://www.ig.com/uk/about-us/international-offering",
+      "note": "IG International Limited (Bermuda) is IG's entity for countries where it has no local licence; acceptance of residents of this country was not verified."
+    },
+    "KE": {
+      "entity": "ig-bm",
+      "confidence": "low",
+      "evidence": "https://www.ig.com/uk/about-us/international-offering",
+      "note": "IG International Limited (Bermuda) is IG's entity for countries where it has no local licence; acceptance of residents of this country was not verified."
+    },
+    "ZA": {
+      "entity": "ig-bm",
+      "confidence": "high",
+      "evidence": "https://www.ig.com/za/application-form",
+      "note": "IG Markets South Africa Limited (FSP 41393) stopped providing trading accounts (positions closed by 28 Jul 2025, ODP licence surrendered, office closed early 2026). ig.com/za states new applications are supported by IG International via ig.com/en, BMA-regulated, CFDs only."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "IG ('IG Markets') is on the RBI Alert List and a third-party list says IG is not available to Indian residents; not confirmed on an IG-owned page."
+    },
+    "ID": {
+      "entity": "ig-bm",
+      "confidence": "low",
+      "evidence": "https://www.ig.com/uk/about-us/international-offering",
+      "note": "IG International Limited (Bermuda) is IG's entity for countries where it has no local licence; acceptance of residents of this country was not verified."
+    },
+    "MY": {
+      "entity": "ig-bm",
+      "confidence": "low",
+      "evidence": "https://www.ig.com/uk/about-us/international-offering",
+      "note": "IG International Limited (Bermuda) is IG's entity for countries where it has no local licence; acceptance of residents of this country was not verified."
+    },
+    "VN": {
+      "entity": "ig-bm",
+      "confidence": "low",
+      "evidence": "https://www.ig.com/uk/about-us/international-offering",
+      "note": "IG International Limited (Bermuda) is IG's entity for countries where it has no local licence; acceptance of residents of this country was not verified."
+    },
+    "BR": {
+      "entity": "ig-bm",
+      "confidence": "low",
+      "evidence": "https://www.ig.com/uk/about-us/international-offering",
+      "note": "IG International Limited (Bermuda) is IG's entity for countries where it has no local licence; acceptance of residents of this country was not verified."
+    },
+    "MX": {
+      "entity": "ig-bm",
+      "confidence": "low",
+      "evidence": "https://www.ig.com/uk/about-us/international-offering",
+      "note": "IG International Limited (Bermuda) is IG's entity for countries where it has no local licence; acceptance of residents of this country was not verified."
+    },
+    "CO": {
+      "entity": "ig-bm",
+      "confidence": "low",
+      "evidence": "https://www.ig.com/uk/about-us/international-offering",
+      "note": "IG International Limited (Bermuda) is IG's entity for countries where it has no local licence; acceptance of residents of this country was not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "CFD account",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": 0.9,
+      "swap_free": null,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary",
+        "MT4",
+        "TradingView"
+      ],
+      "ios_app_id": null,
+      "android_package": "com.iggroup.android.cfd",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.ig.com/en",
+      "payments": "https://www.ig.com/en",
+      "accounts": "https://www.ig.com/en"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Reserve Bank of India",
+      "country": "IN",
+      "date": "2022-09-07",
+      "target": "IG Markets (ig.com)",
+      "summary": "Named on the RBI Alert List of entities not authorised to deal in forex or operate an electronic forex trading platform in India (list first published 7 Sep 2022 and updated since).",
+      "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+    },
+    {
+      "type": "fine",
+      "regulator": "FINRA",
+      "country": "US",
+      "date": "2026-07-22",
+      "target": "tastytrade, Inc. (US broker-dealer owned by IG Group; not the CFD business)",
+      "summary": "FINRA fined tastytrade USD 850,000 over failures in best-execution / payment-for-order-flow reviews; settled without admitting or denying (date is that of the news report).",
+      "url": "https://www.financemagnates.com/forex/regulation/finra-fines-tastytrade-850000-over-payment-for-order-flow-review-failures/"
+    }
+  ],
+  "notes": "IG International Limited is licensed by the Bermuda Monetary Authority (investment business and digital asset business); no licence number is published in the sources seen (54814 is recalled as its Bermuda company number, not a licence number), so licence_no is null. Other group entities do not serve the 10 countries: IG Markets Ltd / IG Index Ltd (FCA), IG Europe GmbH (BaFin), IG Australia, IG Asia Pte Ltd (MAS), IG Bank S.A. (FINMA), IG Limited (DFSA), IG Securities (Japan FSA), IG US LLC. IG Markets South Africa Limited (FSCA FSP 41393) no longer onboards. EURUSD 0.9 pips is the group's typical spread (minimum 0.6) from prior knowledge, not verified for the Bermuda entity; IG's inactivity fee only starts after about 24 months. Minimum deposit, swap-free availability, withdrawal times and local payment methods for IG International were not established (web-search budget ran out). The SC Malaysia alert list (3 Mar 2026) contains an 'IG MIN' entry that could not be tied to IG Group. Older, out of window: AMF France fined IG Markets Limited EUR 500,000 in June 2018. SECOND PASS (offer data): no web searches were possible (shared search budget exhausted), so nothing was added from a source in this pass; all filled offer.default values are from prior knowledge. Fields left null are ones where recollection was not firm enough to meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

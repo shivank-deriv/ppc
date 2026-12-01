@@ -1,0 +1,147 @@
+{
+  "id": "bullwaves",
+  "name": "Bullwaves",
+  "listing_name": "Bullwaves",
+  "group_parent": null,
+  "domains": [
+    "bullwaves.com",
+    "bullwaves.global"
+  ],
+  "founded": null,
+  "parent_status": {
+    "value": "none",
+    "detail": "Small privately held brand; no listing, bank parent or published audited accounts found",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "bullwaves-sc",
+      "legal_name": "Equitex Capital Limited",
+      "regulator": "FSA_SC",
+      "licence_no": "SD185",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No client compensation scheme (per FXEmpire review; none exists in Seychelles)",
+        "source": "https://www.fxempire.com/brokers/bullwaves"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "bullwaves-misa",
+      "legal_name": "Moonance LLC",
+      "regulator": "MISA",
+      "licence_no": null,
+      "register_url": null,
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "low"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Bullwaves is a retail FX/CFD brand, but which countries it accepts, and whether a client is contracted by Equitex Capital Limited (Seychelles) or Moonance LLC (bullwaves.global), could not be established. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Bullwaves is a retail FX/CFD brand, but which countries it accepts, and whether a client is contracted by Equitex Capital Limited (Seychelles) or Moonance LLC (bullwaves.global), could not be established. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "ZA": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Bullwaves is a retail FX/CFD brand, but which countries it accepts, and whether a client is contracted by Equitex Capital Limited (Seychelles) or Moonance LLC (bullwaves.global), could not be established. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Bullwaves is a retail FX/CFD brand, but which countries it accepts, and whether a client is contracted by Equitex Capital Limited (Seychelles) or Moonance LLC (bullwaves.global), could not be established. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "ID": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Bullwaves is a retail FX/CFD brand, but which countries it accepts, and whether a client is contracted by Equitex Capital Limited (Seychelles) or Moonance LLC (bullwaves.global), could not be established. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "MY": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Bullwaves is a retail FX/CFD brand, but which countries it accepts, and whether a client is contracted by Equitex Capital Limited (Seychelles) or Moonance LLC (bullwaves.global), could not be established. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "VN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Bullwaves is a retail FX/CFD brand, but which countries it accepts, and whether a client is contracted by Equitex Capital Limited (Seychelles) or Moonance LLC (bullwaves.global), could not be established. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Bullwaves is a retail FX/CFD brand, but which countries it accepts, and whether a client is contracted by Equitex Capital Limited (Seychelles) or Moonance LLC (bullwaves.global), could not be established. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "MX": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Bullwaves is a retail FX/CFD brand, but which countries it accepts, and whether a client is contracted by Equitex Capital Limited (Seychelles) or Moonance LLC (bullwaves.global), could not be established. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "CO": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Bullwaves is a retail FX/CFD brand, but which countries it accepts, and whether a client is contracted by Equitex Capital Limited (Seychelles) or Moonance LLC (bullwaves.global), could not be established. Null here means 'not established', not 'confirmed unavailable'."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": null,
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": null,
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": null,
+      "products": {
+        "fx_majors": true,
+        "indices": null,
+        "gold": null
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": null,
+      "digital_onboarding": null,
+      "support_languages": null
+    },
+    "by_entity": {},
+    "by_country": {},
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": null
+    }
+  },
+  "signals": [],
+  "notes": "Small, recent brand (sources give 2022 or 2023 as start year; founded left null). The Seychelles FSA capital-markets register lists Equitex Capital Limited with trade name 'BullWaves' (Providence, Mahe; company no. 8434948-1 per a review site); licence number SD185 is quoted by several review sites citing the broker's legal pages but was not read on the register itself. Review sites (Myfxbook, FXEmpire) also report that the bullwaves.global site discloses a different company, Moonance LLC (incorporated in St Vincent and the Grenadines, with a reference to MISA, Comoros); recorded with low confidence and no licence number - MISA licences carry little supervisory weight. bullwaves.com is assumed to be the Equitex site; domains were not opened. SERVES: all ten countries null/low because no country-acceptance list or client agreement could be read - a reviewer must check before the site shows 'not available'. Offer: minimum deposit reported as USD 100 (Myfxbook) or USD 250 (ForexPeaceArmy) - left null; leverage up to 1:500 reported; one review mentions an STP account, a prop-trading service ('Bullwaves Prime') and no phone support; platform not established. A review site says client funds are segregated and negative balance protection applies; not verified in legal documents (null). No regulator warning or sanction naming Bullwaves, Equitex Capital or Moonance was found in the searches run. Web search budget ran out before all checks were finished. SECOND PASS (offer data): no web searches were available in this pass (shared search budget exhausted), so no broker-domain source was seen; offer fields from prior knowledge rather than a source: none (only products.fx_majors, from review-site descriptions). All other offer fields remain null because they did not meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

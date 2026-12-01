@@ -1,0 +1,266 @@
+{
+  "id": "infinox",
+  "name": "INFINOX",
+  "listing_name": "INFINOX Global",
+  "group_parent": "INFINOX Group",
+  "domains": [
+    "infinox.com"
+  ],
+  "founded": 2009,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "infinox-mu",
+      "legal_name": "INFINOX Limited",
+      "regulator": "FSC_MU",
+      "licence_no": "GB20025832",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "infinox-ai",
+      "legal_name": "INFINOX Global Limited",
+      "regulator": "NONE",
+      "licence_no": null,
+      "register_url": null,
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "infinox-bs",
+      "legal_name": "IX Capital Group Limited",
+      "regulator": "SCB",
+      "licence_no": "SIA-F188",
+      "register_url": "https://www.scb.gov.bs/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "infinox-za",
+      "legal_name": "INFINOX Capital Ltd SA",
+      "regulator": "FSCA",
+      "licence_no": "50506",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "infinox-uk",
+      "legal_name": "Infinox Capital Ltd",
+      "regulator": "FCA",
+      "licence_no": "501057",
+      "register_url": "https://register.fca.org.uk/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "infinox-mu",
+      "confidence": "low",
+      "evidence": "https://infinox.com/global/en/licenses-and-regulations",
+      "note": "infinox.com/global names both INFINOX Limited (Mauritius FSC, GB20025832) and INFINOX Global Limited (Anguilla, company A000001246, described by the site itself as unregulated). Which of the two contracts with clients from this country was not verified; routed to the Mauritius entity on low confidence."
+    },
+    "KE": {
+      "entity": "infinox-mu",
+      "confidence": "low",
+      "evidence": "https://infinox.com/global/en/licenses-and-regulations",
+      "note": "infinox.com/global names both INFINOX Limited (Mauritius FSC, GB20025832) and INFINOX Global Limited (Anguilla, company A000001246, described by the site itself as unregulated). Which of the two contracts with clients from this country was not verified; routed to the Mauritius entity on low confidence."
+    },
+    "ZA": {
+      "entity": "infinox-za",
+      "confidence": "low",
+      "evidence": "https://www.infinox.com/global/en/help-center/which-regions-are-restricted-from-account-opening/",
+      "note": "South Africa is restricted on the global site; South African clients are assumed to be served by INFINOX Capital Ltd SA (FSCA FSP 50506). Not verified."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://www.infinox.com/global/en/help-center/which-regions-are-restricted-from-account-opening/",
+      "note": "India is on INFINOX's list of regions restricted from account opening."
+    },
+    "ID": {
+      "entity": "infinox-mu",
+      "confidence": "low",
+      "evidence": "https://infinox.com/global/en/licenses-and-regulations",
+      "note": "infinox.com/global names both INFINOX Limited (Mauritius FSC, GB20025832) and INFINOX Global Limited (Anguilla, company A000001246, described by the site itself as unregulated). Which of the two contracts with clients from this country was not verified; routed to the Mauritius entity on low confidence."
+    },
+    "MY": {
+      "entity": "infinox-mu",
+      "confidence": "low",
+      "evidence": "https://infinox.com/global/en/licenses-and-regulations",
+      "note": "infinox.com/global names both INFINOX Limited (Mauritius FSC, GB20025832) and INFINOX Global Limited (Anguilla, company A000001246, described by the site itself as unregulated). Which of the two contracts with clients from this country was not verified; routed to the Mauritius entity on low confidence."
+    },
+    "VN": {
+      "entity": "infinox-mu",
+      "confidence": "low",
+      "evidence": "https://infinox.com/global/en/licenses-and-regulations",
+      "note": "infinox.com/global names both INFINOX Limited (Mauritius FSC, GB20025832) and INFINOX Global Limited (Anguilla, company A000001246, described by the site itself as unregulated). Which of the two contracts with clients from this country was not verified; routed to the Mauritius entity on low confidence."
+    },
+    "BR": {
+      "entity": "infinox-mu",
+      "confidence": "low",
+      "evidence": "https://infinox.com/global/en/licenses-and-regulations",
+      "note": "infinox.com/global names both INFINOX Limited (Mauritius FSC, GB20025832) and INFINOX Global Limited (Anguilla, company A000001246, described by the site itself as unregulated). Which of the two contracts with clients from this country was not verified; routed to the Mauritius entity on low confidence. CVM issued a stop order against IX Capital Group Limited (Infinox)."
+    },
+    "MX": {
+      "entity": "infinox-mu",
+      "confidence": "low",
+      "evidence": "https://infinox.com/global/en/licenses-and-regulations",
+      "note": "infinox.com/global names both INFINOX Limited (Mauritius FSC, GB20025832) and INFINOX Global Limited (Anguilla, company A000001246, described by the site itself as unregulated). Which of the two contracts with clients from this country was not verified; routed to the Mauritius entity on low confidence."
+    },
+    "CO": {
+      "entity": "infinox-mu",
+      "confidence": "low",
+      "evidence": "https://infinox.com/global/en/licenses-and-regulations",
+      "note": "infinox.com/global names both INFINOX Limited (Mauritius FSC, GB20025832) and INFINOX Global Limited (Anguilla, company A000001246, described by the site itself as unregulated). Which of the two contracts with clients from this country was not verified; routed to the Mauritius entity on low confidence."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "STP",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": []
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": "https://infinox.com/global/en/licenses-and-regulations"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "CVM",
+      "country": "BR",
+      "date": null,
+      "target": "IX Capital Group Limited (Infinox)",
+      "summary": "CVM stop order: immediate suspension of public offers by IX Capital Group Limited (Infinox) and an individual promoter for irregular solicitation in Brazil (date not confirmed; reported as around 2021).",
+      "url": "https://www.suno.com.br/noticias/cvm-alerta-captacao-irregular-poupanca-infinox/amp/"
+    }
+  ],
+  "notes": "The listing name 'INFINOX Global' matches INFINOX Global Limited, an Anguilla company that infinox.com itself describes as unregulated - a reviewer should confirm from the client agreement which entity onboards each country; if it is the Anguilla company the country should be routed to infinox-ai (regulator NONE). IX Capital Group Limited (formerly Infinox Capital (Bahamas) Limited) holds the SCB licence. The FSCA entity is also written 'INFINOX Capital Limited SA (Pty) Ltd'. Other entities: Infinox Financial Consultants L.L.C S.O.C (UAE CMA Category 5, 20200000379), INFINOX Services EU Limited (Cyprus payment agent). The restricted-regions page seen in search lists India, South Africa, UK, US, Canada, Belgium among others; the full list was not seen, so other in-scope countries may also be restricted. Standard-account pricing, minimum deposit, fees and app identifiers not confirmed. Proprietary = IX Social / IX One apps. Pass 2 (offer fill, no web searches available: budget exhausted): offer fields from prior knowledge rather than a source seen in this pass: platforms, demo_free, products, live_chat, digital_onboarding.",
+  "observed": "2026-12-01"
+}

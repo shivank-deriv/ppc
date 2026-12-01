@@ -1,0 +1,289 @@
+{
+  "id": "ironfx",
+  "name": "IronFX",
+  "listing_name": "IronFX",
+  "group_parent": "IronFX Group (Notesco)",
+  "domains": [
+    "ironfx.com",
+    "ironfx.eu",
+    "ironfx.co.uk",
+    "ironfx.co.za"
+  ],
+  "founded": 2010,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "ironfx-bm",
+      "legal_name": "Notesco Limited",
+      "regulator": "NONE",
+      "licence_no": null,
+      "register_url": null,
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "ironfx-za",
+      "legal_name": "Notesco SA (Pty) Limited",
+      "regulator": "FSCA",
+      "licence_no": "45276",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "ironfx-cy",
+      "legal_name": "Notesco Financial Services Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "125/10",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Cyprus Investor Compensation Fund, up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "ironfx-uk",
+      "legal_name": "Notesco UK Limited",
+      "regulator": "FCA",
+      "licence_no": "585561",
+      "register_url": "https://register.fca.org.uk/s/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "UK FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "ironfx-bm",
+      "confidence": "low",
+      "evidence": "https://www.fxempire.com/brokers/ironfx/review",
+      "note": "Routed to Notesco Limited (Bermuda, company no. 51491), the entity behind the international ironfx.com site. It is a registered company with no brokerage licence. Acceptance of residents of this country not verified."
+    },
+    "KE": {
+      "entity": "ironfx-bm",
+      "confidence": "low",
+      "evidence": "https://www.fxempire.com/brokers/ironfx/review",
+      "note": "Routed to Notesco Limited (Bermuda, company no. 51491), the entity behind the international ironfx.com site. It is a registered company with no brokerage licence. Acceptance of residents of this country not verified."
+    },
+    "ZA": {
+      "entity": "ironfx-za",
+      "confidence": "low",
+      "evidence": "https://www.fxempire.com/brokers/ironfx/review",
+      "note": "Notesco SA (Pty) Limited is an authorised FSP (45276). Not verified whether South African clients contract with it or are booked with Notesco Limited (Bermuda); check the client agreement."
+    },
+    "IN": {
+      "entity": "ironfx-bm",
+      "confidence": "low",
+      "evidence": "https://www.fxempire.com/brokers/ironfx/review",
+      "note": "Routed to Notesco Limited (Bermuda, company no. 51491), the entity behind the international ironfx.com site. It is a registered company with no brokerage licence. Acceptance of residents of this country not verified."
+    },
+    "ID": {
+      "entity": "ironfx-bm",
+      "confidence": "low",
+      "evidence": "https://www.fxempire.com/brokers/ironfx/review",
+      "note": "Routed to Notesco Limited (Bermuda, company no. 51491), the entity behind the international ironfx.com site. It is a registered company with no brokerage licence. Acceptance of residents of this country not verified."
+    },
+    "MY": {
+      "entity": "ironfx-bm",
+      "confidence": "low",
+      "evidence": "https://www.fxempire.com/brokers/ironfx/review",
+      "note": "Routed to Notesco Limited (Bermuda, company no. 51491), the entity behind the international ironfx.com site. It is a registered company with no brokerage licence. Acceptance of residents of this country not verified. IronFX is on the Securities Commission Malaysia alert list (2025)."
+    },
+    "VN": {
+      "entity": "ironfx-bm",
+      "confidence": "low",
+      "evidence": "https://www.fxempire.com/brokers/ironfx/review",
+      "note": "Routed to Notesco Limited (Bermuda, company no. 51491), the entity behind the international ironfx.com site. It is a registered company with no brokerage licence. Acceptance of residents of this country not verified."
+    },
+    "BR": {
+      "entity": "ironfx-bm",
+      "confidence": "low",
+      "evidence": "https://www.fxempire.com/brokers/ironfx/review",
+      "note": "Routed to Notesco Limited (Bermuda, company no. 51491), the entity behind the international ironfx.com site. It is a registered company with no brokerage licence. Acceptance of residents of this country not verified. CVM issued a stop order against IronFX in 2015."
+    },
+    "MX": {
+      "entity": "ironfx-bm",
+      "confidence": "low",
+      "evidence": "https://www.fxempire.com/brokers/ironfx/review",
+      "note": "Routed to Notesco Limited (Bermuda, company no. 51491), the entity behind the international ironfx.com site. It is a registered company with no brokerage licence. Acceptance of residents of this country not verified."
+    },
+    "CO": {
+      "entity": "ironfx-bm",
+      "confidence": "low",
+      "evidence": "https://www.fxempire.com/brokers/ironfx/review",
+      "note": "Routed to Notesco Limited (Bermuda, company no. 51491), the entity behind the international ironfx.com site. It is a registered company with no brokerage licence. Acceptance of residents of this country not verified. Colombia's regulator ordered IronFX to cease local activity in 2015."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 100,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": true,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "ar",
+        "zh",
+        "ru",
+        "fr",
+        "de",
+        "it"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": null
+    }
+  },
+  "signals": [
+    {
+      "type": "fine",
+      "regulator": "CySEC",
+      "country": "CY",
+      "date": "2024-01-29",
+      "target": "Notesco Financial Services Ltd",
+      "summary": "CySEC reached a EUR 100,000 settlement with Notesco Financial Services Ltd (IronFX's Cyprus entity) for possible violations of Regulation (EU) 600/2014 (MiFIR) following a 2023 inspection.",
+      "url": "https://www.financemagnates.com/forex/notesco-agrees-to-100000-settlement-with-cysec-over-compliance-issue/"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Securities Commission Malaysia",
+      "country": "MY",
+      "date": "2025-03-31",
+      "target": "IronFX",
+      "summary": "SC Malaysia listed IronFX for carrying on unlicensed capital market activities (Investor Alert List entry published via IOSCO I-SCAN).",
+      "url": "https://www.iosco.org/i-scan/?id=36950"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "CVM",
+      "country": "BR",
+      "date": "2015-08-19",
+      "target": "IronFX",
+      "summary": "Brazil's CVM warned the public that IronFX was not authorised and ordered it to suspend any public offering of forex investment in Brazil (stop order).",
+      "url": "https://www.financemagnates.com/forex/regulation/brazilian-watchdog-warns-ironfx-is-unauthorized-to-operate-in-the-country/"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Superintendencia Financiera de Colombia",
+      "country": "CO",
+      "date": "2015-01-01",
+      "target": "IronFX (Colombia representative office)",
+      "summary": "Finance Magnates reported (2015) that Colombian regulator officers instructed IronFX to cease activities in Colombia while its licence application was under review. Year 2015; exact day not confirmed.",
+      "url": "https://www.financemagnates.com/forex/regulation/exclusive-ironfx-accused-of-unauthorized-activity-in-colombia-operations-suspended/"
+    }
+  ],
+  "notes": "IronFX is the trade name of Notesco group companies. The international site contracts clients with Notesco Limited (Bermuda), which is registered but NOT licensed as a broker (regulator key NONE). All country routes are low confidence: acceptance per country and the South African booking entity were not verified. The Colombia signal is dated 2015-01-01 as a placeholder for 2015 (exact day not confirmed). Older or out-of-scope items not recorded as signals: CySEC EUR 335,000 settlement (2015) after the bonus/withdrawal complaints; BCSC (British Columbia) caution on 'Notesco Limited dba IronFX' dated 2019-12-13 (https://www.bcsc.bc.ca/Enforcement/Investment_Caution_List/Notesco_Limited_dba_IronFX); Anguilla FSC investor alert on 'NOTESCO INT Limited (IronFX)' (date not read); a CySEC EUR 50,000 settlement with Noteris Services Ltd, a related staffing company (date not established). An FCA warning for 'IroneFX' concerns a differently named firm and is not attributed. Aggregators also claim warnings by CNMV and Bank Negara Malaysia; not confirmed. deposit_bonus_lockin is true because the offshore entity markets deposit bonuses (sharing/power/iron bonuses) whose withdrawal is conditional on trading volume - from prior knowledge of the long-running bonus terms and the 2015 bonus disputes; verify current terms. Standard account minimum USD 100 from prior knowledge (aggregators say 50-100); Standard floating EURUSD advertised from about 1.6 pips, typical value not established (null). MT5 availability not confirmed. Fees, processing times, app ids not established. Web search budget ran out before all checks were finished. SECOND PASS (offer data): no web searches were available in this pass (shared search budget exhausted), so no broker-domain source was seen; offer fields from prior knowledge rather than a source: account_name, min_deposit_usd, swap_free, platforms, demo_free, products, execution_policy_published, deposit_bonus_lockin, live_chat, digital_onboarding, support_languages. All other offer fields remain null because they did not meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

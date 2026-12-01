@@ -1,0 +1,230 @@
+{
+  "id": "markets-com",
+  "name": "Markets.com",
+  "listing_name": "Markets.com",
+  "group_parent": "Finalto Group (Gopher Investments)",
+  "domains": [
+    "markets.com"
+  ],
+  "founded": 2008,
+  "parent_status": {
+    "value": null,
+    "detail": "Finalto Group, privately owned since Playtech sold it to Gopher Investments in 2022; group-level audited accounts not verified",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "markets-svg",
+      "legal_name": "Markets International Ltd (formerly Finalto International Ltd)",
+      "regulator": "NONE",
+      "licence_no": null,
+      "register_url": "https://www.markets.com/vc/regulation/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "markets-za",
+      "legal_name": "Markets (South Africa) Pty Limited",
+      "regulator": "FSCA",
+      "licence_no": "46860",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "markets-cy",
+      "legal_name": "Safecap Investments Limited",
+      "regulator": "CYSEC",
+      "licence_no": "092/08",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "markets-svg",
+      "confidence": "low",
+      "evidence": "https://www.markets.com/vc/regulation/",
+      "note": "Routed by default to the offshore company Markets International Ltd (registered in St Vincent and the Grenadines, no. 27030 BC 2023; registration only, no brokerage licence). Country acceptance not confirmed."
+    },
+    "KE": {
+      "entity": "markets-svg",
+      "confidence": "low",
+      "evidence": "https://www.markets.com/vc/regulation/",
+      "note": "Routed by default to the offshore company Markets International Ltd (registered in St Vincent and the Grenadines, no. 27030 BC 2023; registration only, no brokerage licence). Country acceptance not confirmed."
+    },
+    "ZA": {
+      "entity": "markets-za",
+      "confidence": "low",
+      "evidence": "https://www.markets.com/vc/about/our-group/",
+      "note": "markets.com says the SA site is operated by Markets (South Africa) Pty Limited, FSCA FSP 46860. Whether the FSP is the CFD counterparty or an intermediary for the offshore company was not confirmed from the client agreement."
+    },
+    "IN": {
+      "entity": "markets-svg",
+      "confidence": "low",
+      "evidence": "https://www.markets.com/vc/regulation/",
+      "note": "Routed by default to the offshore company Markets International Ltd (registered in St Vincent and the Grenadines, no. 27030 BC 2023; registration only, no brokerage licence). Country acceptance not confirmed."
+    },
+    "ID": {
+      "entity": "markets-svg",
+      "confidence": "low",
+      "evidence": "https://www.markets.com/vc/regulation/",
+      "note": "Routed by default to the offshore company Markets International Ltd (registered in St Vincent and the Grenadines, no. 27030 BC 2023; registration only, no brokerage licence). Country acceptance not confirmed."
+    },
+    "MY": {
+      "entity": "markets-svg",
+      "confidence": "low",
+      "evidence": "https://www.markets.com/vc/regulation/",
+      "note": "Routed by default to the offshore company Markets International Ltd (registered in St Vincent and the Grenadines, no. 27030 BC 2023; registration only, no brokerage licence). Country acceptance not confirmed."
+    },
+    "VN": {
+      "entity": "markets-svg",
+      "confidence": "low",
+      "evidence": "https://www.markets.com/vc/regulation/",
+      "note": "Routed by default to the offshore company Markets International Ltd (registered in St Vincent and the Grenadines, no. 27030 BC 2023; registration only, no brokerage licence). Country acceptance not confirmed."
+    },
+    "BR": {
+      "entity": "markets-svg",
+      "confidence": "low",
+      "evidence": "https://www.markets.com/vc/regulation/",
+      "note": "Routed by default to the offshore company Markets International Ltd (registered in St Vincent and the Grenadines, no. 27030 BC 2023; registration only, no brokerage licence). Country acceptance not confirmed."
+    },
+    "MX": {
+      "entity": "markets-svg",
+      "confidence": "low",
+      "evidence": "https://www.markets.com/vc/regulation/",
+      "note": "Routed by default to the offshore company Markets International Ltd (registered in St Vincent and the Grenadines, no. 27030 BC 2023; registration only, no brokerage licence). Country acceptance not confirmed."
+    },
+    "CO": {
+      "entity": "markets-svg",
+      "confidence": "low",
+      "evidence": "https://www.markets.com/vc/regulation/",
+      "note": "Routed by default to the offshore company Markets International Ltd (registered in St Vincent and the Grenadines, no. 27030 BC 2023; registration only, no brokerage licence). Country acceptance not confirmed."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 100,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": true,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary",
+        "MT4",
+        "MT5"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "ar",
+        "es"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "",
+      "payments": "",
+      "accounts": ""
+    }
+  },
+  "signals": [],
+  "notes": "The offshore entity changed from Finalto (BVI) Limited to Finalto International Ltd, now Markets International Ltd (SVG). SVG does not license forex/CFD brokers, hence regulator NONE. Other group licences not serving the ten countries: Finalto Trading Ltd (FCA), Finalto (Australia) Pty Ltd (ASIC). Inactivity fee of USD 10/month after 3 months without activity is from memory and should be re-verified. No regulator sanction against the group since Dec 2023 was found; FCA warnings found concern clones ('Finalto Ltd / finaltoltd.com', 'Markets Trading Ltd'). Typical EURUSD cost and local payment methods not verified (web search budget ran out). Second pass (2026-12-01): web search was still unavailable (budget exhausted), so no offer value was sourced in that pass; offer fields held from prior knowledge rather than a seen source: min_deposit_usd, swap_free, withdrawal_fee, deposit_fee, inactivity_fee_first_12m, platforms, demo_free, execution_policy_published, support_languages. All other offer fields remain null.",
+  "observed": "2026-12-01"
+}

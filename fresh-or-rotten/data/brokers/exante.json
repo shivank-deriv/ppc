@@ -1,0 +1,217 @@
+{
+  "id": "exante",
+  "name": "EXANTE",
+  "listing_name": "EXANTE",
+  "group_parent": "EXANTE group (XNT Ltd, Malta; holding company Lartemisis Holding Ltd)",
+  "domains": [
+    "exante.eu"
+  ],
+  "founded": 2011,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "exante-mt",
+      "legal_name": "XNT Ltd",
+      "regulator": "EU_OTHER",
+      "licence_no": null,
+      "register_url": "https://www.mfsa.mt/financial-services-register/",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "Malta Investor Compensation Scheme",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "exante-cy",
+      "legal_name": "EXT Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "165/12",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "Cyprus Investor Compensation Fund, up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "exante-hk",
+      "legal_name": "XHK Limited",
+      "regulator": "SFC_HK",
+      "licence_no": null,
+      "register_url": "https://apps.sfc.hk/publicregWeb/searchByName",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "exante-uk",
+      "legal_name": "LHCM Ltd",
+      "regulator": "FCA",
+      "licence_no": null,
+      "register_url": "https://register.fca.org.uk/s/",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "UK FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish whether EXANTE onboards retail residents of this country, nor which entity (XNT Ltd Malta or EXT Ltd Cyprus) would contract with them. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish whether EXANTE onboards retail residents of this country, nor which entity (XNT Ltd Malta or EXT Ltd Cyprus) would contract with them. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "ZA": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish whether EXANTE onboards retail residents of this country, nor which entity (XNT Ltd Malta or EXT Ltd Cyprus) would contract with them. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish whether EXANTE onboards retail residents of this country, nor which entity (XNT Ltd Malta or EXT Ltd Cyprus) would contract with them. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "ID": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish whether EXANTE onboards retail residents of this country, nor which entity (XNT Ltd Malta or EXT Ltd Cyprus) would contract with them. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "MY": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish whether EXANTE onboards retail residents of this country, nor which entity (XNT Ltd Malta or EXT Ltd Cyprus) would contract with them. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "VN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish whether EXANTE onboards retail residents of this country, nor which entity (XNT Ltd Malta or EXT Ltd Cyprus) would contract with them. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish whether EXANTE onboards retail residents of this country, nor which entity (XNT Ltd Malta or EXT Ltd Cyprus) would contract with them. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "MX": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish whether EXANTE onboards retail residents of this country, nor which entity (XNT Ltd Malta or EXT Ltd Cyprus) would contract with them. Null here means 'not established', not 'confirmed unavailable'."
+    },
+    "CO": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish whether EXANTE onboards retail residents of this country, nor which entity (XNT Ltd Malta or EXT Ltd Cyprus) would contract with them. Null here means 'not established', not 'confirmed unavailable'."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Live account",
+      "min_deposit_usd": 10000,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": true,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": null,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "ru",
+        "de",
+        "es",
+        "it",
+        "pt",
+        "fr",
+        "pl",
+        "cs",
+        "zh"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {},
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": "https://support.exante.eu/en/articles/114018-what-is-exante"
+    }
+  },
+  "signals": [
+    {
+      "type": "fine",
+      "regulator": "SFC",
+      "country": "HK",
+      "date": "2026-06-01",
+      "target": "XHK Limited",
+      "summary": "Hong Kong's SFC reprimanded and fined XHK Limited (EXANTE's Hong Kong entity) HK$2.5 million for breaches concerning financial returns, liquid capital and handling of client money (up to HK$206 million of client money moved to overseas brokers without written authority in 2021).",
+      "url": "https://www.financemagnates.com/forex/sfc-fines-exante-linked-xhk-for-hk25m-over-capital-and-client-money-breaches/"
+    },
+    {
+      "type": "sanction",
+      "regulator": "FCA",
+      "country": "GB",
+      "date": "2025-12-22",
+      "target": "LHCM Ltd",
+      "summary": "EXANTE's UK entity agreed voluntary restrictions with the FCA: from 22 December 2025 it may not accept new customers or new deposits from existing clients.",
+      "url": "https://www.financemagnates.com/forex/exante-groups-uk-unit-voluntarily-stops-client-onboarding-and-new-deposits/"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "National Securities and Stock Market Commission (Ukraine)",
+      "country": "UA",
+      "date": "2026-03-20",
+      "target": "EXT Ltd",
+      "summary": "Ukraine's NSSMC listed EXT Ltd as an unregistered/unlicensed entity offering financial products or services.",
+      "url": "https://www.iosco.org/i-scan/index.cfm?id=49958"
+    }
+  ],
+  "notes": "EXANTE is a multi-asset investment broker for wealthier/professional-style clients (direct market access to stocks, ETFs, futures, options, bonds, FX), not a retail leveraged FX/CFD shop: minimum deposit is EUR 10,000 for individuals (recorded as 10000; the figure is in EUR, USD equivalent is higher) and pricing is commission-based, so eurusd_allin_pips is null. The trademark is owned by XNT Ltd (Malta, MFSA) and licensed to EXT Ltd (Cyprus, CySEC 165/12), XHK Limited (Hong Kong, SFC) and LHCM Ltd (UK, FCA; onboarding halted since Dec 2025). MFSA, SFC and FCA reference numbers not established. SERVES: all ten countries are null with low confidence because the onboarding entity and country acceptance could not be established - this is 'unknown', not a confirmed refusal; a reviewer should check exante.eu onboarding. Withdrawal fee true: EXANTE charges a fixed fee (about EUR 30) per wire withdrawal - from prior knowledge. Leads not recorded as signals (no first-hand URL or outside scope): reported addition of Exante to the MAS (Singapore) Investor Alert List in January 2026; FIAU Malta fine of EUR 244,679 on XNT Ltd (2022), later overturned by a Maltese court (https://www.maltatoday.com.mt/news/national/124025/war_sanctions_imposed_on_xnt_sister_company_for_russia_links_days_before_court_overturned_250k_fiau_fine), the same article reporting war-related sanctions on a Cypriot sister company over Russia links; Bank of Russia blacklisting of Exante/EXT Ltd (2021). Web search budget ran out before all checks were finished. SECOND PASS (offer data): no web searches were available in this pass (shared search budget exhausted), so no broker-domain source was seen; offer fields from prior knowledge rather than a source: account_name, min_deposit_usd, withdrawal_fee, deposit_fee, platforms, demo_free, products, execution_policy_published, deposit_bonus_lockin, digital_onboarding (support_languages partly from exante.eu URLs seen in search). All other offer fields remain null because they did not meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

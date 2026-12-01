@@ -1,0 +1,434 @@
+{
+ "sources": {
+  "IN": {
+   "name": "RBI Alert List",
+   "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235",
+   "as_of": "2025-11-19",
+   "fetched": "2026-12-01",
+   "entries_total": 95
+  },
+  "MY": {
+   "name": "SC Malaysia Investor Alert List",
+   "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list",
+   "fetched": "2026-12-01",
+   "entries_total": 1993
+  }
+ },
+ "note": "Only entries that name the genuine brand or its own domain are matched. Entries the regulator labels as a clone of a broker describe an impostor, not the broker, and are not matched.",
+ "entries": {
+  "IN": [
+   {
+    "broker": "avatrade",
+    "listed_as": "Ava Trade",
+    "website": "https://www.avatrade.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2022-09-07",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "etoro",
+    "listed_as": "eToro",
+    "website": "https://www.etoro.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2022-09-07",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "exness",
+    "listed_as": "Exness",
+    "website": "https://www.exness.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2022-09-07",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "fxtm",
+    "listed_as": "FXTM",
+    "website": "https://www.forextime.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2022-09-07",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "hfm",
+    "listed_as": "HotForex",
+    "website": "https://www.hotforex.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2022-09-07",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "ig",
+    "listed_as": "IG Markets",
+    "website": "https://www.ig.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2022-09-07",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "iq-option",
+    "listed_as": "IQ Option",
+    "website": "https://iq-option.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2022-09-07",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "xm",
+    "listed_as": "XM",
+    "website": "https://www.xm.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2022-09-07",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "xtb",
+    "listed_as": "XTB",
+    "website": "https://www.xtb.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2022-09-07",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "tickmill",
+    "listed_as": "Tickmill",
+    "website": "https://www.tickmill.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2023-02-10",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "vantage",
+    "listed_as": "Vantage Markets",
+    "website": "https://www.vantagemarkets.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2023-02-10",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "ironfx",
+    "listed_as": "Iron Fx",
+    "website": "https://www.ironfx.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2023-02-10",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "infinox",
+    "listed_as": "Infinox",
+    "website": "https://www.infinox.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2023-02-10",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "fp-markets",
+    "listed_as": "FP Markets",
+    "website": "https://www.fpmarkets.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2023-02-10",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "pepperstone",
+    "listed_as": "Pepperstone",
+    "website": "https://pepperstone.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2023-02-10",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "admirals",
+    "listed_as": "Admiral Market",
+    "website": "https://admiralmarkets.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2023-11-24",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "hfm",
+    "listed_as": "HF Markets",
+    "website": "https://www.hfm.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2023-11-24",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "pu-prime",
+    "listed_as": "PU Prime",
+    "website": "https://in.puprime.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2023-11-24",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   },
+   {
+    "broker": "thinkmarkets",
+    "listed_as": "Think Markets",
+    "website": "https://www.thinkmarkets.com",
+    "regulator": "Reserve Bank of India",
+    "list": "Alert List of unauthorised forex trading platforms",
+    "date": "2024-10-22",
+    "date_basis": "position in the list against RBI release dates",
+    "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+   }
+  ],
+  "MY": [
+   {
+    "broker": "taurex",
+    "listed_as": "Taurex",
+    "website": "https://www.tradetaurex.com/ | https://www.instagram.com/trade_taurex/ | https://www.facebook.com/tradetaurex | https://x.com/tradetaurex",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2025-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicensed capital market activities of dealing in securities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "plus500",
+    "listed_as": "Plus500 / Plus500 Trading",
+    "website": "https://www.plus500.com | https://play.google.com/store/apps/details?id=com.Plus500&hl=en",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2025-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicenced capital market activities of dealing in derivatives",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "eightcap",
+    "listed_as": "Eightcap",
+    "website": "https://www.eightcap.com/my/",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2025-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicensed capital market activities of dealing in securities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "ironfx",
+    "listed_as": "IronFX",
+    "website": "https://www.ironfx.com/en/ | https://www.instagram.com/ironfx/ | https://www.facebook.com/IronFX",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2025-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicensed capital market activities of dealing in securities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "ultima-markets",
+    "listed_as": "Ultima Markets",
+    "website": "https://www.ultimamarkets.com/ | https://play.google.com/store/apps/details?id=cn.com.ummarkets / | https://apps.apple.com/my/app/ultima-markets-global-trading/id1578659665",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2024-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicensed capital market activities of dealing in securities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "axi",
+    "listed_as": "AxiTrader",
+    "website": "https://www.axi.com/int/getting-started",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2024-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicensed capital market activities of dealing in securities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "hfm",
+    "listed_as": "HFM / HF Markets",
+    "website": "https://www.hftrade.com/ | https://www.hfm.com/ | https://www.facebook.com/hfmmalaysia/?brand_redir=132387390209896 |",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2024-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicensed capital market activities of dealing in securities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "tmgm",
+    "listed_as": "TMGM",
+    "website": "https://www.tmgm.com | https://www.facebook.com/myTMGM | https://www.facebook.com/tmgm.malaysia\u200b | https://t.me/TmgmMalaysia\u200b | https://tmgm-asia.com\u200b | https://tmgmsea.com\u200b | https://tmgmasia.com\u200b | ",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2022-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicensed capital market activities of dealing in securities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "pu-prime",
+    "listed_as": "PU Prime",
+    "website": "https://www.puprime.com/",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2022-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicensed capital market activities of dealing in securities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "avatrade",
+    "listed_as": "Avatrade",
+    "website": "https://www.avatrade.com.my/",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2021-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicensed capital market activities of dealing in securities and derivatives",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "mitrade",
+    "listed_as": "MiTrade",
+    "website": "https://www.mitrade.com/",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2021-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unregulated activities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "vantage",
+    "listed_as": "VantageFX /  Vantage Markets / Vantage Malaysia",
+    "website": "https://www.vantagefx.com | https://www.vantagemarkets.com/ | https://www.instagram.com/vantagemarkets.my/ | https://www.facebook.com/vantagemarkets.my | https://www.vtg-mkt.com/ms-my/ https://www.van",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2021-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unregulated activities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "fxpro",
+    "listed_as": "FxPro",
+    "website": "https://www.fxpro.com.my/ | https://www.fxpro.com/ | https://www.fxpro.investments",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2021-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unregulated activities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "fxtm",
+    "listed_as": "FXTM",
+    "website": "https://www.forextime.com/",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2021-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unlicensed activities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "infinox",
+    "listed_as": "Infinox",
+    "website": "https://www.infinox.bs/my/",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2021-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unregulated activities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "admirals",
+    "listed_as": "Admiral Markets / Admiral Markets Malaysia",
+    "website": "https://admiralmarkets.com/",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2020-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on unregulated activities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "tickmill",
+    "listed_as": "Tickmill",
+    "website": "https://www.tickmill.com/ms",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2020-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying on capital market activities of dealing in securities and derivatives",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "hfm",
+    "listed_as": "Hot Forex",
+    "website": "https://www.hotforex.com/sv/my/index.html",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2020-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "\u2022 Operating a recognized market without authorisation from the SC \u2022 Carrying out of the unlicensed capital market activities of dealing securities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "iq-option",
+    "listed_as": "IQ Option Ltd",
+    "website": "https://id-iqoption.com/traderoom I https://play.google.com/store/apps/details?id=com.iqoption&pcampaignid=web_share I https://apps.apple.com/gb/app/iq-option-trading-broker/id871125783 I https://iqop",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2020-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying out capital market activities of dealing in securities without the authorisation of the SC.",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   },
+   {
+    "broker": "xm",
+    "listed_as": "XM platform operated by Trading Point Holdings Ltd / XM Malaysia",
+    "website": "www.xm.com | https://www.xmfxbroker.com/ | https://www.xmglobal.com/",
+    "regulator": "Securities Commission Malaysia",
+    "list": "Investor Alert List",
+    "date": "2018-01-01",
+    "date_basis": "year shown on the list",
+    "remark": "Carrying out unlicensed capital market activities",
+    "url": "https://www.sc.com.my/regulation/enforcement/investor-alerts/sc-investor-alerts/investor-alert-list"
+   }
+  ]
+ }
+}

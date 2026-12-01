@@ -1,0 +1,140 @@
+{
+  "id": "trade-republic",
+  "name": "Trade Republic",
+  "listing_name": "Trade Republic",
+  "group_parent": "Trade Republic Bank GmbH",
+  "domains": [
+    "traderepublic.com"
+  ],
+  "founded": 2019,
+  "parent_status": {
+    "value": "bank",
+    "detail": "Trade Republic Bank GmbH is itself a licensed credit institution (full banking licence since Dec 2023), supervised by BaFin and Bundesbank; privately held",
+    "source": "https://traderepublic.com/"
+  },
+  "entities": [
+    {
+      "id": "tr-de",
+      "legal_name": "Trade Republic Bank GmbH",
+      "regulator": "BAFIN",
+      "licence_no": null,
+      "register_url": "https://portal.mvp.bafin.de/database/InstInfo/",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "German statutory deposit guarantee up to EUR 100,000 (cash) and statutory investor compensation",
+        "source": null
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://traderepublic.com/",
+      "note": "Trade Republic is only available to residents of EU/EEA countries it has launched in; no leveraged FX/CFD product."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://traderepublic.com/",
+      "note": "Trade Republic is only available to residents of EU/EEA countries it has launched in; no leveraged FX/CFD product."
+    },
+    "ZA": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://traderepublic.com/",
+      "note": "Trade Republic is only available to residents of EU/EEA countries it has launched in; no leveraged FX/CFD product."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://traderepublic.com/",
+      "note": "Trade Republic is only available to residents of EU/EEA countries it has launched in; no leveraged FX/CFD product."
+    },
+    "ID": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://traderepublic.com/",
+      "note": "Trade Republic is only available to residents of EU/EEA countries it has launched in; no leveraged FX/CFD product."
+    },
+    "MY": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://traderepublic.com/",
+      "note": "Trade Republic is only available to residents of EU/EEA countries it has launched in; no leveraged FX/CFD product."
+    },
+    "VN": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://traderepublic.com/",
+      "note": "Trade Republic is only available to residents of EU/EEA countries it has launched in; no leveraged FX/CFD product."
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://traderepublic.com/",
+      "note": "Trade Republic is only available to residents of EU/EEA countries it has launched in; no leveraged FX/CFD product."
+    },
+    "MX": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://traderepublic.com/",
+      "note": "Trade Republic is only available to residents of EU/EEA countries it has launched in; no leveraged FX/CFD product."
+    },
+    "CO": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://traderepublic.com/",
+      "note": "Trade Republic is only available to residents of EU/EEA countries it has launched in; no leveraged FX/CFD product."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Trade Republic account",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": false,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": "de.traderepublic.app",
+      "demo_free": false,
+      "products": {
+        "fx_majors": false,
+        "indices": false,
+        "gold": false
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": null,
+      "digital_onboarding": true,
+      "support_languages": [
+        "de",
+        "en",
+        "fr",
+        "es",
+        "it",
+        "nl"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {},
+    "sources": {
+      "fees": "https://traderepublic.com/",
+      "payments": "https://traderepublic.com/",
+      "accounts": "https://traderepublic.com/"
+    }
+  },
+  "signals": [],
+  "notes": "German neobroker/bank: stocks, ETFs, bonds, crypto, exchange-traded derivatives (warrants/knock-outs issued by partner banks), savings plans and a current account. No leveraged FX/CFD account, so eurusd_allin_pips is null and the fx/indices/gold flags are false. Not available to residents of any of the 10 countries in scope (EU/EEA only). EUR 1 flat external cost per trade. BaFin institution ID not recorded. No sanctions since Dec 2023 established in this session (not searched exhaustively). Second pass (no web search was available; search budget exhausted): no change (serves none of the 10 countries); all offer fields are from prior knowledge.",
+  "observed": "2026-12-01"
+}

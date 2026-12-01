@@ -1,0 +1,284 @@
+{
+  "id": "oanda",
+  "name": "OANDA",
+  "listing_name": "OANDA",
+  "group_parent": "FTMO (owner of OANDA Global Corporation since 1 December 2025; previously CVC Asia Fund IV)",
+  "domains": [
+    "oanda.com"
+  ],
+  "founded": 1996,
+  "parent_status": {
+    "value": "none",
+    "detail": "Owned by FTMO, a privately held prop-trading group; acquisition from CVC closed 1 Dec 2025",
+    "source": "https://www.oanda.com/group/press-release/oanda-acquired-by-ftmo/"
+  },
+  "entities": [
+    {
+      "id": "oanda-ogm",
+      "legal_name": "OANDA Global Markets Ltd",
+      "regulator": "FSC_BVI",
+      "licence_no": "SIBA/L/20/1130",
+      "register_url": "https://www.bvifsc.vg/regulated-entities",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "oanda-us",
+      "legal_name": "OANDA Corporation",
+      "regulator": "CFTC_NFA",
+      "licence_no": "0325821",
+      "register_url": "https://www.nfa.futures.org/BasicNet/",
+      "segregation": null,
+      "negative_balance_protection": false,
+      "compensation": {
+        "value": false,
+        "detail": "No compensation scheme for US retail forex",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "oanda-uk",
+      "legal_name": "OANDA Europe Limited",
+      "regulator": "FCA",
+      "licence_no": "542574",
+      "register_url": "https://register.fca.org.uk/s/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "UK FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "oanda-au",
+      "legal_name": "OANDA Australia Pty Ltd",
+      "regulator": "ASIC",
+      "licence_no": "412981",
+      "register_url": "https://connectonline.asic.gov.au/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme for CFD clients in Australia",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "oanda-eu",
+      "legal_name": "OANDA TMS Brokers S.A.",
+      "regulator": "KNF",
+      "licence_no": null,
+      "register_url": "https://www.knf.gov.pl/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Polish investor compensation scheme (KDPW)",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "oanda-sg",
+      "legal_name": "OANDA Asia Pacific Pte Ltd",
+      "regulator": "MAS",
+      "licence_no": null,
+      "register_url": "https://eservices.mas.gov.sg/fid",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "oanda-ca",
+      "legal_name": "OANDA (Canada) Corporation ULC",
+      "regulator": "CIRO",
+      "licence_no": null,
+      "register_url": "https://www.ciro.ca/",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "Canadian Investor Protection Fund (CIPF)",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "oanda-jp",
+      "legal_name": "OANDA Japan Inc.",
+      "regulator": "FSA_JP",
+      "licence_no": null,
+      "register_url": "https://www.fsa.go.jp/",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://help.oanda.com/bvi/en/faqs/eligible-ogm-countries-bvi.htm",
+      "note": "Not on OANDA Global Markets' published list of eligible countries of residence (Chile, Colombia, Hong Kong, Indonesia, Macao, Malaysia, Mexico, Philippines, Taiwan); no other OANDA division serves this country."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://help.oanda.com/bvi/en/faqs/eligible-ogm-countries-bvi.htm",
+      "note": "Not on OANDA Global Markets' published list of eligible countries of residence (Chile, Colombia, Hong Kong, Indonesia, Macao, Malaysia, Mexico, Philippines, Taiwan); no other OANDA division serves this country."
+    },
+    "ZA": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://help.oanda.com/bvi/en/faqs/eligible-ogm-countries-bvi.htm",
+      "note": "Not on OANDA Global Markets' published list of eligible countries of residence (Chile, Colombia, Hong Kong, Indonesia, Macao, Malaysia, Mexico, Philippines, Taiwan); no other OANDA division serves this country."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://help.oanda.com/bvi/en/faqs/eligible-ogm-countries-bvi.htm",
+      "note": "Not on OANDA Global Markets' published list of eligible countries of residence (Chile, Colombia, Hong Kong, Indonesia, Macao, Malaysia, Mexico, Philippines, Taiwan); no other OANDA division serves this country."
+    },
+    "ID": {
+      "entity": "oanda-ogm",
+      "confidence": "high",
+      "evidence": "https://help.oanda.com/bvi/en/faqs/eligible-ogm-countries-bvi.htm",
+      "note": "On OANDA Global Markets Ltd's published list of eligible countries of residence."
+    },
+    "MY": {
+      "entity": "oanda-ogm",
+      "confidence": "high",
+      "evidence": "https://help.oanda.com/bvi/en/faqs/eligible-ogm-countries-bvi.htm",
+      "note": "On OANDA Global Markets Ltd's published list of eligible countries of residence."
+    },
+    "VN": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://help.oanda.com/bvi/en/faqs/eligible-ogm-countries-bvi.htm",
+      "note": "Not on OANDA Global Markets' published list of eligible countries of residence (Chile, Colombia, Hong Kong, Indonesia, Macao, Malaysia, Mexico, Philippines, Taiwan); no other OANDA division serves this country. (A Vietnamese-language help page exists, but Vietnam is not on the list in any language version seen.)"
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://help.oanda.com/bvi/en/faqs/eligible-ogm-countries-bvi.htm",
+      "note": "Not on OANDA Global Markets' published list of eligible countries of residence (Chile, Colombia, Hong Kong, Indonesia, Macao, Malaysia, Mexico, Philippines, Taiwan); no other OANDA division serves this country. CVM warned in 2022 that OANDA Global Markets Ltd is not authorised in Brazil."
+    },
+    "MX": {
+      "entity": "oanda-ogm",
+      "confidence": "high",
+      "evidence": "https://help.oanda.com/bvi/en/faqs/eligible-ogm-countries-bvi.htm",
+      "note": "On OANDA Global Markets Ltd's published list of eligible countries of residence."
+    },
+    "CO": {
+      "entity": "oanda-ogm",
+      "confidence": "high",
+      "evidence": "https://help.oanda.com/bvi/en/faqs/eligible-ogm-countries-bvi.htm",
+      "note": "On OANDA Global Markets Ltd's published list of eligible countries of residence."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 0,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": null,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "TradingView",
+        "Proprietary"
+      ],
+      "ios_app_id": "370922777",
+      "android_package": "com.oanda.fxtrade",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "id",
+        "ms",
+        "vi",
+        "th",
+        "zh"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": "https://help.oanda.com/bvi/en/faqs/open-account-requirements-bvi.htm"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "CVM",
+      "country": "BR",
+      "date": "2022-01-01",
+      "target": "OANDA Global Markets Ltd",
+      "summary": "Brazil's CVM warned (2022) that OANDA Global Markets Ltd is not authorised to intermediate securities / offer forex to Brazilian residents. Year 2022 from the CVM URL; exact day not confirmed.",
+      "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2022/cvm-alerta-para-atuacao-irregular-de-oanda-global-markets-ltd-no-mercado-forex"
+    }
+  ],
+  "notes": "For the 10 countries only OANDA Global Markets Ltd (BVI FSC SIBA/L/20/1130, company no. 2026433) is relevant: its help centre lists eligible residences as Chile, Colombia, Hong Kong, Indonesia, Macao, Malaysia, Mexico, Philippines and Taiwan (some language versions add Thailand). So ID, MY, MX, CO are served by the BVI entity; NG, KE, ZA, IN, VN, BR are not served. The list was read from search snippets on 2026-12-01, not the live page. Ownership: FTMO completed its acquisition of OANDA from CVC on 1 Dec 2025. The CVM signal is dated 2022-01-01 as a placeholder for 2022 (exact day not confirmed). Lead not recorded as a signal: the SC Malaysia Investor Alert List update of 20 Oct 2020 lists 'Oanda Malaysia Corporation' (https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-20102020) - that name matches no OANDA group entity and may be an impersonator, so its type (unauthorised vs clone) could not be determined; a reviewer should check because Malaysia is a served country. An IOSCO I-SCAN entry also exists for 'OANDA Global Markets Ltd' (https://www.iosco.org/i-scan/?id=35908; issuing regulator not read - possibly the CVM item). Regulator reference numbers for the Singapore, Poland, Canada and Japan entities not established (null). Offer: no minimum deposit and spread-only Standard pricing from prior knowledge; typical EURUSD spread for the BVI entity not established (null); inactivity fee applies only after 12 months without trading; withdrawal fees depend on method and number of withdrawals per month (null). The BVI entity has run trading-volume-linked bonus promotions in Asia; current terms not verified (deposit_bonus_lockin null). App identifiers are from a third-party app index (OANDA's main trading app); verify. Web search budget ran out before all checks were finished. SECOND PASS (offer data): no web searches were available in this pass (shared search budget exhausted), so no broker-domain source was seen; offer fields from prior knowledge rather than a source: account_name, min_deposit_usd, deposit_fee, inactivity_fee_first_12m, platforms, demo_free, products, execution_policy_published, live_chat, digital_onboarding (support_languages from help.oanda.com/bvi language versions seen in search; app ids from a third-party app index). All other offer fields remain null because they did not meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

@@ -1,0 +1,12 @@
+{
+  "NG": {"name": "Nigeria", "slug": "nigeria", "region": "Africa", "languages": ["en"], "regulator": "SEC_NG", "home_list": null},
+  "KE": {"name": "Kenya", "slug": "kenya", "region": "Africa", "languages": ["en", "sw"], "regulator": "CMA_KE", "home_list": null},
+  "ZA": {"name": "South Africa", "slug": "south-africa", "region": "Africa", "languages": ["en", "af", "zu"], "regulator": "FSCA", "home_list": null},
+  "IN": {"name": "India", "slug": "india", "region": "Asia", "languages": ["en", "hi"], "regulator": "SEBI", "home_list": "RBI_ALERT"},
+  "ID": {"name": "Indonesia", "slug": "indonesia", "region": "Asia", "languages": ["id"], "regulator": "BAPPEBTI", "home_list": null},
+  "MY": {"name": "Malaysia", "slug": "malaysia", "region": "Asia", "languages": ["ms", "en"], "regulator": "SC_MY", "home_list": "SC_MY_ALERT"},
+  "VN": {"name": "Vietnam", "slug": "vietnam", "region": "Asia", "languages": ["vi"], "regulator": "SSC_VN", "home_list": null},
+  "BR": {"name": "Brazil", "slug": "brazil", "region": "Latin America", "languages": ["pt"], "regulator": "CVM", "home_list": null},
+  "MX": {"name": "Mexico", "slug": "mexico", "region": "Latin America", "languages": ["es"], "regulator": "CNBV", "home_list": null},
+  "CO": {"name": "Colombia", "slug": "colombia", "region": "Latin America", "languages": ["es"], "regulator": "SFC_CO", "home_list": null}
+}

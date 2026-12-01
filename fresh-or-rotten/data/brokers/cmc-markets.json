@@ -1,0 +1,197 @@
+{
+  "id": "cmc-markets",
+  "name": "CMC Markets",
+  "listing_name": "CMC Markets",
+  "group_parent": "CMC Markets plc",
+  "domains": [
+    "cmcmarkets.com"
+  ],
+  "founded": 1989,
+  "parent_status": {
+    "value": "listed",
+    "detail": "LSE: CMCX",
+    "source": "https://www.cmcmarkets.com/group/"
+  },
+  "entities": [
+    {
+      "id": "cmc-bm",
+      "legal_name": "CMC Markets Bermuda Ltd",
+      "regulator": "BMA",
+      "licence_no": null,
+      "register_url": "https://www.bma.bm/regulated-entities",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No investor compensation scheme named for the Bermuda entity (third-party reading of its terms); no statutory scheme in Bermuda",
+        "source": "https://www.cmcmarkets.com/en/client-disclosures"
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "cmc-bm",
+      "confidence": "low",
+      "evidence": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-opens-bermuda-office-to-expand-global-reach",
+      "note": "CMC Markets Bermuda Ltd (BMA-licensed since March 2025) is CMC's entity for regions its other hubs do not serve; acceptance of residents of this country was not verified."
+    },
+    "KE": {
+      "entity": "cmc-bm",
+      "confidence": "low",
+      "evidence": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-opens-bermuda-office-to-expand-global-reach",
+      "note": "CMC Markets Bermuda Ltd (BMA-licensed since March 2025) is CMC's entity for regions its other hubs do not serve; acceptance of residents of this country was not verified."
+    },
+    "ZA": {
+      "entity": "cmc-bm",
+      "confidence": "low",
+      "evidence": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-opens-bermuda-office-to-expand-global-reach",
+      "note": "CMC Markets Bermuda Ltd (BMA-licensed since March 2025) is CMC's entity for regions its other hubs do not serve; acceptance of residents of this country was not verified."
+    },
+    "IN": {
+      "entity": "cmc-bm",
+      "confidence": "low",
+      "evidence": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-opens-bermuda-office-to-expand-global-reach",
+      "note": "CMC Markets Bermuda Ltd (BMA-licensed since March 2025) is CMC's entity for regions its other hubs do not serve; acceptance of residents of this country was not verified. Not authorised in India."
+    },
+    "ID": {
+      "entity": "cmc-bm",
+      "confidence": "low",
+      "evidence": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-opens-bermuda-office-to-expand-global-reach",
+      "note": "CMC Markets Bermuda Ltd (BMA-licensed since March 2025) is CMC's entity for regions its other hubs do not serve; acceptance of residents of this country was not verified."
+    },
+    "MY": {
+      "entity": "cmc-bm",
+      "confidence": "low",
+      "evidence": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-opens-bermuda-office-to-expand-global-reach",
+      "note": "A third-party comparison site states Malaysian residents open accounts with CMC Markets Bermuda; not confirmed on a CMC-owned page."
+    },
+    "VN": {
+      "entity": "cmc-bm",
+      "confidence": "low",
+      "evidence": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-opens-bermuda-office-to-expand-global-reach",
+      "note": "CMC Markets Bermuda Ltd (BMA-licensed since March 2025) is CMC's entity for regions its other hubs do not serve; acceptance of residents of this country was not verified."
+    },
+    "BR": {
+      "entity": "cmc-bm",
+      "confidence": "low",
+      "evidence": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-opens-bermuda-office-to-expand-global-reach",
+      "note": "CMC Markets Bermuda Ltd (BMA-licensed since March 2025) is CMC's entity for regions its other hubs do not serve; acceptance of residents of this country was not verified."
+    },
+    "MX": {
+      "entity": "cmc-bm",
+      "confidence": "low",
+      "evidence": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-opens-bermuda-office-to-expand-global-reach",
+      "note": "CMC Markets Bermuda Ltd (BMA-licensed since March 2025) is CMC's entity for regions its other hubs do not serve; acceptance of residents of this country was not verified."
+    },
+    "CO": {
+      "entity": "cmc-bm",
+      "confidence": "low",
+      "evidence": "https://www.cmcmarkets.com/group/press-releases/cmc-markets-opens-bermuda-office-to-expand-global-reach",
+      "note": "CMC Markets Bermuda Ltd (BMA-licensed since March 2025) is CMC's entity for regions its other hubs do not serve; acceptance of residents of this country was not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "CFD account",
+      "min_deposit_usd": 0,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary",
+        "MT4"
+      ],
+      "ios_app_id": null,
+      "android_package": "com.cmcmarkets.android.cfd",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.cmcmarkets.com/en",
+      "payments": "https://www.cmcmarkets.com/en",
+      "accounts": "https://www.cmcmarkets.com/en"
+    }
+  },
+  "signals": [],
+  "notes": "The only CMC entity plausibly serving the 10 countries is CMC Markets Bermuda Ltd (BMA standard investment business licence and Class F digital asset business licence, per third-party reporting and CMC's client disclosures page); no licence number is published in the sources seen, so licence_no is null. Other entities: CMC Markets UK plc / CMC Spreadbet plc (FCA), CMC Markets Germany GmbH (BaFin), CMC Markets Asia Pacific Pty Ltd (ASIC), CMC Markets Singapore Pte Ltd (MAS), CMC Markets Canada (CIRO), CMC Markets NZ, CMC Markets Middle East (DFSA). Which of the 10 countries the Bermuda entity actually accepts could not be established - every 'serves' row is low confidence and should be checked against the sign-up country list. Negative balance protection for retail clients under BMA rules is per CMC's own disclosures (via search result). Offer figures from prior knowledge of the group, not verified for Bermuda: no minimum deposit, no deposit/withdrawal fees, inactivity fee only after 12 months, EURUSD minimum spread about 0.5 pips (typical value not established, so null); MT5/TradingView availability not confirmed. No regulator fine found for 2024-2026 in one search (an Australian customer-remediation charge after an industry-wide ASIC CFD review was reported, not a fine). Web-search budget ran out. SECOND PASS (offer data): no web searches were possible (shared search budget exhausted), so nothing was added from a source in this pass; all filled offer.default values are from prior knowledge. Fields left null are ones where recollection was not firm enough to meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

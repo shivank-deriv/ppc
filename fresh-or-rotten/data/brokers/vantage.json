@@ -1,0 +1,284 @@
+{
+  "id": "vantage",
+  "name": "Vantage",
+  "listing_name": "Vantage",
+  "group_parent": "Vantage Group",
+  "domains": [
+    "vantagemarkets.com"
+  ],
+  "founded": 2009,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "vantage-vu",
+      "legal_name": "Vantage Global Limited",
+      "regulator": "VFSC",
+      "licence_no": "700271",
+      "register_url": "https://www.vfsc.vu/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "vantage-ky",
+      "legal_name": "Vantage International Group Limited",
+      "regulator": "CIMA",
+      "licence_no": "1383491",
+      "register_url": "https://www.cima.ky/search-entities-cima",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "vantage-za",
+      "legal_name": "Vantage Markets (Pty) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "51268",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "vantage-au",
+      "legal_name": "Vantage Global Prime Pty Ltd",
+      "regulator": "ASIC",
+      "licence_no": "428901",
+      "register_url": "https://connectonline.asic.gov.au/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme for CFD clients in Australia; AFCA dispute resolution only",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "vantage-uk",
+      "legal_name": "Vantage Global Prime LLP",
+      "regulator": "FCA",
+      "licence_no": "590299",
+      "register_url": "https://register.fca.org.uk/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "vantage-vu",
+      "confidence": "low",
+      "evidence": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
+      "note": "vantagemarkets.com states that accounts opened on the site are with Vantage Global Limited (VFSC, registration 700271). Some regions are handled by Vantage International Group Limited (CIMA 1383491); not verified per country."
+    },
+    "KE": {
+      "entity": "vantage-vu",
+      "confidence": "low",
+      "evidence": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
+      "note": "vantagemarkets.com states that accounts opened on the site are with Vantage Global Limited (VFSC, registration 700271). Some regions are handled by Vantage International Group Limited (CIMA 1383491); not verified per country."
+    },
+    "ZA": {
+      "entity": "vantage-za",
+      "confidence": "low",
+      "evidence": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
+      "note": "Vantage Markets (Pty) Ltd holds FSCA FSP 51268 and there is an en-za site; not verified that South African clients contract with it rather than Vantage Global Limited."
+    },
+    "IN": {
+      "entity": "vantage-vu",
+      "confidence": "low",
+      "evidence": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
+      "note": "vantagemarkets.com states that accounts opened on the site are with Vantage Global Limited (VFSC, registration 700271). Some regions are handled by Vantage International Group Limited (CIMA 1383491); not verified per country. Vantage Markets is on the RBI Alert List."
+    },
+    "ID": {
+      "entity": "vantage-vu",
+      "confidence": "low",
+      "evidence": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
+      "note": "vantagemarkets.com states that accounts opened on the site are with Vantage Global Limited (VFSC, registration 700271). Some regions are handled by Vantage International Group Limited (CIMA 1383491); not verified per country."
+    },
+    "MY": {
+      "entity": "vantage-vu",
+      "confidence": "low",
+      "evidence": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
+      "note": "vantagemarkets.com states that accounts opened on the site are with Vantage Global Limited (VFSC, registration 700271). Some regions are handled by Vantage International Group Limited (CIMA 1383491); not verified per country."
+    },
+    "VN": {
+      "entity": "vantage-vu",
+      "confidence": "low",
+      "evidence": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
+      "note": "vantagemarkets.com states that accounts opened on the site are with Vantage Global Limited (VFSC, registration 700271). Some regions are handled by Vantage International Group Limited (CIMA 1383491); not verified per country."
+    },
+    "BR": {
+      "entity": "vantage-vu",
+      "confidence": "low",
+      "evidence": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
+      "note": "vantagemarkets.com states that accounts opened on the site are with Vantage Global Limited (VFSC, registration 700271). Some regions are handled by Vantage International Group Limited (CIMA 1383491); not verified per country."
+    },
+    "MX": {
+      "entity": "vantage-vu",
+      "confidence": "low",
+      "evidence": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
+      "note": "vantagemarkets.com states that accounts opened on the site are with Vantage Global Limited (VFSC, registration 700271). Some regions are handled by Vantage International Group Limited (CIMA 1383491); not verified per country."
+    },
+    "CO": {
+      "entity": "vantage-vu",
+      "confidence": "low",
+      "evidence": "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage",
+      "note": "vantagemarkets.com states that accounts opened on the site are with Vantage Global Limited (VFSC, registration 700271). Some regions are handled by Vantage International Group Limited (CIMA 1383491); not verified per country."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard STP",
+      "min_deposit_usd": 50,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "TradingView",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": "cn.com.vau",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "id",
+        "vi",
+        "pt",
+        "es",
+        "ms",
+        "ar",
+        "zh",
+        "th",
+        "fr"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": [
+          "Local bank transfer (IDR)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": [
+          "Local bank transfer (MYR)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": [
+          "Local bank transfer (VND)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://global.vantagehelpcenter.com/hc/en-us/articles/10570797700751-What-is-the-minimum-and-maximum-amount-I-can-deposit",
+      "payments": null,
+      "accounts": "https://www.vantagemarkets.com/trading/"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Reserve Bank of India",
+      "country": "IN",
+      "date": "2023-11-24",
+      "target": "Vantage Markets",
+      "summary": "Named on the RBI Alert List of entities not authorised to deal in forex or operate electronic forex trading platforms in India. Appears in the list version updated 24 November 2023; the exact date it was first added was not confirmed.",
+      "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+    }
+  ],
+  "notes": "eurusd_allin_pips null: only the advertised 'from 1.0' Standard STP figure is known. Vantage Global Limited runs deposit-bonus (credit) promotions (e.g. 50% welcome bonus, see vantagemarkets.com/promotions); terms not reviewed, so deposit_bonus_lockin is null. VFSC number 700271 confirmed on Vantage's own PAMM agreement and bonus terms. A DFSA entity (Vantage Capital Markets (Dubai) Limited, F006487) also exists. Withdrawal processing time, minimum withdrawal and iOS app id not confirmed. No SC Malaysia, CVM, CNBV or SFC Colombia entries found in search results (not proof of absence). Pass 2 (offer fill, no web searches available: budget exhausted): offer fields from prior knowledge rather than a source seen in this pass: swap_free, withdrawal_fee, deposit_fee, inactivity_fee_first_12m, platforms, android_package, demo_free, products, live_chat, digital_onboarding, support_languages, by_country local_methods (min_deposit_usd seen on vantagemarkets.com in pass 1).",
+  "observed": "2026-12-01"
+}

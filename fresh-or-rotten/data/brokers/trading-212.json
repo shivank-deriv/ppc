@@ -1,0 +1,201 @@
+{
+  "id": "trading-212",
+  "name": "Trading 212",
+  "listing_name": "Trading 212",
+  "group_parent": "Trading 212 Group Limited",
+  "domains": [
+    "trading212.com"
+  ],
+  "founded": 2004,
+  "parent_status": {
+    "value": "audited",
+    "detail": "Privately held; UK group companies file audited accounts at Companies House",
+    "source": "https://find-and-update.company-information.service.gov.uk/search/companies?q=trading+212"
+  },
+  "entities": [
+    {
+      "id": "t212-uk",
+      "legal_name": "Trading 212 UK Limited",
+      "regulator": "FCA",
+      "licence_no": "609146",
+      "register_url": "https://register.fca.org.uk/s/search?q=609146&type=Companies",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "t212-cy",
+      "legal_name": "Trading 212 Markets Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "398/21",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "t212-bg",
+      "legal_name": "Trading 212 Ltd",
+      "regulator": "EU_OTHER",
+      "licence_no": "RG-03-0237",
+      "register_url": "https://www.fsc.bg/en/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Bulgarian Investor Compensation Fund, up to EUR 20,000",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "t212-au",
+      "legal_name": "Trading 212 AU Pty Ltd",
+      "regulator": "ASIC",
+      "licence_no": "541122",
+      "register_url": "https://connectonline.asic.gov.au/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme in Australia",
+        "source": null
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish from Trading 212's own supported-countries list (help centre article not readable); third-party lists conflict. Treat as unknown, not as confirmed unavailable."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish from Trading 212's own supported-countries list (help centre article not readable); third-party lists conflict. Treat as unknown, not as confirmed unavailable."
+    },
+    "ZA": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish from Trading 212's own supported-countries list (help centre article not readable); third-party lists conflict. Treat as unknown, not as confirmed unavailable."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish from Trading 212's own supported-countries list (help centre article not readable); third-party lists conflict. Treat as unknown, not as confirmed unavailable. Sources conflict specifically on India."
+    },
+    "ID": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish from Trading 212's own supported-countries list (help centre article not readable); third-party lists conflict. Treat as unknown, not as confirmed unavailable."
+    },
+    "MY": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish from Trading 212's own supported-countries list (help centre article not readable); third-party lists conflict. Treat as unknown, not as confirmed unavailable. Sources conflict specifically on Malaysia."
+    },
+    "VN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish from Trading 212's own supported-countries list (help centre article not readable); third-party lists conflict. Treat as unknown, not as confirmed unavailable."
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Could not establish from Trading 212's own supported-countries list (help centre article not readable); third-party lists conflict. Treat as unknown, not as confirmed unavailable."
+    },
+    "MX": {
+      "entity": "t212-uk",
+      "confidence": "low",
+      "evidence": "https://helpcentre.trading212.com/hc/en-us/sections/360002126918-Opening-an-account",
+      "note": "A third-party summary of the supported-countries list (Oct 2026) says Mexico is accepted through the UK entity; not verified on Trading 212's own page."
+    },
+    "CO": {
+      "entity": "t212-uk",
+      "confidence": "low",
+      "evidence": "https://helpcentre.trading212.com/hc/en-us/sections/360002126918-Opening-an-account",
+      "note": "A third-party summary of the supported-countries list (Oct 2026) says Colombia is accepted through the UK entity; not verified on Trading 212's own page."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Trading 212 CFD (also Invest for real stocks/ETFs)",
+      "min_deposit_usd": 10,
+      "eurusd_allin_pips": null,
+      "swap_free": false,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary"
+      ],
+      "ios_app_id": "566325832",
+      "android_package": "com.avuscapital.trading212",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "it",
+        "pl",
+        "bg",
+        "ro",
+        "nl"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.trading212.com/terms/cfd",
+      "payments": "https://helpcentre.trading212.com/",
+      "accounts": "https://www.trading212.com/"
+    }
+  },
+  "signals": [],
+  "notes": "Primarily a UK/EU stock-investing app (Invest, Stocks ISA) with a separate CFD account; FX and index CFDs are spread-only, typical EURUSD spread not established. Biggest gap: which of the 10 countries are accepted. Trading 212 publishes a 'What are the supported countries?' help-centre article that could not be read here; entity=null rows mean UNKNOWN, a reviewer should check that article or the sign-up form. Non-EEA clients, where accepted, are reported to contract with Trading 212 UK Ltd (FSCS eligibility for non-UK residents should be checked). Card/e-wallet deposits into Invest above a cumulative threshold carry a 0.7% fee; CFD deposits are free. No regulator sanctions found for Dec 2023 onward in the searches run. Brand dates to 2004 (as Avus Capital, Bulgaria); UK entity authorised later. Second pass (no web search was available; search budget exhausted): all offer.default fields are from prior knowledge (CFD account minimum about 10 in account currency, Invest about 1; no swap-free/Islamic account; no withdrawal or inactivity fee; proprietary platform; app identifiers), as is local_currency_account=false for MX/CO (no MXN or COP account currency). EURUSD typical spread, processing time and local methods not established.",
+  "observed": "2026-12-01"
+}

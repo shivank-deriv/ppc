@@ -1,0 +1,281 @@
+{
+  "id": "doo-prime",
+  "name": "Doo Prime",
+  "listing_name": "Doo Group",
+  "group_parent": "Doo Group (Doo Holding Group)",
+  "domains": [
+    "dooprime.com"
+  ],
+  "founded": 2014,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held group",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "doo-vu",
+      "legal_name": "D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited)",
+      "regulator": "VFSC",
+      "licence_no": "700238",
+      "register_url": "https://www.vfsc.vu/financial-dealers-licensee-list/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "doo-mu",
+      "legal_name": "Doo Prime Mauritius Limited",
+      "regulator": "FSC_MU",
+      "licence_no": "C119023907",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "doo-sc",
+      "legal_name": "Doo Prime Seychelles Limited",
+      "regulator": "FSA_SC",
+      "licence_no": "SD090",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "low"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "doo-vu",
+      "confidence": "low",
+      "evidence": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited",
+      "note": "No local entity. Doo Prime / D Prime international retail clients are understood to contract with D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited, VFSC 700238); the Mauritius and Seychelles entities may be used for some regions. Routing and acceptance for this country not confirmed from the client agreement."
+    },
+    "KE": {
+      "entity": "doo-vu",
+      "confidence": "low",
+      "evidence": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited",
+      "note": "No local entity. Doo Prime / D Prime international retail clients are understood to contract with D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited, VFSC 700238); the Mauritius and Seychelles entities may be used for some regions. Routing and acceptance for this country not confirmed from the client agreement."
+    },
+    "ZA": {
+      "entity": "doo-vu",
+      "confidence": "low",
+      "evidence": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited",
+      "note": "No local entity. Doo Prime / D Prime international retail clients are understood to contract with D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited, VFSC 700238); the Mauritius and Seychelles entities may be used for some regions. Routing and acceptance for this country not confirmed from the client agreement."
+    },
+    "IN": {
+      "entity": "doo-vu",
+      "confidence": "low",
+      "evidence": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited",
+      "note": "No local entity. Doo Prime / D Prime international retail clients are understood to contract with D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited, VFSC 700238); the Mauritius and Seychelles entities may be used for some regions. Routing and acceptance for this country not confirmed from the client agreement."
+    },
+    "ID": {
+      "entity": "doo-vu",
+      "confidence": "low",
+      "evidence": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited",
+      "note": "No local entity. Doo Prime / D Prime international retail clients are understood to contract with D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited, VFSC 700238); the Mauritius and Seychelles entities may be used for some regions. Routing and acceptance for this country not confirmed from the client agreement."
+    },
+    "MY": {
+      "entity": "doo-vu",
+      "confidence": "low",
+      "evidence": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited",
+      "note": "No local entity. Doo Prime / D Prime international retail clients are understood to contract with D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited, VFSC 700238); the Mauritius and Seychelles entities may be used for some regions. Routing and acceptance for this country not confirmed from the client agreement."
+    },
+    "VN": {
+      "entity": "doo-vu",
+      "confidence": "low",
+      "evidence": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited",
+      "note": "No local entity. Doo Prime / D Prime international retail clients are understood to contract with D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited, VFSC 700238); the Mauritius and Seychelles entities may be used for some regions. Routing and acceptance for this country not confirmed from the client agreement."
+    },
+    "BR": {
+      "entity": "doo-vu",
+      "confidence": "low",
+      "evidence": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited",
+      "note": "No local entity. Doo Prime / D Prime international retail clients are understood to contract with D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited, VFSC 700238); the Mauritius and Seychelles entities may be used for some regions. Routing and acceptance for this country not confirmed from the client agreement."
+    },
+    "MX": {
+      "entity": "doo-vu",
+      "confidence": "low",
+      "evidence": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited",
+      "note": "No local entity. Doo Prime / D Prime international retail clients are understood to contract with D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited, VFSC 700238); the Mauritius and Seychelles entities may be used for some regions. Routing and acceptance for this country not confirmed from the client agreement."
+    },
+    "CO": {
+      "entity": "doo-vu",
+      "confidence": "low",
+      "evidence": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited",
+      "note": "No local entity. Doo Prime / D Prime international retail clients are understood to contract with D Prime Vanuatu Limited (formerly Doo Prime Vanuatu Limited, VFSC 700238); the Mauritius and Seychelles entities may be used for some regions. Routing and acceptance for this country not confirmed from the client agreement."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "STP",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "TradingView",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "zh",
+        "vi",
+        "th",
+        "ms",
+        "id",
+        "ko",
+        "es",
+        "pt",
+        "ar"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": [
+          "Local online banking / local bank transfer"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": [
+          "Local online banking / local bank transfer"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": [
+          "Local online banking / local bank transfer"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.dooprime.com/",
+      "payments": "https://www.dooprime.com/",
+      "accounts": "https://www.dooprime.com/"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "SC Malaysia",
+      "country": "MY",
+      "date": "2021-01-08",
+      "target": "DooPrime Malaysia",
+      "summary": "'DooPrime Malaysia' was added to the Securities Commission Malaysia Investor Alert List (update as at 8 Jan 2021); current status on the live list not re-checked.",
+      "url": "https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-812021"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Japan FSA",
+      "country": "JP",
+      "date": "2024-07-24",
+      "target": "Doo Prime",
+      "summary": "Japan's Financial Services Agency (Kanto Local Finance Bureau) issued a warning to Doo Prime for carrying on financial instruments business without registration; published on IOSCO I-SCAN on 2024-08-06.",
+      "url": "https://www.iosco.org/i-scan/?id=33902"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Japan FSA",
+      "country": "JP",
+      "date": null,
+      "target": "D Prime Vanuatu Limited",
+      "summary": "Kanto Local Finance Bureau notice on D Prime Vanuatu Limited operating without registration, noting the 'D Prime' name is similar to 'Doo Prime' warned on 24 July 2024; exact date not captured.",
+      "url": "https://lfb.mof.go.jp/kantou/rizai/pagekthp033000432.html"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "FCA",
+      "country": "GB",
+      "date": null,
+      "target": "D Prime Vanuatu Limited (dooprime.com, int.dprimecenter.org)",
+      "summary": "UK FCA warning that D Prime Vanuatu Limited may be providing or promoting financial services in the UK without permission; exact publication date not captured.",
+      "url": "https://www.fca.org.uk/news/warnings/d-prime-vanuatu-limited"
+    }
+  ],
+  "notes": "Listing name is the group (Doo Group); the retail FX/CFD brand is Doo Prime, rebranded 'D Prime' in August 2025 (Finance Magnates). Current primary D Prime domain not established; dooprime.com is the domain named in the FCA warning. Seychelles licence SD090 comes from a third-party table only (confidence low). The group also has entities with tier-1 licences (e.g. Doo Clearing in the UK, Doo Financial in Australia) that do not onboard Doo Prime retail clients and are not listed. Account types are Cent, STP and ECN; minimum deposit (reviews say 5 to 100 USD) and EURUSD cost (reviews say about 1.0 pip on STP) conflict across third-party sources and are left null, as are fees. No Bappebti, CVM, CNBV, FSCA or SFC Colombia warning found in the searches run (not exhaustive). User complaints about withheld profits exist on forums; not regulator findings. Second pass (no web search was available; search budget exhausted): platforms, demo, products, live chat, onboarding and languages are from prior knowledge, as is local_methods for MY/VN/ID (the brand has long advertised local online-banking deposits in South-East Asia; exact providers not verified). Minimum deposit, EURUSD cost, all fees, swap-free, bonus, app identifiers and other countries' payment data still unknown. The FCA and Kanto LFB warning dates stay null because not even the year (2025 or 2026) was confirmed.",
+  "observed": "2026-12-01"
+}

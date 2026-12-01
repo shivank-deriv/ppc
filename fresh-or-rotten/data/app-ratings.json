@@ -1,0 +1,251 @@
+{
+ "avatrade": {
+  "ios": null,
+  "android": {
+   "package": "com.avatrade.mobile",
+   "name": "AvaTrade: Trading App",
+   "rating": 4.3,
+   "count": 12303,
+   "url": "https://play.google.com/store/apps/details?id=com.avatrade.mobile&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "capital-com": {
+  "ios": {
+   "id": "1230088754",
+   "name": "Capital·com: Trading & Finance",
+   "seller": "Capital Com SV Investments Limited",
+   "rating": 4.69454,
+   "count": 17279,
+   "store": "gb",
+   "url": "https://apps.apple.com/gb/app/id1230088754"
+  },
+  "android": {
+   "package": "com.capital.trading",
+   "name": "Trading app by Capital·com",
+   "rating": 4.5,
+   "count": 80094,
+   "url": "https://play.google.com/store/apps/details?id=com.capital.trading&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "cmc-markets": {
+  "ios": null,
+  "android": {
+   "package": "com.cmcmarkets.android.cfd",
+   "name": "CMC: Trading App",
+   "rating": 4.1,
+   "count": 3241,
+   "url": "https://play.google.com/store/apps/details?id=com.cmcmarkets.android.cfd&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "etoro": {
+  "ios": {
+   "id": "674984916",
+   "name": "etoro: Trade & Invest",
+   "seller": "eToro Group Ltd.",
+   "rating": 4.39168,
+   "count": 9985,
+   "store": "us",
+   "url": "https://apps.apple.com/us/app/id674984916"
+  },
+  "android": {
+   "package": "com.etoro.openbook",
+   "name": "etoro: Trade. Invest. Connect.",
+   "rating": 4,
+   "count": 157284,
+   "url": "https://play.google.com/store/apps/details?id=com.etoro.openbook&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "exness": {
+  "ios": {
+   "id": "1359763701",
+   "name": "Exness Trade: Online Trading",
+   "seller": "Exness Global Limited",
+   "rating": 4.60151,
+   "count": 3842,
+   "store": "za",
+   "url": "https://apps.apple.com/za/app/id1359763701"
+  },
+  "android": {
+   "package": "com.exness.android.pa",
+   "name": "Exness Trade: Online Trading",
+   "rating": 4.8,
+   "count": 250108,
+   "url": "https://play.google.com/store/apps/details?id=com.exness.android.pa&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "freetrade": {
+  "ios": null,
+  "android": {
+   "package": "io.freetrade.android",
+   "name": "Freetrade: Trade and Invest",
+   "rating": 4.1,
+   "count": 24188,
+   "url": "https://play.google.com/store/apps/details?id=io.freetrade.android&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "hfm": {
+  "ios": null,
+  "android": {
+   "package": "com.hotforex.www.hotforex",
+   "name": "HFM – Online Trading",
+   "rating": 3.7,
+   "count": 11401,
+   "url": "https://play.google.com/store/apps/details?id=com.hotforex.www.hotforex&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "ig": {
+  "ios": null,
+  "android": {
+   "package": "com.iggroup.android.cfd",
+   "name": "IG Trading Platform",
+   "rating": 4.1,
+   "count": 23352,
+   "url": "https://play.google.com/store/apps/details?id=com.iggroup.android.cfd&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "iq-option": {
+  "ios": null,
+  "android": {
+   "package": "com.iqoption",
+   "name": "IQ Option – Trading Platform",
+   "rating": 4.5,
+   "count": 731178,
+   "url": "https://play.google.com/store/apps/details?id=com.iqoption&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "libertex": {
+  "ios": null,
+  "android": {
+   "package": "org.fxclub.libertex",
+   "name": "Libertex: Trade &amp; Invest",
+   "rating": 4.2,
+   "count": 82253,
+   "url": "https://play.google.com/store/apps/details?id=org.fxclub.libertex&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "oanda": {
+  "ios": {
+   "id": "370922777",
+   "name": "OANDA - Forex trading",
+   "seller": "OANDA Corporation",
+   "rating": 4.73597,
+   "count": 24191,
+   "store": "us",
+   "url": "https://apps.apple.com/us/app/id370922777"
+  },
+  "android": {
+   "package": "com.oanda.fxtrade",
+   "name": "OANDA - Forex trading broker",
+   "rating": 4.6,
+   "count": 8915,
+   "url": "https://play.google.com/store/apps/details?id=com.oanda.fxtrade&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "plus500": {
+  "ios": null,
+  "android": {
+   "package": "com.Plus500",
+   "name": "Plus500 Trading",
+   "rating": 4.4,
+   "count": 127025,
+   "url": "https://play.google.com/store/apps/details?id=com.Plus500&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "swissquote": {
+  "ios": null,
+  "android": {
+   "package": "com.swissquote.android",
+   "name": "Swissquote",
+   "rating": 3.6,
+   "count": 12607,
+   "url": "https://play.google.com/store/apps/details?id=com.swissquote.android&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "thinkmarkets": {
+  "ios": null,
+  "android": {
+   "package": "com.riflexo.tradeinterceptormobile",
+   "name": "ThinkMarkets trading app",
+   "rating": 4.5,
+   "count": 7188,
+   "url": "https://play.google.com/store/apps/details?id=com.riflexo.tradeinterceptormobile&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "trade-republic": {
+  "ios": null,
+  "android": {
+   "package": "de.traderepublic.app",
+   "name": "Trade Republic: Broker &amp; Bank",
+   "rating": 4.4,
+   "count": 326419,
+   "url": "https://play.google.com/store/apps/details?id=de.traderepublic.app&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "trading-212": {
+  "ios": {
+   "id": "566325832",
+   "name": "Trading 212",
+   "seller": "Avus Capital LLC",
+   "rating": 4.7001,
+   "count": 421628,
+   "store": "gb",
+   "url": "https://apps.apple.com/gb/app/id566325832"
+  },
+  "android": {
+   "package": "com.avuscapital.trading212",
+   "name": "Trading 212: Stocks, ETFs, ISA",
+   "rating": 4.6,
+   "count": 276769,
+   "url": "https://play.google.com/store/apps/details?id=com.avuscapital.trading212&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "vantage": {
+  "ios": null,
+  "android": {
+   "package": "cn.com.vau",
+   "name": "Vantage:All-In-One Trading App",
+   "rating": 4.6,
+   "count": 24512,
+   "url": "https://play.google.com/store/apps/details?id=cn.com.vau&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "xm": {
+  "ios": null,
+  "android": {
+   "package": "com.xm.webapp",
+   "name": "XM Trading App",
+   "rating": 4.6,
+   "count": 151532,
+   "url": "https://play.google.com/store/apps/details?id=com.xm.webapp&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ },
+ "xtb": {
+  "ios": null,
+  "android": {
+   "package": "com.xtb.xmobile2",
+   "name": "XTB Online Investing",
+   "rating": 4.6,
+   "count": 191150,
+   "url": "https://play.google.com/store/apps/details?id=com.xtb.xmobile2&hl=en&gl=us"
+  },
+  "observed": "2026-12-01"
+ }
+}

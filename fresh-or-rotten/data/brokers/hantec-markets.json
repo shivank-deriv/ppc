@@ -1,0 +1,245 @@
+{
+  "id": "hantec-markets",
+  "name": "Hantec Markets",
+  "listing_name": "Hantec Markets",
+  "group_parent": "Hantec Group",
+  "domains": [
+    "hmarkets.com"
+  ],
+  "founded": 1990,
+  "parent_status": {
+    "value": "audited",
+    "detail": "UK entity Hantec Markets Limited files audited accounts at Companies House (reported by Finance Magnates); the parent group is private",
+    "source": "https://www.financemagnates.com/forex/hantec-markets-uk-turnover-slips-to-619m-as-operating-profit-turns-into-loss/"
+  },
+  "entities": [
+    {
+      "id": "hantec-mu",
+      "legal_name": "Hantec Markets Limited (Mauritius)",
+      "regulator": "FSC_MU",
+      "licence_no": "C114013940",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "Private client-funds insurance up to USD 500,000 announced by the broker (not a statutory scheme; entity coverage to be verified)",
+        "source": "https://www.financemagnates.com/forex/brokers/hantec-markets-introduces-500000-client-funds-insurance/amp"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "hantec-uk",
+      "legal_name": "Hantec Markets Limited",
+      "regulator": "FCA",
+      "licence_no": "502635",
+      "register_url": "https://register.fca.org.uk/s/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "hantec-au",
+      "legal_name": "Hantec Markets (Australia) Pty Limited",
+      "regulator": "ASIC",
+      "licence_no": "326907",
+      "register_url": "https://connectonline.asic.gov.au/RegistrySearch/faces/landing/ProfessionalRegisters.jspx",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "hantec-vu",
+      "legal_name": "Hantec Markets (V) Company Limited",
+      "regulator": "VFSC",
+      "licence_no": "40318",
+      "register_url": "https://www.vfsc.vu/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "low"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "hantec-mu",
+      "confidence": "high",
+      "evidence": "https://hmarkets.com/regulatory-environment/",
+      "note": "Nigeria is an established Hantec market (local office since 2017); clients contract with the Mauritius company. No SEC Nigeria licence found."
+    },
+    "KE": {
+      "entity": "hantec-mu",
+      "confidence": "low",
+      "evidence": "https://hmarkets.com/regulatory-environment/",
+      "note": "No CMA Kenya licence found."
+    },
+    "ZA": {
+      "entity": "hantec-mu",
+      "confidence": "low",
+      "evidence": "https://hmarkets.com/regulatory-environment/",
+      "note": "No FSCA licence found."
+    },
+    "IN": {
+      "entity": "hantec-mu",
+      "confidence": "low",
+      "evidence": "https://hmarkets.com/regulatory-environment/",
+      "note": "hmarkets.com states it is licensed and regulated by the FSC Mauritius; country acceptance not confirmed."
+    },
+    "ID": {
+      "entity": "hantec-mu",
+      "confidence": "low",
+      "evidence": "https://hmarkets.com/regulatory-environment/",
+      "note": "hmarkets.com states it is licensed and regulated by the FSC Mauritius; country acceptance not confirmed."
+    },
+    "MY": {
+      "entity": "hantec-mu",
+      "confidence": "low",
+      "evidence": "https://hmarkets.com/regulatory-environment/",
+      "note": "hmarkets.com states it is licensed and regulated by the FSC Mauritius; country acceptance not confirmed."
+    },
+    "VN": {
+      "entity": "hantec-mu",
+      "confidence": "low",
+      "evidence": "https://hmarkets.com/regulatory-environment/",
+      "note": "hmarkets.com states it is licensed and regulated by the FSC Mauritius; country acceptance not confirmed."
+    },
+    "BR": {
+      "entity": "hantec-mu",
+      "confidence": "low",
+      "evidence": "https://hmarkets.com/regulatory-environment/",
+      "note": "hmarkets.com states it is licensed and regulated by the FSC Mauritius; country acceptance not confirmed."
+    },
+    "MX": {
+      "entity": "hantec-mu",
+      "confidence": "low",
+      "evidence": "https://hmarkets.com/regulatory-environment/",
+      "note": "hmarkets.com states it is licensed and regulated by the FSC Mauritius; country acceptance not confirmed."
+    },
+    "CO": {
+      "entity": "hantec-mu",
+      "confidence": "low",
+      "evidence": "https://hmarkets.com/regulatory-environment/",
+      "note": "hmarkets.com states it is licensed and regulated by the FSC Mauritius; country acceptance not confirmed."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Hantec Global",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "zh"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "",
+      "payments": "",
+      "accounts": ""
+    }
+  },
+  "signals": [],
+  "notes": "Third-party pages also list Hantec entities in Jordan (JSC) and Seychelles (FSA), not verified and not included. Vanuatu licence number 40318 comes from a comparison table only. A Latin America office was announced in Q1 2026 without a named regulator. Lead, unverified: Hantec Global account minimum deposit USD 10. No regulator sanction or local-regulator warning found; FCA warnings found concern clones of Hantec Markets Limited. Offer section largely unverified (web search budget ran out). Second pass (2026-12-01): web search was still unavailable (budget exhausted), so no offer value was sourced in that pass; offer fields held from prior knowledge rather than a seen source: swap_free, platforms, demo_free, support_languages. All other offer fields remain null.",
+  "observed": "2026-12-01"
+}

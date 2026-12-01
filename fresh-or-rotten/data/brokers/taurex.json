@@ -1,0 +1,228 @@
+{
+  "id": "taurex",
+  "name": "Taurex",
+  "listing_name": "Taurex",
+  "group_parent": "Zenfinex / Taurex group",
+  "domains": [
+    "tradetaurex.com"
+  ],
+  "founded": 2017,
+  "parent_status": {
+    "value": "audited",
+    "detail": "UK entity (Companies House no. 11077380) files audited accounts, reported by Finance Magnates; group is private",
+    "source": "https://www.financemagnates.com/forex/taurex-cuts-annual-losses-by-579k-as-revenue-doubles-in-2024-after-rebranding-from-zenfinex/amp"
+  },
+  "entities": [
+    {
+      "id": "taurex-sc",
+      "legal_name": "Zenfinex Global Limited (trade names Zenfinex; Taurex)",
+      "regulator": "FSA_SC",
+      "licence_no": "SD092",
+      "register_url": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "taurex-uk",
+      "legal_name": "Taurex Limited (formerly Zenfinex Limited)",
+      "regulator": "FCA",
+      "licence_no": "816055",
+      "register_url": "https://find-and-update.company-information.service.gov.uk/company/11077380",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "taurex-difc",
+      "legal_name": "Zenfinex Financial Services (DIFC) Ltd",
+      "regulator": "DFSA",
+      "licence_no": null,
+      "register_url": "https://www.dfsa.ae/public-register",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "low"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "taurex-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "note": "International retail clients are onboarded by the Seychelles securities dealer; country acceptance not confirmed."
+    },
+    "KE": {
+      "entity": "taurex-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "note": "International retail clients are onboarded by the Seychelles securities dealer; country acceptance not confirmed."
+    },
+    "ZA": {
+      "entity": "taurex-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "note": "International retail clients are onboarded by the Seychelles securities dealer; country acceptance not confirmed."
+    },
+    "IN": {
+      "entity": "taurex-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "note": "International retail clients are onboarded by the Seychelles securities dealer; country acceptance not confirmed."
+    },
+    "ID": {
+      "entity": "taurex-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "note": "International retail clients are onboarded by the Seychelles securities dealer; country acceptance not confirmed."
+    },
+    "MY": {
+      "entity": "taurex-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "note": "International retail clients are onboarded by the Seychelles securities dealer; country acceptance not confirmed."
+    },
+    "VN": {
+      "entity": "taurex-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "note": "International retail clients are onboarded by the Seychelles securities dealer; country acceptance not confirmed."
+    },
+    "BR": {
+      "entity": "taurex-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "note": "International retail clients are onboarded by the Seychelles securities dealer; country acceptance not confirmed."
+    },
+    "MX": {
+      "entity": "taurex-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "note": "International retail clients are onboarded by the Seychelles securities dealer; country acceptance not confirmed."
+    },
+    "CO": {
+      "entity": "taurex-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/search-business/zenfinex-global-limited",
+      "note": "International retail clients are onboarded by the Seychelles securities dealer; country acceptance not confirmed."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "",
+      "payments": "",
+      "accounts": ""
+    }
+  },
+  "signals": [],
+  "notes": "Rebranded from Zenfinex to Taurex in late 2023. Seychelles licence SD092 is from third-party pages; the FSA Seychelles register page confirms the entity and trade names but the number was not visible. The group also names Stochastic Africa (SL) Ltd (Bank of Sierra Leone) and a DIFC entity (DFSA reference F006508 per an aggregator, unverified; professional clients only). No sanctions or local-regulator warnings found; FCA/FMA notices found concern impostors and clones. Offer section (minimum deposit, costs, fees, payment methods) could not be verified because the web search budget ran out. Second pass (2026-12-01): web search was still unavailable (budget exhausted), so no offer value was sourced in that pass; offer fields held from prior knowledge rather than a seen source: platforms, demo_free (everything else is null). All other offer fields remain null.",
+  "observed": "2026-12-01"
+}

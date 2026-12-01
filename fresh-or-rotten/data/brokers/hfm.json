@@ -1,0 +1,354 @@
+{
+  "id": "hfm",
+  "name": "HFM",
+  "listing_name": "HFM",
+  "group_parent": "HF Markets Group",
+  "domains": [
+    "hfm.com"
+  ],
+  "founded": 2010,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "hfm-sv",
+      "legal_name": "HF Markets (SV) Ltd",
+      "regulator": "NONE",
+      "licence_no": null,
+      "register_url": null,
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "hfm-ke",
+      "legal_name": "HFM Investments Ltd",
+      "regulator": "CMA_KE",
+      "licence_no": "155",
+      "register_url": "https://www.cma.or.ke/licensees/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "hfm-za",
+      "legal_name": "HF Markets SA (PTY) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "46632",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "hfm-sc",
+      "legal_name": "HF Markets (Seychelles) Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD015",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "hfm-mu",
+      "legal_name": "HF Markets Ltd",
+      "regulator": "FSC_MU",
+      "licence_no": "C110008214",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "hfm-cy",
+      "legal_name": "HF Markets (Europe) Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "183/12",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Cyprus Investor Compensation Fund, up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "hfm-uk",
+      "legal_name": "HF Markets (UK) Ltd",
+      "regulator": "FCA",
+      "licence_no": "801701",
+      "register_url": "https://register.fca.org.uk/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "hfm-ae",
+      "legal_name": "HF Markets (DIFC) Limited",
+      "regulator": "DFSA",
+      "licence_no": "F004885",
+      "register_url": "https://dfsa.ae/public-register/firms/hf-markets-difc-limited",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "hfm-sv",
+      "confidence": "low",
+      "evidence": "https://www.hfm.com/int/en/about/regulatory-environment",
+      "note": "Assumed: hfm.com/int onboards international clients through HF Markets (SV) Ltd (St Vincent and the Grenadines, registration 22747 IBC 2015, no brokerage licence). Some countries are registered via HF Markets (Seychelles) Ltd (SD015); the per-country split was not verified."
+    },
+    "KE": {
+      "entity": "hfm-ke",
+      "confidence": "high",
+      "evidence": "https://www.hfm.com/int/en/about/regulatory-environment",
+      "note": "HFM Investments Ltd, CMA Kenya non-dealing online foreign exchange broker, licence 155."
+    },
+    "ZA": {
+      "entity": "hfm-za",
+      "confidence": "low",
+      "evidence": "https://www.hfm.com/int/en/about/regulatory-environment",
+      "note": "HF Markets SA (PTY) Ltd (FSP 46632) acts solely as intermediary under FAIS; the product supplier/counterparty is an offshore group company (HF Markets Ltd)."
+    },
+    "IN": {
+      "entity": "hfm-sv",
+      "confidence": "low",
+      "evidence": "https://www.hfm.com/int/en/about/regulatory-environment",
+      "note": "Assumed: hfm.com/int onboards international clients through HF Markets (SV) Ltd (St Vincent and the Grenadines, registration 22747 IBC 2015, no brokerage licence). Some countries are registered via HF Markets (Seychelles) Ltd (SD015); the per-country split was not verified. HotForex and HF Markets are on the RBI Alert List."
+    },
+    "ID": {
+      "entity": "hfm-sv",
+      "confidence": "low",
+      "evidence": "https://www.hfm.com/int/en/about/regulatory-environment",
+      "note": "Assumed: hfm.com/int onboards international clients through HF Markets (SV) Ltd (St Vincent and the Grenadines, registration 22747 IBC 2015, no brokerage licence). Some countries are registered via HF Markets (Seychelles) Ltd (SD015); the per-country split was not verified."
+    },
+    "MY": {
+      "entity": "hfm-sv",
+      "confidence": "low",
+      "evidence": "https://www.hfm.com/int/en/about/regulatory-environment",
+      "note": "Assumed: hfm.com/int onboards international clients through HF Markets (SV) Ltd (St Vincent and the Grenadines, registration 22747 IBC 2015, no brokerage licence). Some countries are registered via HF Markets (Seychelles) Ltd (SD015); the per-country split was not verified."
+    },
+    "VN": {
+      "entity": "hfm-sv",
+      "confidence": "low",
+      "evidence": "https://www.hfm.com/int/en/about/regulatory-environment",
+      "note": "Assumed: hfm.com/int onboards international clients through HF Markets (SV) Ltd (St Vincent and the Grenadines, registration 22747 IBC 2015, no brokerage licence). Some countries are registered via HF Markets (Seychelles) Ltd (SD015); the per-country split was not verified."
+    },
+    "BR": {
+      "entity": "hfm-sv",
+      "confidence": "low",
+      "evidence": "https://www.hfm.com/int/en/about/regulatory-environment",
+      "note": "Assumed: hfm.com/int onboards international clients through HF Markets (SV) Ltd (St Vincent and the Grenadines, registration 22747 IBC 2015, no brokerage licence). Some countries are registered via HF Markets (Seychelles) Ltd (SD015); the per-country split was not verified."
+    },
+    "MX": {
+      "entity": "hfm-sv",
+      "confidence": "low",
+      "evidence": "https://www.hfm.com/int/en/about/regulatory-environment",
+      "note": "Assumed: hfm.com/int onboards international clients through HF Markets (SV) Ltd (St Vincent and the Grenadines, registration 22747 IBC 2015, no brokerage licence). Some countries are registered via HF Markets (Seychelles) Ltd (SD015); the per-country split was not verified."
+    },
+    "CO": {
+      "entity": "hfm-sv",
+      "confidence": "low",
+      "evidence": "https://www.hfm.com/int/en/about/regulatory-environment",
+      "note": "Assumed: hfm.com/int onboards international clients through HF Markets (SV) Ltd (St Vincent and the Grenadines, registration 22747 IBC 2015, no brokerage licence). Some countries are registered via HF Markets (Seychelles) Ltd (SD015); the per-country split was not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Premium",
+      "min_deposit_usd": 0,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": true,
+      "withdrawal_processing_hours": 24,
+      "min_withdrawal_usd": 5,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": "com.hotforex.www.hotforex",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "id",
+        "vi",
+        "pt",
+        "es",
+        "ms",
+        "hi",
+        "ar",
+        "zh",
+        "th",
+        "fr",
+        "sw"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": [
+          "Local bank transfer (NGN)"
+        ],
+        "local_currency_account": true,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": [
+          "M-Pesa"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": [
+          "Local bank transfer / EFT (ZAR)"
+        ],
+        "local_currency_account": true,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": [
+          "Local bank transfer (IDR)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": [
+          "Local bank transfer (MYR)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": [
+          "Local bank transfer (VND)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.hfm.com/int/en/help/faqs",
+      "payments": null,
+      "accounts": "https://www.hfm.com/int/en/about/regulatory-environment"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Reserve Bank of India",
+      "country": "IN",
+      "date": "2022-09-07",
+      "target": "HotForex",
+      "summary": "Named on the RBI Alert List of entities not authorised to deal in forex or operate electronic forex trading platforms in India. On the original list of 34 entities published 7 September 2022.",
+      "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Reserve Bank of India",
+      "country": "IN",
+      "date": "2023-11-24",
+      "target": "HF Markets",
+      "summary": "Named on the RBI Alert List of entities not authorised to deal in forex or operate electronic forex trading platforms in India. Appears in the list as updated by the RBI press release of 24 November 2023.",
+      "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Securities Commission Malaysia",
+      "country": "MY",
+      "date": "2020-01-01",
+      "target": "Hot Forex (hotforex.com/sv/my)",
+      "summary": "Listed on the SC Malaysia Investor Alert List (2020 entry; exact day not confirmed) for operating an unauthorised recognised market and unlicensed dealing in securities.",
+      "url": "https://www.sc.com.my/investor-alert-list"
+    }
+  ],
+  "notes": "Brand was HotForex until 2022. HF Markets (SV) Ltd has only a company registration (22747 IBC 2015), hence regulator NONE. Mauritius 'licence_no' is the Category 1 Global Business licence number shown on hfm.com (company reg. 094286/GBL). Inactivity: HFM charges a monthly fee after 6 months without activity. eurusd_allin_pips null: only the advertised 'from 1.2' Premium figure is known. HFM runs credit/deposit bonus promotions on offshore entities; terms not verified, so deposit_bonus_lockin is null. Offer details beyond entity facts are from prior knowledge of the broker's site (search budget ran out before re-confirming). An IOSCO I-SCAN entry 'HFM / HF MARKETS' exists (https://www.iosco.org/i-scan/?id=29759) - issuing regulator not confirmed, not recorded. FCA clone warnings (hfmarketsx.com) concern impostors, not HFM. iOS app id not confirmed. Pass 2 (offer fill, no web searches available: budget exhausted): offer fields from prior knowledge rather than a source seen in this pass: all filled offer.default fields and by_country values.",
+  "observed": "2026-12-01"
+}

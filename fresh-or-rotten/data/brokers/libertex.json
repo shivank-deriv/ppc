@@ -1,0 +1,249 @@
+{
+  "id": "libertex",
+  "name": "Libertex",
+  "listing_name": "Libertex",
+  "group_parent": "Libertex Group",
+  "domains": [
+    "libertex.org",
+    "libertex.com"
+  ],
+  "founded": 1997,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "libertex-svg",
+      "legal_name": "Forex Club International LLC",
+      "regulator": "NONE",
+      "licence_no": null,
+      "register_url": "https://libertex.org/about-us/license-regulation",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "libertex-mu",
+      "legal_name": "MAEX Limited",
+      "regulator": "FSC_MU",
+      "licence_no": "C118023400",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "libertex-cy",
+      "legal_name": "Indication Investments Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "164/12",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "libertex-svg",
+      "confidence": "low",
+      "evidence": "https://libertex.org/about-us/license-regulation",
+      "note": "libertex.org says clients are onboarded by Forex Club International LLC (St Vincent, reg. 1277 LLC 2021, no brokerage licence) or MAEX Limited (FSC Mauritius) according to geolocation; which one applies here was not confirmed, so the weaker entity is assumed."
+    },
+    "KE": {
+      "entity": "libertex-svg",
+      "confidence": "low",
+      "evidence": "https://libertex.org/about-us/license-regulation",
+      "note": "libertex.org says clients are onboarded by Forex Club International LLC (St Vincent, reg. 1277 LLC 2021, no brokerage licence) or MAEX Limited (FSC Mauritius) according to geolocation; which one applies here was not confirmed, so the weaker entity is assumed."
+    },
+    "ZA": {
+      "entity": "libertex-svg",
+      "confidence": "low",
+      "evidence": "https://libertex.org/about-us/license-regulation",
+      "note": "libertex.org says clients are onboarded by Forex Club International LLC (St Vincent, reg. 1277 LLC 2021, no brokerage licence) or MAEX Limited (FSC Mauritius) according to geolocation; which one applies here was not confirmed, so the weaker entity is assumed."
+    },
+    "IN": {
+      "entity": "libertex-svg",
+      "confidence": "low",
+      "evidence": "https://libertex.org/about-us/license-regulation",
+      "note": "libertex.org says clients are onboarded by Forex Club International LLC (St Vincent, reg. 1277 LLC 2021, no brokerage licence) or MAEX Limited (FSC Mauritius) according to geolocation; which one applies here was not confirmed, so the weaker entity is assumed."
+    },
+    "ID": {
+      "entity": "libertex-svg",
+      "confidence": "low",
+      "evidence": "https://libertex.org/about-us/license-regulation",
+      "note": "libertex.org says clients are onboarded by Forex Club International LLC (St Vincent, reg. 1277 LLC 2021, no brokerage licence) or MAEX Limited (FSC Mauritius) according to geolocation; which one applies here was not confirmed, so the weaker entity is assumed."
+    },
+    "MY": {
+      "entity": "libertex-svg",
+      "confidence": "low",
+      "evidence": "https://libertex.org/about-us/license-regulation",
+      "note": "libertex.org says clients are onboarded by Forex Club International LLC (St Vincent, reg. 1277 LLC 2021, no brokerage licence) or MAEX Limited (FSC Mauritius) according to geolocation; which one applies here was not confirmed, so the weaker entity is assumed."
+    },
+    "VN": {
+      "entity": "libertex-svg",
+      "confidence": "low",
+      "evidence": "https://libertex.org/about-us/license-regulation",
+      "note": "libertex.org says clients are onboarded by Forex Club International LLC (St Vincent, reg. 1277 LLC 2021, no brokerage licence) or MAEX Limited (FSC Mauritius) according to geolocation; which one applies here was not confirmed, so the weaker entity is assumed."
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Several reviews list Brazil among libertex.org's restricted countries, while another report says the group entered Brazil in 2023. Not resolved."
+    },
+    "MX": {
+      "entity": "libertex-svg",
+      "confidence": "low",
+      "evidence": "https://libertex.org/about-us/license-regulation",
+      "note": "libertex.org says clients are onboarded by Forex Club International LLC (St Vincent, reg. 1277 LLC 2021, no brokerage licence) or MAEX Limited (FSC Mauritius) according to geolocation; which one applies here was not confirmed, so the weaker entity is assumed."
+    },
+    "CO": {
+      "entity": "libertex-svg",
+      "confidence": "low",
+      "evidence": "https://tradeinformer.com/?p=9582",
+      "note": "Trade press: Colombian visitors to the Libertex site are onboarded by the St Vincent entity. Separately, in August 2025 the SFC authorised a representative office for MAEX Limited (brand LBX) to promote its products in Colombia."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Libertex",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": true,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary",
+        "MT4",
+        "MT5"
+      ],
+      "ios_app_id": null,
+      "android_package": "org.fxclub.libertex",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": true,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "de",
+        "fr",
+        "it",
+        "vi",
+        "th",
+        "id",
+        "ms",
+        "zh"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "",
+      "payments": "",
+      "accounts": ""
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Superintendencia Financiera de Colombia",
+      "country": "CO",
+      "date": "2024-07-01",
+      "target": "Jorge Berney Velásquez Anturi and JV Business & Investments S.A.S. (promoters of Libertex / Forex Club International)",
+      "summary": "The SFC ordered a local promoter to stop the unauthorised promotion in Colombia of the foreign firm Libertex (July 2024; exact day not confirmed).",
+      "url": "https://www.superfinanciera.gov.co/publicaciones/10115250/sfc-ordeno-al-senor-jorge-berney-velasquez-anturi-y-a-la-sociedad-jv-business-investments-sas-suspender-la-promocion-no-autorizada-de-la-firma-extranjera-libertex/"
+    }
+  ],
+  "notes": "The SFC Colombia order is addressed to the local promoter, not to a Libertex entity, and its date is month-level only (day set to 01). Leads not recorded as signals: Panama SMV non-authorised-person alert on Libertex (August 2024, supervalores.gob.pa alert list); Quebec AMF 2020 warning on Libertex International Company Limited. No FSCA licence was found for South Africa (sources conflict). Leads, unverified: libertex.org minimum deposit USD 10; inactivity fee of 10 per month after 180 days and the Android package are from memory. Typical EURUSD cost, withdrawal terms and local payment methods (PSE, SPEI) not verified because the web search budget ran out. Second pass (2026-12-01): web search was still unavailable (budget exhausted), so no offer value was sourced in that pass; offer fields held from prior knowledge rather than a seen source: inactivity_fee_first_12m, platforms, android_package, demo_free, support_languages, deposit_bonus_lockin (long-running libertex.org first-deposit bonus released through trading activity). All other offer fields remain null.",
+  "observed": "2026-12-01"
+}

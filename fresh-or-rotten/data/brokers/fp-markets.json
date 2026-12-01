@@ -1,0 +1,321 @@
+{
+  "id": "fp-markets",
+  "name": "FP Markets",
+  "listing_name": "FP Markets",
+  "group_parent": "First Prudential Markets group (Australia)",
+  "domains": [
+    "fpmarkets.com"
+  ],
+  "founded": 2005,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "fpmarkets-sc",
+      "legal_name": "First Prudential Markets Limited",
+      "regulator": "FSA_SC",
+      "licence_no": "SD130",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "fpmarkets-za",
+      "legal_name": "FP Markets (Pty) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "50926",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "fpmarkets-ke",
+      "legal_name": "FP Markets Limited",
+      "regulator": "CMA_KE",
+      "licence_no": null,
+      "register_url": "https://licensees.cma.or.ke/licenses/5",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "fpmarkets-svg",
+      "legal_name": "FP Markets LLC",
+      "regulator": "NONE",
+      "licence_no": null,
+      "register_url": null,
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "fpmarkets-mu",
+      "legal_name": "First Prudential Markets Ltd (Mauritius)",
+      "regulator": "FSC_MU",
+      "licence_no": "GB21026264",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "low"
+    },
+    {
+      "id": "fpmarkets-au",
+      "legal_name": "First Prudential Markets Pty Ltd",
+      "regulator": "ASIC",
+      "licence_no": "286354",
+      "register_url": "https://connectonline.asic.gov.au/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme for CFD clients in Australia; AFCA dispute resolution only",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "fpmarkets-cy",
+      "legal_name": "First Prudential Markets Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "371/18",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Cyprus Investor Compensation Fund, up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "fpmarkets-sc",
+      "confidence": "low",
+      "evidence": "https://www.fxstreet.com/brokers/reviews/fp-markets/is-fp-markets-regulated",
+      "note": "Routed to First Prudential Markets Limited (Seychelles FSA SD130), reported as the entity for global accounts. The group also uses FP Markets LLC (St Vincent, no brokerage licence) and a Mauritius entity; the entity named in the client agreement for this country was not verified."
+    },
+    "KE": {
+      "entity": "fpmarkets-ke",
+      "confidence": "low",
+      "evidence": "https://www.financemagnates.com/forex/african-expansion-continues-fp-markets-acquires-kenya-license/",
+      "note": "FP Markets Limited (Kenya) was granted a CMA non-dealing online FX broker licence in December 2023. Not verified that Kenyan residents are onboarded by it rather than the Seychelles entity."
+    },
+    "ZA": {
+      "entity": "fpmarkets-za",
+      "confidence": "low",
+      "evidence": "https://www.fxstreet.com/brokers/reviews/fp-markets/is-fp-markets-regulated",
+      "note": "FP Markets (Pty) Ltd is an authorised FSP (50926). Not verified whether South African clients contract with it or are booked with the Seychelles/St Vincent entity; check the client agreement."
+    },
+    "IN": {
+      "entity": "fpmarkets-sc",
+      "confidence": "low",
+      "evidence": "https://www.fxstreet.com/brokers/reviews/fp-markets/is-fp-markets-regulated",
+      "note": "Routed to First Prudential Markets Limited (Seychelles FSA SD130), reported as the entity for global accounts. The group also uses FP Markets LLC (St Vincent, no brokerage licence) and a Mauritius entity; the entity named in the client agreement for this country was not verified."
+    },
+    "ID": {
+      "entity": "fpmarkets-sc",
+      "confidence": "low",
+      "evidence": "https://www.fxstreet.com/brokers/reviews/fp-markets/is-fp-markets-regulated",
+      "note": "Routed to First Prudential Markets Limited (Seychelles FSA SD130), reported as the entity for global accounts. The group also uses FP Markets LLC (St Vincent, no brokerage licence) and a Mauritius entity; the entity named in the client agreement for this country was not verified."
+    },
+    "MY": {
+      "entity": "fpmarkets-sc",
+      "confidence": "low",
+      "evidence": "https://www.fxstreet.com/brokers/reviews/fp-markets/is-fp-markets-regulated",
+      "note": "Routed to First Prudential Markets Limited (Seychelles FSA SD130), reported as the entity for global accounts. The group also uses FP Markets LLC (St Vincent, no brokerage licence) and a Mauritius entity; the entity named in the client agreement for this country was not verified."
+    },
+    "VN": {
+      "entity": "fpmarkets-sc",
+      "confidence": "low",
+      "evidence": "https://www.fxstreet.com/brokers/reviews/fp-markets/is-fp-markets-regulated",
+      "note": "Routed to First Prudential Markets Limited (Seychelles FSA SD130), reported as the entity for global accounts. The group also uses FP Markets LLC (St Vincent, no brokerage licence) and a Mauritius entity; the entity named in the client agreement for this country was not verified."
+    },
+    "BR": {
+      "entity": "fpmarkets-sc",
+      "confidence": "low",
+      "evidence": "https://www.fxstreet.com/brokers/reviews/fp-markets/is-fp-markets-regulated",
+      "note": "Routed to First Prudential Markets Limited (Seychelles FSA SD130), reported as the entity for global accounts. The group also uses FP Markets LLC (St Vincent, no brokerage licence) and a Mauritius entity; the entity named in the client agreement for this country was not verified."
+    },
+    "MX": {
+      "entity": "fpmarkets-sc",
+      "confidence": "low",
+      "evidence": "https://www.fxstreet.com/brokers/reviews/fp-markets/is-fp-markets-regulated",
+      "note": "Routed to First Prudential Markets Limited (Seychelles FSA SD130), reported as the entity for global accounts. The group also uses FP Markets LLC (St Vincent, no brokerage licence) and a Mauritius entity; the entity named in the client agreement for this country was not verified."
+    },
+    "CO": {
+      "entity": "fpmarkets-sc",
+      "confidence": "low",
+      "evidence": "https://www.fxstreet.com/brokers/reviews/fp-markets/is-fp-markets-regulated",
+      "note": "Routed to First Prudential Markets Limited (Seychelles FSA SD130), reported as the entity for global accounts. The group also uses FP Markets LLC (St Vincent, no brokerage licence) and a Mauritius entity; the entity named in the client agreement for this country was not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 50,
+      "eurusd_allin_pips": 1.2,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": 24,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "cTrader",
+        "TradingView",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": "com.fpmarkets.mobileapp",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "zh",
+        "vi",
+        "id",
+        "ms",
+        "th",
+        "ar",
+        "fr",
+        "de",
+        "it"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": [
+          "M-Pesa"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": [
+          "Local bank transfer (IDR)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": [
+          "Local bank transfer (MYR)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": [
+          "Local bank transfer (VND)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": [
+          "PIX"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": null
+    }
+  },
+  "signals": [
+    {
+      "type": "fine",
+      "regulator": "CySEC",
+      "country": "CY",
+      "date": null,
+      "target": "First Prudential Markets Ltd",
+      "summary": "CySEC announced a EUR 100,000 settlement with First Prudential Markets Ltd (the group's Cyprus entity) for possible regulatory violations. Exact date not established from search (believed late 2025 or early 2026).",
+      "url": "https://fxnewsgroup.com/forex-news/regulatory/cysec-reaches-e100k-settlement-with-first-prudential-markets/"
+    }
+  ],
+  "notes": "Kenyan CMA licence number is reported as 193 by one third-party source only; left null. The Mauritius entity's exact legal name is uncertain (licence GB21026264 widely quoted). FP Markets LLC (St Vincent, company 126 LLC 2019) holds no brokerage licence; some reviews say 'other global clients' deal with it, others say global accounts are with the Seychelles entity - all non-ZA/KE routes are therefore low confidence. A UAE entity (FP Markets MENA Securities L.L.C, SCA/CMA Category 5, Sept 2026) is not recorded. The CySEC settlement signal has a null date: please verify date and CySEC's own announcement before relying on it. Lead not recorded: IOSCO I-SCAN entry 'FP Markets (UAE)' (https://www.iosco.org/i-scan/?id=40289), likely an impersonator warning; not read. No FP Markets entry was found on the RBI, SC Malaysia, CVM or Bappebti lists in the searches run (snippet-level, not exhaustive). Offer: USD 50 minimum (international site; AUD 100 historically), Standard EURUSD about 1.2 pips average with no commission, no inactivity fee - from prior knowledge, not re-verified. Withdrawal fees vary by method (null). Local methods listed only where well known (PIX, M-Pesa, SE Asian online banking); others null. Android package from a third-party app index. Web search budget ran out before all checks were finished. SECOND PASS (offer data): no web searches were available in this pass (shared search budget exhausted), so no broker-domain source was seen; offer fields from prior knowledge rather than a source: account_name, min_deposit_usd, eurusd_allin_pips, swap_free, deposit_fee, inactivity_fee_first_12m, withdrawal_processing_hours, platforms, demo_free, products, execution_policy_published, live_chat, digital_onboarding, support_languages, by_country local_methods (android_package is from a third-party app index seen in search). All other offer fields remain null because they did not meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

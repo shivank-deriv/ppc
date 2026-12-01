@@ -1,0 +1,267 @@
+{
+  "id": "ultima-markets",
+  "name": "Ultima Markets",
+  "listing_name": "Ultima Markets",
+  "group_parent": "Ultima Markets Group",
+  "domains": [
+    "ultimamarkets.com"
+  ],
+  "founded": 2016,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "ultima-mu",
+      "legal_name": "Ultima Markets Ltd",
+      "regulator": "FSC_MU",
+      "licence_no": "GB23201593",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "Financial Commission member, compensation fund up to EUR 20,000 per claim",
+        "source": "https://www.myfxbook.com/press-release/ultima-markets-commits-transparency-member/22569"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "ultima-za",
+      "legal_name": "Ultima Markets (Pty) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "52497",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "ultima-cy",
+      "legal_name": "Ultima Markets Cyprus Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "426/23",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "ultima-uk",
+      "legal_name": "Ultima Markets (UK) Limited",
+      "regulator": "FCA",
+      "licence_no": null,
+      "register_url": "https://register.fca.org.uk/s/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "ultima-mu",
+      "confidence": "low",
+      "evidence": "https://www.ultimamarkets.com/",
+      "note": "Non-EU clients sign up with the Mauritius entity Ultima Markets Ltd; country acceptance not confirmed."
+    },
+    "KE": {
+      "entity": "ultima-mu",
+      "confidence": "low",
+      "evidence": "https://www.ultimamarkets.com/",
+      "note": "Non-EU clients sign up with the Mauritius entity Ultima Markets Ltd; country acceptance not confirmed."
+    },
+    "ZA": {
+      "entity": "ultima-mu",
+      "confidence": "low",
+      "evidence": "https://www.ultimamarkets.com/?p=78",
+      "note": "Ultima Markets (Pty) Ltd (FSCA FSP 52497) is described on the broker's site as an intermediary that is not the counterparty; the principal is the Mauritius entity. FSP number not checked on the FSCA register."
+    },
+    "IN": {
+      "entity": "ultima-mu",
+      "confidence": "low",
+      "evidence": "https://www.ultimamarkets.com/in/?p=78",
+      "note": "Broker runs a Hindi-language India site section; not found on the RBI Alert List in search results (list not fully checked)."
+    },
+    "ID": {
+      "entity": "ultima-mu",
+      "confidence": "low",
+      "evidence": "https://www.ultimamarkets.com/",
+      "note": "Non-EU clients sign up with the Mauritius entity Ultima Markets Ltd; country acceptance not confirmed."
+    },
+    "MY": {
+      "entity": "ultima-mu",
+      "confidence": "low",
+      "evidence": "https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-17112024",
+      "note": "On the SC Malaysia Investor Alert List since 17 Nov 2024."
+    },
+    "VN": {
+      "entity": "ultima-mu",
+      "confidence": "low",
+      "evidence": "https://www.ultimamarkets.com/",
+      "note": "Non-EU clients sign up with the Mauritius entity Ultima Markets Ltd; country acceptance not confirmed."
+    },
+    "BR": {
+      "entity": "ultima-mu",
+      "confidence": "low",
+      "evidence": "https://www.ultimamarkets.com/",
+      "note": "Non-EU clients sign up with the Mauritius entity Ultima Markets Ltd; country acceptance not confirmed."
+    },
+    "MX": {
+      "entity": "ultima-mu",
+      "confidence": "low",
+      "evidence": "https://www.ultimamarkets.com/",
+      "note": "Non-EU clients sign up with the Mauritius entity Ultima Markets Ltd; country acceptance not confirmed."
+    },
+    "CO": {
+      "entity": "ultima-mu",
+      "confidence": "low",
+      "evidence": "https://www.ultimamarkets.com/",
+      "note": "Non-EU clients sign up with the Mauritius entity Ultima Markets Ltd; country acceptance not confirmed."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 50,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "zh",
+        "vi",
+        "ms",
+        "id",
+        "th",
+        "hi"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "",
+      "payments": "",
+      "accounts": ""
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "SC Malaysia",
+      "country": "MY",
+      "date": "2024-11-17",
+      "target": "Ultima Markets",
+      "summary": "Securities Commission Malaysia added Ultima Markets to its Investor Alert List for carrying out unlicensed capital market activities.",
+      "url": "https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-17112024"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "SFC Hong Kong",
+      "country": "HK",
+      "date": "2026-09-25",
+      "target": "Ultima Markets (Mauritius) Ltd website",
+      "summary": "Hong Kong SFC placed Ultima Markets on its Alert List (suspicious websites), noting the Mauritius entity is not SFC-licensed and that client deposits went to bank accounts with no apparent connection to it.",
+      "url": "https://www.sfc.hk/en/alert-list/3518"
+    }
+  ],
+  "notes": "FCA authorisation was obtained in 2025 through acquisition of an existing UK firm (trading name approved July 2025); one review gives FRN 470325, not verified, so licence_no is null. Mauritius, CySEC and FSCA numbers come from directory pages and the broker's own site, not from the registers. The HK SFC entry date and wording come from a FastBull report plus the sfc.hk alert-list URL; re-verify. Leads, unverified: Standard account minimum deposit USD 50 and spreads from 1.0 pip; deposit-bonus promotions exist and their withdrawal conditions were not checked. Offer section largely unverified (web search budget ran out). Second pass (2026-12-01): web search was still unavailable (budget exhausted), so no offer value was sourced in that pass; offer fields held from prior knowledge rather than a seen source: min_deposit_usd, swap_free, platforms, demo_free, support_languages. All other offer fields remain null.",
+  "observed": "2026-12-01"
+}

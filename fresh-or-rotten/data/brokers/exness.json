@@ -1,0 +1,301 @@
+{
+  "id": "exness",
+  "name": "Exness",
+  "listing_name": "Exness",
+  "group_parent": "Exness Group",
+  "domains": [
+    "exness.com"
+  ],
+  "founded": 2008,
+  "parent_status": {
+    "value": null,
+    "detail": "Privately held. Publishes Deloitte-reviewed operating metrics (volumes, withdrawals), not established that it publishes audited group accounts.",
+    "source": "https://www.exness.com/"
+  },
+  "entities": [
+    {
+      "id": "exness-sc",
+      "legal_name": "Exness (SC) Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD025",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Financial Commission member, Compensation Fund up to EUR 20,000 per client (voluntary scheme, not statutory)",
+        "source": "https://www.exness.com/client-protection/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "exness-ke",
+      "legal_name": "Exness (KE) Limited",
+      "regulator": "CMA_KE",
+      "licence_no": "162",
+      "register_url": "https://licensees.cma.or.ke/licenses/5/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "exness-za",
+      "legal_name": "Exness ZA (PTY) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "51024",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "exness-cw",
+      "legal_name": "Exness B.V.",
+      "regulator": "CBCS",
+      "licence_no": "0003LSI",
+      "register_url": "https://www.centralbank.cw/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Financial Commission member, Compensation Fund up to EUR 20,000 per client (voluntary scheme, not statutory)",
+        "source": "https://www.exness.com/client-protection/"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "exness-vg",
+      "legal_name": "Exness (VG) Ltd",
+      "regulator": "FSC_BVI",
+      "licence_no": "SIBA/L/20/1133",
+      "register_url": "https://www.bvifsc.vg/regulated-entities",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Financial Commission member, Compensation Fund up to EUR 20,000 per client (voluntary scheme, not statutory)",
+        "source": "https://www.exness.com/client-protection/"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "exness-mu",
+      "legal_name": "Exness (MU) Ltd",
+      "regulator": "FSC_MU",
+      "licence_no": "GB20025294",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "low"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "exness-sc",
+      "confidence": "low",
+      "evidence": "https://www.exness.com/regulation/",
+      "note": "Exness assigns non-African, non-EU clients to one of its offshore entities (Exness (SC) Ltd, Exness B.V. or Exness (VG) Ltd) at registration; the exact entity for this country was not verified. All three are tier-3 offshore licences."
+    },
+    "KE": {
+      "entity": "exness-ke",
+      "confidence": "high",
+      "evidence": "https://www.exness.com/regulation/",
+      "note": "Exness (KE) Limited, CMA non-dealing online forex broker licence 162 (confirmed on the CMA licensee list)."
+    },
+    "ZA": {
+      "entity": "exness-za",
+      "confidence": "low",
+      "evidence": "https://www.exness.com/regulation/",
+      "note": "Exness ZA (PTY) Ltd holds FSCA FSP 51024 (per exness.com; not independently checked on the FSCA register). Not verified that the SA client agreement is with this entity rather than an offshore Exness entity."
+    },
+    "IN": {
+      "entity": "exness-sc",
+      "confidence": "low",
+      "evidence": "https://www.exness.com/regulation/",
+      "note": "Exness assigns non-African, non-EU clients to one of its offshore entities (Exness (SC) Ltd, Exness B.V. or Exness (VG) Ltd) at registration; the exact entity for this country was not verified. All three are tier-3 offshore licences. Exness is on the RBI Alert List; it is not authorised in India."
+    },
+    "ID": {
+      "entity": "exness-sc",
+      "confidence": "low",
+      "evidence": "https://www.exness.com/regulation/",
+      "note": "Exness assigns non-African, non-EU clients to one of its offshore entities (Exness (SC) Ltd, Exness B.V. or Exness (VG) Ltd) at registration; the exact entity for this country was not verified. All three are tier-3 offshore licences. Not licensed by Bappebti; Bappebti has blocked many Exness-named domains (mostly lookalike/IB sites)."
+    },
+    "MY": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "",
+      "note": "Recollection (one third-party page agrees) that Exness does not accept residents of Malaysia; not confirmed on an Exness-owned page."
+    },
+    "VN": {
+      "entity": "exness-sc",
+      "confidence": "low",
+      "evidence": "https://www.exness.com/regulation/",
+      "note": "Exness assigns non-African, non-EU clients to one of its offshore entities (Exness (SC) Ltd, Exness B.V. or Exness (VG) Ltd) at registration; the exact entity for this country was not verified. All three are tier-3 offshore licences."
+    },
+    "BR": {
+      "entity": "exness-sc",
+      "confidence": "low",
+      "evidence": "https://www.exness.com/regulation/",
+      "note": "Exness assigns non-African, non-EU clients to one of its offshore entities (Exness (SC) Ltd, Exness B.V. or Exness (VG) Ltd) at registration; the exact entity for this country was not verified. All three are tier-3 offshore licences."
+    },
+    "MX": {
+      "entity": "exness-sc",
+      "confidence": "low",
+      "evidence": "https://www.exness.com/regulation/",
+      "note": "Exness assigns non-African, non-EU clients to one of its offshore entities (Exness (SC) Ltd, Exness B.V. or Exness (VG) Ltd) at registration; the exact entity for this country was not verified. All three are tier-3 offshore licences."
+    },
+    "CO": {
+      "entity": "exness-sc",
+      "confidence": "low",
+      "evidence": "https://www.exness.com/regulation/",
+      "note": "Exness assigns non-African, non-EU clients to one of its offshore entities (Exness (SC) Ltd, Exness B.V. or Exness (VG) Ltd) at registration; the exact entity for this country was not verified. All three are tier-3 offshore licences."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 10,
+      "eurusd_allin_pips": 1.0,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": 24,
+      "min_withdrawal_usd": 10,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": "1359763701",
+      "android_package": "com.exness.android.pa",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "id",
+        "vi",
+        "pt",
+        "es",
+        "hi",
+        "sw",
+        "ar",
+        "zh",
+        "th",
+        "fr"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": [
+          "Local bank transfer (NGN)"
+        ],
+        "local_currency_account": true,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": [
+          "M-Pesa"
+        ],
+        "local_currency_account": true,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": [
+          "Local bank transfer / instant EFT (ZAR)"
+        ],
+        "local_currency_account": true,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": [
+          "UPI"
+        ],
+        "local_currency_account": true,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": [
+          "Local bank transfer (IDR)"
+        ],
+        "local_currency_account": true,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": [
+          "Local bank transfer / internet banking (VND)"
+        ],
+        "local_currency_account": true,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": [
+          "PIX"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.exness.com/",
+      "payments": "https://www.exness.com/",
+      "accounts": "https://www.exness.com/"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Reserve Bank of India",
+      "country": "IN",
+      "date": "2022-09-07",
+      "target": "Exness (exness.com)",
+      "summary": "Named on the RBI Alert List of entities not authorised to deal in forex or operate an electronic forex trading platform in India (list first published 7 Sep 2022 and updated since).",
+      "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+    }
+  ],
+  "notes": "Brand is run through several legal entities. Exness (Cy) Ltd (CySEC 178/12) and Exness (UK) Ltd (FCA 730729) do not serve retail clients. Licence numbers SD025 (FSA Seychelles), 162 (CMA Kenya) and FSP 51024 were seen on exness.com; 162 also on the CMA licensee list. CBCS, BVI and Mauritius numbers are from memory of the Exness footer, not re-verified this session. Offer figures (min deposit, ~1.0 pip EURUSD, instant/24h withdrawals) and the local-payment entries are from prior knowledge of the Exness Standard account and were NOT re-verified this session; min deposit depends on payment method. Leads not recorded as signals (no direct evidence it targets the genuine firm): SC Malaysia Investor Alert List entry 'Exness Malaysia' as a potential clone (list as at 15 Mar 2022); Hong Kong SFC alert-list entry '(New) Exness' (sfc.hk/en/alert-list/3153); Philippine SEC warning Jan 2026 about an 'Exness Global' platform; Bappebti domain blocks of Exness-named sites (2021-2022 lists). No CySEC/FSCA fine found in search for 2024-2026. Web-search budget ran out before payment/onboarding details could be checked. SECOND PASS (offer data): no web searches were possible (shared search budget exhausted), so nothing was added from a source in this pass; all offer.default values and all by_country local_methods/local_currency_account entries are from prior knowledge. Fields left null are ones where recollection was not firm enough to meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

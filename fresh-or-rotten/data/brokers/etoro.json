@@ -1,0 +1,209 @@
+{
+  "id": "etoro",
+  "name": "eToro",
+  "listing_name": "eToro",
+  "group_parent": "eToro Group Ltd",
+  "domains": [
+    "etoro.com"
+  ],
+  "founded": 2007,
+  "parent_status": {
+    "value": "listed",
+    "detail": "Nasdaq: ETOR (IPO May 2025)",
+    "source": "https://www.etoro.com/"
+  },
+  "entities": [
+    {
+      "id": "etoro-sc",
+      "legal_name": "eToro (Seychelles) Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD076",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://www.etoro.com/customer-service/help/66648556/is-etoro-blocked-in-my-country/",
+      "note": "Listed on eToro's own 'Is eToro blocked in my country?' page as a jurisdiction where services are not available to new customers (page may be dated; re-check)."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://www.etoro.com/customer-service/help/66648556/is-etoro-blocked-in-my-country/",
+      "note": "Listed on eToro's own 'Is eToro blocked in my country?' page as a jurisdiction where services are not available to new customers (page may be dated; re-check)."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://www.etoro.com/customer-service/help/66648556/is-etoro-blocked-in-my-country/",
+      "note": "Listed on eToro's own 'Is eToro blocked in my country?' page as a jurisdiction where services are not available to new customers (page may be dated; re-check). eToro is also on the RBI Alert List."
+    },
+    "ID": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://www.etoro.com/customer-service/help/66648556/is-etoro-blocked-in-my-country/",
+      "note": "Listed on eToro's own 'Is eToro blocked in my country?' page as a jurisdiction where services are not available to new customers (page may be dated; re-check)."
+    },
+    "ZA": {
+      "entity": "etoro-sc",
+      "confidence": "low",
+      "evidence": "https://www.etoro.com/customer-service/regulation-license/entities/",
+      "note": "eToro (Seychelles) Ltd is eToro's entity for clients outside the EU/UK/Australia/US/UAE; routing and acceptance for this country were not verified."
+    },
+    "MY": {
+      "entity": "etoro-sc",
+      "confidence": "low",
+      "evidence": "https://www.etoro.com/customer-service/regulation-license/entities/",
+      "note": "eToro (Seychelles) Ltd is eToro's entity for clients outside the EU/UK/Australia/US/UAE; routing and acceptance for this country were not verified. eToro has been on the SC Malaysia Investor Alert List since May 2020 (not licensed in Malaysia)."
+    },
+    "VN": {
+      "entity": "etoro-sc",
+      "confidence": "low",
+      "evidence": "https://www.etoro.com/customer-service/regulation-license/entities/",
+      "note": "eToro (Seychelles) Ltd is eToro's entity for clients outside the EU/UK/Australia/US/UAE; routing and acceptance for this country were not verified."
+    },
+    "BR": {
+      "entity": "etoro-sc",
+      "confidence": "low",
+      "evidence": "https://www.etoro.com/customer-service/regulation-license/entities/",
+      "note": "eToro (Seychelles) Ltd is eToro's entity for clients outside the EU/UK/Australia/US/UAE; routing and acceptance for this country were not verified."
+    },
+    "MX": {
+      "entity": "etoro-sc",
+      "confidence": "low",
+      "evidence": "https://www.etoro.com/customer-service/regulation-license/entities/",
+      "note": "eToro (Seychelles) Ltd is eToro's entity for clients outside the EU/UK/Australia/US/UAE; routing and acceptance for this country were not verified."
+    },
+    "CO": {
+      "entity": "etoro-sc",
+      "confidence": "low",
+      "evidence": "https://www.etoro.com/customer-service/regulation-license/entities/",
+      "note": "eToro (Seychelles) Ltd is eToro's entity for clients outside the EU/UK/Australia/US/UAE; routing and acceptance for this country were not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard (single retail account)",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": 1.0,
+      "swap_free": true,
+      "withdrawal_fee": true,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": 30,
+      "platforms": [
+        "Proprietary"
+      ],
+      "ios_app_id": "674984916",
+      "android_package": "com.etoro.openbook",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "vi",
+        "ms",
+        "zh",
+        "ar",
+        "fr",
+        "de",
+        "it"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.etoro.com/trading/fees/",
+      "payments": "https://www.etoro.com/",
+      "accounts": "https://www.etoro.com/"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Securities Commission Malaysia",
+      "country": "MY",
+      "date": "2020-05-21",
+      "target": "eToro (etoro.com)",
+      "summary": "SC Malaysia added eToro to its Investor Alert List for dealing in securities and derivatives without a licence and operating a recognised market without authorisation.",
+      "url": "https://theedgemalaysia.com/article/etoro-added-scs-watch-list-unlicensed-entities"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Reserve Bank of India",
+      "country": "IN",
+      "date": "2022-09-07",
+      "target": "eToro (etoro.com)",
+      "summary": "Named on the RBI Alert List of entities not authorised to deal in forex or operate an electronic forex trading platform in India (list first published 7 Sep 2022 and updated since).",
+      "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+    },
+    {
+      "type": "fine",
+      "regulator": "US Securities and Exchange Commission",
+      "country": "US",
+      "date": "2024-09-12",
+      "target": "eToro USA LLC",
+      "summary": "eToro USA agreed to pay USD 1.5 million and to stop offering most crypto assets after the SEC found it operated as an unregistered broker and clearing agency for crypto assets offered as securities.",
+      "url": "https://www.financemagnates.com/fintech/etoro-usa-settles-with-sec-pays-15m-and-restricts-crypto-trading/"
+    }
+  ],
+  "notes": "Multi-asset platform (real stocks/ETFs/crypto plus CFDs); FX is offered as CFDs. Other entities (not serving the 10 countries): eToro (Europe) Ltd (CySEC 109/10), eToro (UK) Ltd (FCA 583263), eToro AUS Capital Limited (ASIC AFSL 491139), eToro USA, eToro (ME) Limited (ADGM FSRA). SD076 is from memory of eToro's entity page; the page itself (etoro.com/customer-service/regulation-license/entities/) lists eToro (Seychelles) Limited. Offer figures from prior knowledge, not re-verified this session: EURUSD from 1 pip, USD 5 fee on USD withdrawals with USD 30 minimum, USD 10/month inactivity fee only after 12 months without login, currency-conversion fee on non-USD deposits (accounts are USD-denominated). First-deposit minimum varies by country (USD 50-200 and higher for some) so it is null; withdrawal processing time null. Leads not recorded as signals: ASIC sued eToro Aus Capital on 3 Aug 2023 (media release 23-204MR, design and distribution obligations for CFDs) - still before the Federal Court in 2025 ([2025] FCA 904 was interlocutory), no penalty found; Philippine SEC advisory against eToro (2024, sec.gov.ph); SC Malaysia list of 7 Aug 2026 names 'Etoro Group' as a potential clone; Bappebti blocked eToro-named domains (2021). Web-search budget ran out before the Seychelles entity's country coverage could be confirmed. SECOND PASS (offer data): no web searches were possible (shared search budget exhausted), so nothing was added from a source in this pass; all filled offer.default values are from prior knowledge. Fields left null are ones where recollection was not firm enough to meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

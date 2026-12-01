@@ -1,0 +1,266 @@
+{
+  "id": "xtb",
+  "name": "XTB",
+  "listing_name": "XTB online investing",
+  "group_parent": "XTB S.A.",
+  "domains": [
+    "xtb.com"
+  ],
+  "founded": 2002,
+  "parent_status": {
+    "value": "listed",
+    "detail": "Warsaw Stock Exchange: XTB",
+    "source": "https://ir.xtb.com/en/about-us/who-we-are/"
+  },
+  "entities": [
+    {
+      "id": "xtb-bz",
+      "legal_name": "XTB International Limited",
+      "regulator": "FSC_BZ",
+      "licence_no": null,
+      "register_url": "https://www.belizefsc.org.bz/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No compensation scheme under the Belize licence",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "xtb-id",
+      "legal_name": "PT XTB Indonesia Berjangka",
+      "regulator": "BAPPEBTI",
+      "licence_no": null,
+      "register_url": "https://bappebti.go.id/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "low"
+    },
+    {
+      "id": "xtb-za",
+      "legal_name": "XTB Africa (Pty) Ltd",
+      "regulator": "FSCA",
+      "licence_no": null,
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "xtb-pl",
+      "legal_name": "XTB S.A.",
+      "regulator": "KNF",
+      "licence_no": null,
+      "register_url": "https://www.knf.gov.pl/en/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Polish investor compensation scheme (KDPW), up to EUR 22,000 equivalent",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "xtb-uk",
+      "legal_name": "XTB Limited (UK)",
+      "regulator": "FCA",
+      "licence_no": "522157",
+      "register_url": "https://register.fca.org.uk/s/search?q=522157&type=Companies",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "xtb-cy",
+      "legal_name": "XTB Limited (Cyprus)",
+      "regulator": "CYSEC",
+      "licence_no": "169/12",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "xtb-ae",
+      "legal_name": "XTB MENA Limited",
+      "regulator": "DFSA",
+      "licence_no": null,
+      "register_url": "https://www.dfsa.ae/public-register/firms",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://www.xtb.com/int/help-center/trading-account/which-countries-do-you-accept-clients-from",
+      "note": "XTB's help centre states that from March 2026 only residents of a short list of countries (Angola, Bermuda, Georgia, Macedonia, Malaysia, Mauritania, Moldova, Montenegro, Philippines, Saint Kitts and Nevis, Serbia) can open an account under XTB International Limited; this country is not on it and no local XTB entity serves it."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://www.xtb.com/int/help-center/trading-account/which-countries-do-you-accept-clients-from",
+      "note": "XTB's help centre states that from March 2026 only residents of a short list of countries (Angola, Bermuda, Georgia, Macedonia, Malaysia, Mauritania, Moldova, Montenegro, Philippines, Saint Kitts and Nevis, Serbia) can open an account under XTB International Limited; this country is not on it and no local XTB entity serves it. Kenya was also on the older explicit exclusion list."
+    },
+    "ZA": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://ir.xtb.com/en/about-us/structure-of-xtb-group/",
+      "note": "XTB Africa (Pty) Ltd has held an FSCA licence since 10 Aug 2021, but no evidence was found that it onboards retail clients; an XTB help page lists South Africa among restricted jurisdictions."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://www.xtb.com/int/help-center/trading-account/which-countries-do-you-accept-clients-from",
+      "note": "India is on XTB's explicit exclusion list and XTB is on the RBI Alert List."
+    },
+    "ID": {
+      "entity": "xtb-id",
+      "confidence": "low",
+      "evidence": "https://www.financemagnates.com/forex/brokers/xtb-gains-indonesian-uae-regulatory-approval-for-operations/",
+      "note": "XTB Indonesia Berjangka (acquired local broker) received a Bappebti PALN licence in Dec 2024 and later CFD approval; whether retail onboarding is live and under what terms was not confirmed. Indonesia is excluded from XTB International."
+    },
+    "MY": {
+      "entity": "xtb-bz",
+      "confidence": "high",
+      "evidence": "https://www.xtb.com/int/help-center/trading-account/which-countries-do-you-accept-clients-from",
+      "note": "Malaysia is on the March 2026 list of countries accepted under XTB International Limited (Belize)."
+    },
+    "VN": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://www.xtb.com/int/help-center/trading-account/which-countries-do-you-accept-clients-from",
+      "note": "XTB's help centre states that from March 2026 only residents of a short list of countries (Angola, Bermuda, Georgia, Macedonia, Malaysia, Mauritania, Moldova, Montenegro, Philippines, Saint Kitts and Nevis, Serbia) can open an account under XTB International Limited; this country is not on it and no local XTB entity serves it. Vietnam also appears on an XTB restricted-jurisdictions page."
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "high",
+      "evidence": "https://www.financemagnates.com/forex/brokers/xtb-considers-brazil-exit-six-months-after-license-over-protectionist-measures",
+      "note": "XTB obtained a Brazilian authorisation in 2025 but said in Oct 2025 that local conditions blocked the launch and it was reconsidering entry; not on the XTB International list."
+    },
+    "MX": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://www.xtb.com/int/help-center/trading-account/which-countries-do-you-accept-clients-from",
+      "note": "XTB's help centre states that from March 2026 only residents of a short list of countries (Angola, Bermuda, Georgia, Macedonia, Malaysia, Mauritania, Moldova, Montenegro, Philippines, Saint Kitts and Nevis, Serbia) can open an account under XTB International Limited; this country is not on it and no local XTB entity serves it. Historically LatAm clients were onboarded by XTB International via xtb.com/lat and third-party 2026 pages still list XTB for Mexico; verify."
+    },
+    "CO": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://www.xtb.com/int/help-center/trading-account/which-countries-do-you-accept-clients-from",
+      "note": "XTB's help centre states that from March 2026 only residents of a short list of countries (Angola, Bermuda, Georgia, Macedonia, Malaysia, Mauritania, Moldova, Montenegro, Philippines, Saint Kitts and Nevis, Serbia) can open an account under XTB International Limited; this country is not on it and no local XTB entity serves it. Historically LatAm clients were onboarded by XTB International via xtb.com/lat; verify."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 0,
+      "eurusd_allin_pips": 0.9,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": 24,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": "com.xtb.xmobile2",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "pl",
+        "es",
+        "pt",
+        "de",
+        "fr",
+        "it",
+        "cs",
+        "ro",
+        "ar",
+        "id",
+        "vi",
+        "th"
+      ]
+    },
+    "by_entity": {
+      "xtb-id": {
+        "min_deposit_usd": null,
+        "eurusd_allin_pips": null,
+        "swap_free": null
+      }
+    },
+    "by_country": {
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": false,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.xtb.com/int/account-and-fees",
+      "payments": "https://www.xtb.com/int/help-center",
+      "accounts": "https://www.xtb.com/int/account-and-fees"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "RBI",
+      "country": "IN",
+      "date": "2022-09-07",
+      "target": "XTB",
+      "summary": "XTB is named on the Reserve Bank of India Alert List of entities not authorised to deal in forex or operate forex electronic trading platforms in India.",
+      "url": "https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=4235"
+    }
+  ],
+  "notes": "Belize licence number left null: sources give different numbers (older 000302/438-style number, and '6442514' on a current help page). FSCA FSP number for XTB Africa and the Bappebti licence number not established. Offer figures (EURUSD about 0.9 pips typical on Standard, no minimum deposit, inactivity fee of about EUR 10/month only after 12 months without activity, small fee on withdrawals below a threshold, same-day processing) are group-level knowledge and were not re-verified for the Belize or Indonesian entities; swap-free is offered to selected countries under XTB International. MT4 is no longer offered; platform is xStation. XTB Chile (CMF securities agent, Feb 2025) exists but is out of scope. No KNF or other fine since Dec 2023 was found in the searches run (not an exhaustive register check). RBI Alert List date is the original publication date of the list; XTB's exact date of addition not confirmed. Second pass (no web search was available; search budget exhausted): all offer.default fields are from prior knowledge of XTB's long-standing published terms (no minimum deposit, Standard EURUSD about 0.9 typical, inactivity fee only after 12 months, xStation only, Android package), as is local_currency_account=false for Malaysia under XTB International (USD/EUR accounts). Malaysian local payment methods, iOS app id and all Indonesian-entity terms not established.",
+  "observed": "2026-12-01"
+}

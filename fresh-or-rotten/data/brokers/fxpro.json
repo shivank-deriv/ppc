@@ -1,0 +1,221 @@
+{
+  "id": "fxpro",
+  "name": "FxPro",
+  "listing_name": "FxPro",
+  "group_parent": "FxPro Group Limited",
+  "domains": [
+    "fxpro.com"
+  ],
+  "founded": 2006,
+  "parent_status": {
+    "value": null,
+    "detail": "Privately held.",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "fxpro-bs",
+      "legal_name": "FxPro Global Markets Ltd",
+      "regulator": "SCB",
+      "licence_no": "SIA-F184",
+      "register_url": "https://www.scb.gov.bs/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No compensation scheme reported for the Bahamas or Seychelles entities (third-party report; not checked in legal documents)",
+        "source": "https://www.fxpro.com/about/licences"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "fxpro-sc",
+      "legal_name": "Invemonde Trading Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD120",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "fxpro-bs",
+      "confidence": "low",
+      "evidence": "https://www.fxpro.com/about/licences",
+      "note": "FxPro onboards non-UK/EU clients through FxPro Global Markets Ltd (Bahamas) or its partner Invemonde Trading Ltd (Seychelles); which of the two a resident of this country gets, and whether the country is accepted, was not verified."
+    },
+    "KE": {
+      "entity": "fxpro-bs",
+      "confidence": "low",
+      "evidence": "https://www.fxpro.com/about/licences",
+      "note": "FxPro onboards non-UK/EU clients through FxPro Global Markets Ltd (Bahamas) or its partner Invemonde Trading Ltd (Seychelles); which of the two a resident of this country gets, and whether the country is accepted, was not verified."
+    },
+    "ZA": {
+      "entity": "fxpro-bs",
+      "confidence": "low",
+      "evidence": "https://www.fxpro.com/about/licences",
+      "note": "FxPro onboards non-UK/EU clients through FxPro Global Markets Ltd (Bahamas) or its partner Invemonde Trading Ltd (Seychelles); which of the two a resident of this country gets, and whether the country is accepted, was not verified. FxPro Financial Services Ltd previously held FSCA FSP 45052; third-party reporting (Oct 2026) says FxPro no longer lists an FSCA authorisation."
+    },
+    "IN": {
+      "entity": "fxpro-bs",
+      "confidence": "low",
+      "evidence": "https://www.fxpro.com/about/licences",
+      "note": "FxPro onboards non-UK/EU clients through FxPro Global Markets Ltd (Bahamas) or its partner Invemonde Trading Ltd (Seychelles); which of the two a resident of this country gets, and whether the country is accepted, was not verified. Not authorised in India."
+    },
+    "ID": {
+      "entity": "fxpro-bs",
+      "confidence": "low",
+      "evidence": "https://www.fxpro.com/about/licences",
+      "note": "FxPro onboards non-UK/EU clients through FxPro Global Markets Ltd (Bahamas) or its partner Invemonde Trading Ltd (Seychelles); which of the two a resident of this country gets, and whether the country is accepted, was not verified."
+    },
+    "MY": {
+      "entity": "fxpro-bs",
+      "confidence": "low",
+      "evidence": "https://www.fxpro.com/about/licences",
+      "note": "FxPro onboards non-UK/EU clients through FxPro Global Markets Ltd (Bahamas) or its partner Invemonde Trading Ltd (Seychelles); which of the two a resident of this country gets, and whether the country is accepted, was not verified."
+    },
+    "VN": {
+      "entity": "fxpro-bs",
+      "confidence": "low",
+      "evidence": "https://www.fxpro.com/about/licences",
+      "note": "FxPro onboards non-UK/EU clients through FxPro Global Markets Ltd (Bahamas) or its partner Invemonde Trading Ltd (Seychelles); which of the two a resident of this country gets, and whether the country is accepted, was not verified."
+    },
+    "BR": {
+      "entity": "fxpro-bs",
+      "confidence": "low",
+      "evidence": "https://www.fxpro.com/about/licences",
+      "note": "FxPro onboards non-UK/EU clients through FxPro Global Markets Ltd (Bahamas) or its partner Invemonde Trading Ltd (Seychelles); which of the two a resident of this country gets, and whether the country is accepted, was not verified."
+    },
+    "MX": {
+      "entity": "fxpro-bs",
+      "confidence": "low",
+      "evidence": "https://www.fxpro.com/about/licences",
+      "note": "FxPro onboards non-UK/EU clients through FxPro Global Markets Ltd (Bahamas) or its partner Invemonde Trading Ltd (Seychelles); which of the two a resident of this country gets, and whether the country is accepted, was not verified."
+    },
+    "CO": {
+      "entity": "fxpro-bs",
+      "confidence": "low",
+      "evidence": "https://www.fxpro.com/about/licences",
+      "note": "FxPro onboards non-UK/EU clients through FxPro Global Markets Ltd (Bahamas) or its partner Invemonde Trading Ltd (Seychelles); which of the two a resident of this country gets, and whether the country is accepted, was not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 100,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": true,
+      "withdrawal_processing_hours": 24,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "cTrader",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "vi",
+        "id",
+        "ar",
+        "zh",
+        "th"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.fxpro.com/",
+      "payments": "https://www.fxpro.com/",
+      "accounts": "https://www.fxpro.com/"
+    }
+  },
+  "signals": [],
+  "notes": "SIA-F184 (SCB) and Invemonde Trading Ltd SD120 (FSA Seychelles, trading as FxPro) are as shown on fxpro.com/about/licences via search results; one third-party site gives SD102 for Invemonde, so check the FSA register. Other entities: FxPro UK Limited (FCA 509956) and FxPro Financial Services Ltd (CySEC 078/07), whose EU/Cyprus client book was reported in Oct 2026 as being sold to Capital.com pending CySEC approval. Offer figures from prior knowledge, not re-verified this session: USD 100 minimum, no deposit/withdrawal fees, withdrawals processed within one working day, inactivity charge after about 6 months without activity (one-off maintenance fee then monthly fee) - hence inactivity_fee_first_12m true. Typical Standard EURUSD cost is recalled as roughly 1.2-1.5 pips but left null as unverified. Negative balance protection is FxPro's stated group policy (from memory). No regulator fine or sanction 2024-2026 found in search; local-regulator alert lists were not exhaustively checked (web-search budget ran out). SECOND PASS (offer data): no web searches were possible (shared search budget exhausted), so nothing was added from a source in this pass; all filled offer.default values are from prior knowledge. Fields left null are ones where recollection was not firm enough to meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

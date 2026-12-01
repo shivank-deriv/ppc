@@ -1,0 +1,251 @@
+{
+  "id": "go-markets",
+  "name": "GO Markets",
+  "listing_name": "GO Markets",
+  "group_parent": "GO Markets Group",
+  "domains": [
+    "gomarkets.com"
+  ],
+  "founded": 2006,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "go-sc",
+      "legal_name": "GO Markets International Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD043",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "go-mu",
+      "legal_name": "GO Markets Pty Ltd (MU)",
+      "regulator": "FSC_MU",
+      "licence_no": "GB19024896",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "go-au",
+      "legal_name": "GO Markets Pty Ltd",
+      "regulator": "ASIC",
+      "licence_no": "254963",
+      "register_url": "https://connectonline.asic.gov.au/RegistrySearch/faces/landing/ProfessionalRegisters.jspx",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme",
+        "source": ""
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "go-cy",
+      "legal_name": "GO Markets Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "322/17",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "go-sc",
+      "confidence": "low",
+      "evidence": "https://www.gomarkets.com/en-int/documents",
+      "note": "International site; contracting entity is either GO Markets International Ltd (Seychelles, SD043) or GO Markets Pty Ltd (MU) (Mauritius). Not resolved from the client agreement, and country acceptance not confirmed."
+    },
+    "KE": {
+      "entity": "go-sc",
+      "confidence": "low",
+      "evidence": "https://www.gomarkets.com/en-int/documents",
+      "note": "International site; contracting entity is either GO Markets International Ltd (Seychelles, SD043) or GO Markets Pty Ltd (MU) (Mauritius). Not resolved from the client agreement, and country acceptance not confirmed."
+    },
+    "ZA": {
+      "entity": "go-sc",
+      "confidence": "low",
+      "evidence": "https://www.gomarkets.com/en-int/documents",
+      "note": "International site; contracting entity is either GO Markets International Ltd (Seychelles, SD043) or GO Markets Pty Ltd (MU) (Mauritius). Not resolved from the client agreement, and country acceptance not confirmed."
+    },
+    "IN": {
+      "entity": "go-sc",
+      "confidence": "low",
+      "evidence": "https://www.gomarkets.com/en-int/documents",
+      "note": "International site; contracting entity is either GO Markets International Ltd (Seychelles, SD043) or GO Markets Pty Ltd (MU) (Mauritius). Not resolved from the client agreement, and country acceptance not confirmed."
+    },
+    "ID": {
+      "entity": "go-sc",
+      "confidence": "low",
+      "evidence": "https://www.gomarkets.com/en-int/documents",
+      "note": "International site; contracting entity is either GO Markets International Ltd (Seychelles, SD043) or GO Markets Pty Ltd (MU) (Mauritius). Not resolved from the client agreement, and country acceptance not confirmed."
+    },
+    "MY": {
+      "entity": "go-sc",
+      "confidence": "low",
+      "evidence": "https://www.gomarkets.com/en-int/documents",
+      "note": "International site; contracting entity is either GO Markets International Ltd (Seychelles, SD043) or GO Markets Pty Ltd (MU) (Mauritius). Not resolved from the client agreement, and country acceptance not confirmed."
+    },
+    "VN": {
+      "entity": "go-sc",
+      "confidence": "low",
+      "evidence": "https://www.gomarkets.com/en-int/documents",
+      "note": "International site; contracting entity is either GO Markets International Ltd (Seychelles, SD043) or GO Markets Pty Ltd (MU) (Mauritius). Not resolved from the client agreement, and country acceptance not confirmed."
+    },
+    "BR": {
+      "entity": "go-sc",
+      "confidence": "low",
+      "evidence": "https://www.gomarkets.com/en-int/documents",
+      "note": "International site; contracting entity is either GO Markets International Ltd (Seychelles, SD043) or GO Markets Pty Ltd (MU) (Mauritius). Not resolved from the client agreement, and country acceptance not confirmed."
+    },
+    "MX": {
+      "entity": "go-sc",
+      "confidence": "low",
+      "evidence": "https://www.gomarkets.com/en-int/documents",
+      "note": "International site; contracting entity is either GO Markets International Ltd (Seychelles, SD043) or GO Markets Pty Ltd (MU) (Mauritius). Not resolved from the client agreement, and country acceptance not confirmed."
+    },
+    "CO": {
+      "entity": "go-sc",
+      "confidence": "low",
+      "evidence": "https://www.gomarkets.com/en-int/documents",
+      "note": "International site; contracting entity is either GO Markets International Ltd (Seychelles, SD043) or GO Markets Pty Ltd (MU) (Mauritius). Not resolved from the client agreement, and country acceptance not confirmed."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "cTrader",
+        "TradingView"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "zh",
+        "id",
+        "vi",
+        "th",
+        "ar",
+        "es"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "",
+      "payments": "",
+      "accounts": "https://www.gomarkets.com/en-int/documents",
+      "execution": "https://www.int.gomarkets.com/wp-content/uploads/2020/12/SC-Execution-Policy-2020.pdf"
+    }
+  },
+  "signals": [],
+  "notes": "Some listings also mention a St Vincent registration. Mauritius licence number GB19024896 is from review sites, not the FSC register. Leads, unverified: Standard account spreads from 0.8 pip with no commission, minimum deposit USD 200 on the Australian entity. No sanctions or local-regulator warnings found; the only FCA notice found is a 2016 clone warning. Offer section largely unverified (web search budget ran out). Second pass (2026-12-01): web search was still unavailable (budget exhausted), so no offer value was sourced in that pass; offer fields held from prior knowledge rather than a seen source: swap_free, withdrawal_fee, deposit_fee, inactivity_fee_first_12m, platforms, demo_free, support_languages (execution policy PDF was seen in first-pass search results). All other offer fields remain null.",
+  "observed": "2026-12-01"
+}

@@ -1,0 +1,261 @@
+{
+  "id": "equiti",
+  "name": "Equiti",
+  "listing_name": "Equiti",
+  "group_parent": "Equiti Group",
+  "domains": [
+    "equiti.com",
+    "fxpesa.com"
+  ],
+  "founded": null,
+  "parent_status": {
+    "value": null,
+    "detail": "Privately held; UK entity Equiti Capital UK Limited files accounts at Companies House (not checked)",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "equiti-ke",
+      "legal_name": "EGM Securities Limited (trading as FXPesa)",
+      "regulator": "CMA_KE",
+      "licence_no": "107",
+      "register_url": "https://licensees.cma.or.ke/licenses/5",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "equiti-sc",
+      "legal_name": "Equiti Brokerage (Seychelles) Limited",
+      "regulator": "FSA_SC",
+      "licence_no": "SD064",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "equiti-uk",
+      "legal_name": "Equiti Capital UK Limited",
+      "regulator": "FCA",
+      "licence_no": "528328",
+      "register_url": "https://register.fca.org.uk/s/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "equiti-ae",
+      "legal_name": "Equiti Securities Currencies Brokers LLC",
+      "regulator": "SCA_UAE",
+      "licence_no": "20200000026",
+      "register_url": "https://www.sca.gov.ae/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "equiti-jo",
+      "legal_name": "Equiti Group Limited Jordan LLC",
+      "regulator": "JSC_JO",
+      "licence_no": null,
+      "register_url": "https://www.jsc.gov.jo/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "equiti-sc",
+      "confidence": "low",
+      "evidence": "https://www.equiti.com/",
+      "note": "International retail clients outside the group's licensed markets are routed to the Seychelles entity; country acceptance not confirmed."
+    },
+    "KE": {
+      "entity": "equiti-ke",
+      "confidence": "high",
+      "evidence": "https://www.fxpesa.com/ke-en/about-us",
+      "note": "Kenyan retail clients are served by EGM Securities under the FXPesa brand (CMA-licensed since 2018)."
+    },
+    "ZA": {
+      "entity": "equiti-sc",
+      "confidence": "low",
+      "evidence": "https://www.equiti.com/",
+      "note": "International retail clients outside the group's licensed markets are routed to the Seychelles entity; country acceptance not confirmed."
+    },
+    "IN": {
+      "entity": "equiti-sc",
+      "confidence": "low",
+      "evidence": "https://www.equiti.com/",
+      "note": "International retail clients outside the group's licensed markets are routed to the Seychelles entity; country acceptance not confirmed."
+    },
+    "ID": {
+      "entity": "equiti-sc",
+      "confidence": "low",
+      "evidence": "https://www.equiti.com/",
+      "note": "International retail clients outside the group's licensed markets are routed to the Seychelles entity; country acceptance not confirmed."
+    },
+    "MY": {
+      "entity": "equiti-sc",
+      "confidence": "low",
+      "evidence": "https://www.equiti.com/",
+      "note": "International retail clients outside the group's licensed markets are routed to the Seychelles entity; country acceptance not confirmed."
+    },
+    "VN": {
+      "entity": "equiti-sc",
+      "confidence": "low",
+      "evidence": "https://www.equiti.com/",
+      "note": "International retail clients outside the group's licensed markets are routed to the Seychelles entity; country acceptance not confirmed."
+    },
+    "BR": {
+      "entity": "equiti-sc",
+      "confidence": "low",
+      "evidence": "https://www.equiti.com/",
+      "note": "International retail clients outside the group's licensed markets are routed to the Seychelles entity; country acceptance not confirmed."
+    },
+    "MX": {
+      "entity": "equiti-sc",
+      "confidence": "low",
+      "evidence": "https://www.equiti.com/",
+      "note": "International retail clients outside the group's licensed markets are routed to the Seychelles entity; country acceptance not confirmed."
+    },
+    "CO": {
+      "entity": "equiti-sc",
+      "confidence": "low",
+      "evidence": "https://www.equiti.com/",
+      "note": "International retail clients outside the group's licensed markets are routed to the Seychelles entity; country acceptance not confirmed."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "ar"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": [
+          "M-Pesa"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "",
+      "payments": "",
+      "accounts": ""
+    }
+  },
+  "signals": [],
+  "notes": "In Kenya the retail brand is FXPesa (EGM Securities), not Equiti. CMA licence 107, Seychelles SD064 and FCA 528328 are from memory and were not confirmed in search results (the group and its regulators were confirmed); verify on the registers. Other group licences: Equiti Global Markets Ltd (CySEC), Equiti AM CJSC (Central Bank of Armenia), EGM Futures DMCC (SCA). No FSCA or SEC Nigeria licence found. No sanctions found; UAE SCA (April 2024) and other notices concern impersonators (equiiti.com). Offer section largely unverified (web search budget ran out). Second pass (2026-12-01): web search was still unavailable (budget exhausted), so no offer value was sourced in that pass; offer fields held from prior knowledge rather than a seen source: swap_free, platforms, demo_free, support_languages, KE M-Pesa. All other offer fields remain null.",
+  "observed": "2026-12-01"
+}

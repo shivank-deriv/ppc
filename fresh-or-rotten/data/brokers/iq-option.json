@@ -1,0 +1,251 @@
+{
+  "id": "iq-option",
+  "name": "IQ Option",
+  "listing_name": "Quadcode",
+  "group_parent": "Quadcode (IQOption Holding Ltd)",
+  "domains": [
+    "iqoption.com"
+  ],
+  "founded": 2013,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held; no listed or bank parent",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "iqoption-ag",
+      "legal_name": "SKY LADDER LLC",
+      "regulator": "NONE",
+      "licence_no": null,
+      "register_url": "",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "iqoption-eu",
+      "legal_name": "IQOption Europe Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "247/14",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Investor Compensation Fund (Cyprus), up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "iqoption-ag",
+      "confidence": "low",
+      "evidence": "https://apps.apple.com/ae/app/iq-broker/id1251959800",
+      "note": "Non-EEA clients are served by SKY LADDER LLC (Antigua and Barbuda, reg. ILLC 004), which holds no brokerage licence. Entity name taken from the broker's App Store listing; the terms and conditions page could not be read."
+    },
+    "KE": {
+      "entity": "iqoption-ag",
+      "confidence": "low",
+      "evidence": "https://apps.apple.com/ae/app/iq-broker/id1251959800",
+      "note": "Non-EEA clients are served by SKY LADDER LLC (Antigua and Barbuda, reg. ILLC 004), which holds no brokerage licence. Entity name taken from the broker's App Store listing; the terms and conditions page could not be read."
+    },
+    "ZA": {
+      "entity": "iqoption-ag",
+      "confidence": "low",
+      "evidence": "https://apps.apple.com/ae/app/iq-broker/id1251959800",
+      "note": "Non-EEA clients are served by SKY LADDER LLC (Antigua and Barbuda, reg. ILLC 004), which holds no brokerage licence. Entity name taken from the broker's App Store listing; the terms and conditions page could not be read."
+    },
+    "IN": {
+      "entity": "iqoption-ag",
+      "confidence": "low",
+      "evidence": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235",
+      "note": "On the RBI Alert List."
+    },
+    "ID": {
+      "entity": "iqoption-ag",
+      "confidence": "low",
+      "evidence": "https://nasional.kontan.co.id/news/1222-situs-trading-online-ilegal-diblokir-ada-binomo-iq-option-olymptrade-dll",
+      "note": "Domains blocked by Bappebti; whether new Indonesian registrations are accepted was not confirmed."
+    },
+    "MY": {
+      "entity": "iqoption-ag",
+      "confidence": "low",
+      "evidence": "https://apps.apple.com/ae/app/iq-broker/id1251959800",
+      "note": "Non-EEA clients are served by SKY LADDER LLC (Antigua and Barbuda, reg. ILLC 004), which holds no brokerage licence. Entity name taken from the broker's App Store listing; the terms and conditions page could not be read."
+    },
+    "VN": {
+      "entity": "iqoption-ag",
+      "confidence": "low",
+      "evidence": "https://apps.apple.com/ae/app/iq-broker/id1251959800",
+      "note": "Non-EEA clients are served by SKY LADDER LLC (Antigua and Barbuda, reg. ILLC 004), which holds no brokerage licence. Entity name taken from the broker's App Store listing; the terms and conditions page could not be read."
+    },
+    "BR": {
+      "entity": "iqoption-ag",
+      "confidence": "low",
+      "evidence": "https://www.istoedinheiro.com.br/cvm-alerta-sobre-atuacao-irregular-da-iq-option-no-mercado-forex/",
+      "note": "Large Brazilian client base despite the CVM stop order of April 2020 (Ato Declaratório 17.790)."
+    },
+    "MX": {
+      "entity": "iqoption-ag",
+      "confidence": "low",
+      "evidence": "https://apps.apple.com/ae/app/iq-broker/id1251959800",
+      "note": "Non-EEA clients are served by SKY LADDER LLC (Antigua and Barbuda, reg. ILLC 004), which holds no brokerage licence. Entity name taken from the broker's App Store listing; the terms and conditions page could not be read."
+    },
+    "CO": {
+      "entity": "iqoption-ag",
+      "confidence": "low",
+      "evidence": "https://apps.apple.com/ae/app/iq-broker/id1251959800",
+      "note": "Non-EEA clients are served by SKY LADDER LLC (Antigua and Barbuda, reg. ILLC 004), which holds no brokerage licence. Entity name taken from the broker's App Store listing; the terms and conditions page could not be read."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Real account",
+      "min_deposit_usd": 10,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": null,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": true,
+      "withdrawal_processing_hours": 72,
+      "min_withdrawal_usd": 2,
+      "platforms": [
+        "Proprietary"
+      ],
+      "ios_app_id": "1251959800",
+      "android_package": "com.iqoption",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "pt",
+        "es",
+        "id",
+        "vi",
+        "hi",
+        "ar",
+        "th",
+        "zh",
+        "fr"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": [
+          "PIX",
+          "Boleto"
+        ],
+        "local_currency_account": true,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://iqoption.com/en/terms-and-conditions/terms-conditions",
+      "payments": "",
+      "accounts": ""
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "CVM",
+      "country": "BR",
+      "date": "2020-04-20",
+      "target": "IQ Option Ltd (iqoption.com)",
+      "summary": "CVM Ato Declaratório 17.790 (stop order) declared IQ Option not authorised to solicit clients resident in Brazil and ordered the offer suspended.",
+      "url": "https://www.istoedinheiro.com.br/cvm-alerta-sobre-atuacao-irregular-da-iq-option-no-mercado-forex/"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "RBI",
+      "country": "IN",
+      "date": "2022-09-07",
+      "target": "IQ Option",
+      "summary": "IQ Option is named on the Reserve Bank of India's Alert List of entities not authorised to deal in forex or operate forex trading platforms in India.",
+      "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Bappebti",
+      "country": "ID",
+      "date": "2022-02-02",
+      "target": "IQ Option domains",
+      "summary": "Bappebti reported blocking 1,222 unlicensed trading sites in 2021, including IQ Option among 92 binary-option entities.",
+      "url": "https://nasional.kontan.co.id/news/1222-situs-trading-online-ilegal-diblokir-ada-binomo-iq-option-olymptrade-dll"
+    }
+  ],
+  "notes": "Listing name is Quadcode, the technology group behind the IQ Option brand. The main product outside the EEA is binary/digital options alongside FX and CFDs with variable spreads; no typical EURUSD cost is published, so eurusd_allin_pips is null. The App Store listing (id 1251959800) currently appears as 'IQ Broker'/'IQ Trading' in some storefronts and names SKY LADDER LLC, The Colony House, 41 Nevis Street, St John's, Antigua and Barbuda; earlier contracting entities were in St Vincent and Seychelles. One review claims Antigua FSRC oversight; not verified, treated as unlicensed. Leads not recorded as signals: (1) CVM administrative sanctioning proceedings in 2026 that cite continued offering after the 2020 stop order, with a settlement proposal rejected (gov.br/cvm, PAS 19957.006709/2021-81; attribution to IQ Option to be confirmed); (2) third-party pages say IQ Option is on the SC Malaysia and MAS investor alert lists, not confirmed on the regulators' sites; (3) Philippines SEC advisory of 16 June 2021 (sec.gov.ph); (4) Bank of Russia warning list entry for IQOPTION PAYMENT LTD. The Bappebti signal date is the news publication date. Inactivity fee (EUR/USD 10 per month after 90 days), USD 10 minimum deposit and Android package are from memory; withdrawal terms not verified (web search budget ran out). Second pass (2026-12-01): web search was still unavailable (budget exhausted), so no offer value was sourced in that pass; offer fields held from prior knowledge rather than a seen source: min_deposit_usd, deposit_fee, inactivity_fee_first_12m, min_withdrawal_usd, withdrawal_processing_hours (stated 'up to 3 business days'), deposit_bonus_lockin (bonuses discontinued years ago), android_package, support_languages, BR local methods and BRL account. All other offer fields remain null.",
+  "observed": "2026-12-01"
+}

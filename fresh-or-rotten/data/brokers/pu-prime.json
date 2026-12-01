@@ -1,0 +1,270 @@
+{
+  "id": "pu-prime",
+  "name": "PU Prime",
+  "listing_name": "PU Prime",
+  "group_parent": "PU Prime Group (formerly Pacific Union)",
+  "domains": [
+    "puprime.com"
+  ],
+  "founded": 2015,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "puprime-sc",
+      "legal_name": "PU Prime Ltd (formerly Pacific Union (Seychelles) Limited)",
+      "regulator": "FSA_SC",
+      "licence_no": "SD050",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "puprime-mu",
+      "legal_name": "PU Prime Ltd (Mauritius)",
+      "regulator": "FSC_MU",
+      "licence_no": "GB23202672",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "puprime-za",
+      "legal_name": "PU Prime (PTY) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "52218",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "low"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "puprime-sc",
+      "confidence": "low",
+      "evidence": "https://www.puprime.com/account-types/",
+      "note": "Assumed: puprime.com onboards international clients through the Seychelles entity (licence SD050). PU Prime also has a Mauritius-licensed entity; the per-country split was not verified."
+    },
+    "KE": {
+      "entity": "puprime-sc",
+      "confidence": "low",
+      "evidence": "https://www.puprime.com/account-types/",
+      "note": "Assumed: puprime.com onboards international clients through the Seychelles entity (licence SD050). PU Prime also has a Mauritius-licensed entity; the per-country split was not verified."
+    },
+    "ZA": {
+      "entity": "puprime-za",
+      "confidence": "low",
+      "evidence": "https://www.puprime.com/account-types/",
+      "note": "PU Prime advertises FSCA FSP 52218; not verified that South African clients contract with that entity rather than the Seychelles one."
+    },
+    "IN": {
+      "entity": "puprime-sc",
+      "confidence": "low",
+      "evidence": "https://www.puprime.com/account-types/",
+      "note": "Assumed: puprime.com onboards international clients through the Seychelles entity (licence SD050). PU Prime also has a Mauritius-licensed entity; the per-country split was not verified. PU Prime is on the RBI Alert List."
+    },
+    "ID": {
+      "entity": "puprime-sc",
+      "confidence": "low",
+      "evidence": "https://www.puprime.com/account-types/",
+      "note": "Assumed: puprime.com onboards international clients through the Seychelles entity (licence SD050). PU Prime also has a Mauritius-licensed entity; the per-country split was not verified."
+    },
+    "MY": {
+      "entity": "puprime-sc",
+      "confidence": "low",
+      "evidence": "https://www.puprime.com/account-types/",
+      "note": "Assumed: puprime.com onboards international clients through the Seychelles entity (licence SD050). PU Prime also has a Mauritius-licensed entity; the per-country split was not verified."
+    },
+    "VN": {
+      "entity": "puprime-sc",
+      "confidence": "low",
+      "evidence": "https://www.puprime.com/account-types/",
+      "note": "Assumed: puprime.com onboards international clients through the Seychelles entity (licence SD050). PU Prime also has a Mauritius-licensed entity; the per-country split was not verified."
+    },
+    "BR": {
+      "entity": "puprime-sc",
+      "confidence": "low",
+      "evidence": "https://www.puprime.com/account-types/",
+      "note": "Assumed: puprime.com onboards international clients through the Seychelles entity (licence SD050). PU Prime also has a Mauritius-licensed entity; the per-country split was not verified."
+    },
+    "MX": {
+      "entity": "puprime-sc",
+      "confidence": "low",
+      "evidence": "https://www.puprime.com/account-types/",
+      "note": "Assumed: puprime.com onboards international clients through the Seychelles entity (licence SD050). PU Prime also has a Mauritius-licensed entity; the per-country split was not verified."
+    },
+    "CO": {
+      "entity": "puprime-sc",
+      "confidence": "low",
+      "evidence": "https://www.puprime.com/account-types/",
+      "note": "Assumed: puprime.com onboards international clients through the Seychelles entity (licence SD050). PU Prime also has a Mauritius-licensed entity; the per-country split was not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 50,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "zh",
+        "vi",
+        "th",
+        "id",
+        "ms",
+        "es",
+        "pt",
+        "ar"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": [
+          "Local bank transfer (IDR)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": [
+          "Local bank transfer (MYR)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": [
+          "Local bank transfer (VND)"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": "https://www.puprime.com/account-types/"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "FCA",
+      "country": "GB",
+      "date": "2023-05-10",
+      "target": "PU prime / Pacific Union (Seychelles) Limited",
+      "summary": "FCA warning that the firm may be providing financial services in the UK without authorisation (first reported May 2023; the IOSCO I-SCAN record shows a re-publication dated 2026-03-06).",
+      "url": "https://www.fca.org.uk/news/warnings/pu-prime-pacific-union-seychelles-limited"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Danish FSA (Finanstilsynet)",
+      "country": "DK",
+      "date": "2023-05-30",
+      "target": "Pacific Union (Seychelles) Limited (PU Prime)",
+      "summary": "Danish FSA warning against conducting securities trading with the firm, which is not authorised in Denmark.",
+      "url": "https://www.dfsa.dk/supervision/warnings-against-companies/2023/warning-against-conducting-securities-trading-with-pacific-union-seychelles-limited-pu-prime"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Reserve Bank of India",
+      "country": "IN",
+      "date": "2023-11-24",
+      "target": "PU Prime",
+      "summary": "Named on the RBI Alert List of entities not authorised to deal in forex or operate electronic forex trading platforms in India. Appears in the list as updated by the RBI press release of 24 November 2023.",
+      "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+    }
+  ],
+  "notes": "Help centre says Standard has no minimum to open but USD 50 is needed to trade; 50 recorded. eurusd_allin_pips null: only the advertised 'from 1.3' figure is known. PU Prime runs deposit-bonus (credit) promotions; terms not verified, so deposit_bonus_lockin is null. FSCA entity legal name not confirmed on the register (licence number 52218 is from puprime.com). Other entities: a UAE CMA/SCA Category 5 introducing licence (20200000388), a Cyprus payment agent, an SVG LLC, and the older Pacific Union ASIC licence. Further leads not recorded as signals: Bank of Russia warning list entry (https://www.cbr.ru/eng/inside/warning-list/detail/?id=10591), Quebec AMF warning on Pacific Union Limited, IOSCO I-SCAN entries for 'PU Prime Limited' (id 35823) and 'PU Prime LLC' (id 56069). Exact FCA first publication date is from secondary reporting. Pass 2 (offer fill, no web searches available: budget exhausted): offer fields from prior knowledge rather than a source seen in this pass: swap_free, deposit_fee, platforms, demo_free, products, live_chat, digital_onboarding, support_languages, by_country local_methods (min_deposit_usd seen on puprime.com in pass 1).",
+  "observed": "2026-12-01"
+}

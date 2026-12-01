@@ -1,0 +1,279 @@
+{
+  "id": "swissquote",
+  "name": "Swissquote",
+  "listing_name": "Swissquote",
+  "group_parent": "Swissquote Group Holding Ltd",
+  "domains": [
+    "swissquote.com"
+  ],
+  "founded": 1996,
+  "parent_status": {
+    "value": "listed",
+    "detail": "SIX Swiss Exchange: SQN; operating company is a licensed Swiss bank",
+    "source": "https://www.swissquote.com/en/group/company/structure"
+  },
+  "entities": [
+    {
+      "id": "sq-ch",
+      "legal_name": "Swissquote Bank Ltd",
+      "regulator": "FINMA",
+      "licence_no": null,
+      "register_url": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "Swiss depositor protection (esisuisse), up to CHF 100,000 of cash deposits",
+        "source": "https://www.esisuisse.ch/en"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "sq-za",
+      "legal_name": "Swissquote South Africa (Pty) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "43908",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "sq-uk",
+      "legal_name": "Swissquote Ltd",
+      "regulator": "FCA",
+      "licence_no": "562170",
+      "register_url": "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10821-562170",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "sq-lu",
+      "legal_name": "Swissquote Bank Europe SA",
+      "regulator": "EU_OTHER",
+      "licence_no": null,
+      "register_url": "https://www.cssf.lu/en/supervised-entities/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "Luxembourg deposit guarantee (FGDL) up to EUR 100,000 and investor compensation (SIIL) up to EUR 20,000",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "sq-ae",
+      "legal_name": "Swissquote MEA Ltd",
+      "regulator": "DFSA",
+      "licence_no": null,
+      "register_url": "https://www.dfsa.ae/public-register/firms",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "sq-cy",
+      "legal_name": "Swissquote Capital Markets Limited",
+      "regulator": "CYSEC",
+      "licence_no": null,
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": null,
+        "source": null
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "sq-ch",
+      "confidence": "low",
+      "evidence": "https://www.swissquote.com/en/group/company/structure",
+      "note": "No local Swissquote entity; international clients outside the UK, EU, MENA, Singapore and Hong Kong booking centres normally open accounts with Swissquote Bank Ltd (Switzerland, FINMA). Acceptance of residents of this specific country not confirmed (Swissquote applies its own country restrictions at onboarding)."
+    },
+    "KE": {
+      "entity": "sq-ch",
+      "confidence": "low",
+      "evidence": "https://www.swissquote.com/en/group/company/structure",
+      "note": "No local Swissquote entity; international clients outside the UK, EU, MENA, Singapore and Hong Kong booking centres normally open accounts with Swissquote Bank Ltd (Switzerland, FINMA). Acceptance of residents of this specific country not confirmed (Swissquote applies its own country restrictions at onboarding)."
+    },
+    "ZA": {
+      "entity": "sq-ch",
+      "confidence": "low",
+      "evidence": "https://www.swissquote.com/en-za/private/important-legal-information",
+      "note": "Swissquote South Africa (Pty) Ltd (FSP 43908, Category I: advice and intermediary services, acquired with Optimatrade in 2024) is a local intermediary only. Swissquote's SA legal notice says Swissquote is not authorised as a bank or broker by any South African authority, so accounts are understood to be held with Swissquote Bank Ltd, Switzerland. Not confirmed from the account agreement."
+    },
+    "IN": {
+      "entity": "sq-ch",
+      "confidence": "low",
+      "evidence": "https://www.swissquote.com/en/group/company/structure",
+      "note": "No local Swissquote entity; international clients outside the UK, EU, MENA, Singapore and Hong Kong booking centres normally open accounts with Swissquote Bank Ltd (Switzerland, FINMA). Acceptance of residents of this specific country not confirmed (Swissquote applies its own country restrictions at onboarding)."
+    },
+    "ID": {
+      "entity": "sq-ch",
+      "confidence": "low",
+      "evidence": "https://www.swissquote.com/en/group/company/structure",
+      "note": "No local Swissquote entity; international clients outside the UK, EU, MENA, Singapore and Hong Kong booking centres normally open accounts with Swissquote Bank Ltd (Switzerland, FINMA). Acceptance of residents of this specific country not confirmed (Swissquote applies its own country restrictions at onboarding)."
+    },
+    "MY": {
+      "entity": "sq-ch",
+      "confidence": "low",
+      "evidence": "https://www.swissquote.com/en/group/company/structure",
+      "note": "No local Swissquote entity; international clients outside the UK, EU, MENA, Singapore and Hong Kong booking centres normally open accounts with Swissquote Bank Ltd (Switzerland, FINMA). Acceptance of residents of this specific country not confirmed (Swissquote applies its own country restrictions at onboarding)."
+    },
+    "VN": {
+      "entity": "sq-ch",
+      "confidence": "low",
+      "evidence": "https://www.swissquote.com/en/group/company/structure",
+      "note": "No local Swissquote entity; international clients outside the UK, EU, MENA, Singapore and Hong Kong booking centres normally open accounts with Swissquote Bank Ltd (Switzerland, FINMA). Acceptance of residents of this specific country not confirmed (Swissquote applies its own country restrictions at onboarding)."
+    },
+    "BR": {
+      "entity": "sq-ch",
+      "confidence": "low",
+      "evidence": "https://www.swissquote.com/en/group/company/structure",
+      "note": "No local Swissquote entity; international clients outside the UK, EU, MENA, Singapore and Hong Kong booking centres normally open accounts with Swissquote Bank Ltd (Switzerland, FINMA). Acceptance of residents of this specific country not confirmed (Swissquote applies its own country restrictions at onboarding)."
+    },
+    "MX": {
+      "entity": "sq-ch",
+      "confidence": "low",
+      "evidence": "https://www.swissquote.com/en/group/company/structure",
+      "note": "No local Swissquote entity; international clients outside the UK, EU, MENA, Singapore and Hong Kong booking centres normally open accounts with Swissquote Bank Ltd (Switzerland, FINMA). Acceptance of residents of this specific country not confirmed (Swissquote applies its own country restrictions at onboarding)."
+    },
+    "CO": {
+      "entity": "sq-ch",
+      "confidence": "low",
+      "evidence": "https://www.swissquote.com/en/group/company/structure",
+      "note": "No local Swissquote entity; international clients outside the UK, EU, MENA, Singapore and Hong Kong booking centres normally open accounts with Swissquote Bank Ltd (Switzerland, FINMA). Acceptance of residents of this specific country not confirmed (Swissquote applies its own country restrictions at onboarding)."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard (Forex & CFD account)",
+      "min_deposit_usd": 1000,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": true,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": "com.swissquote.android",
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "de",
+        "fr",
+        "it",
+        "es",
+        "ar",
+        "zh"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": [],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": [],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": [],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": [],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": [],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": [],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": [],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": [],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": [],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": [],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.swissquote.com/en-ch/private/trade/pricing",
+      "payments": "https://www.swissquote.com/en-ch/private/help",
+      "accounts": "https://www.swissquote.com/en-lu/private/trade/pricing/forex-cfds/account-types"
+    }
+  },
+  "signals": [],
+  "notes": "Swiss online bank; FX/CFD is one product line next to securities trading and banking. Standard FX account minimum of 1,000 USD and tiers Standard/Premium/Prime are from prior knowledge plus one 2025 review; the advertised EURUSD spread on Standard is believed to be 'from 1.3 pips' (an older schedule showed 1.7, and one tester measured 1.8), so eurusd_allin_pips is left null. Outgoing bank transfers carry a small fee (believed CHF 2 for SEPA/EUR and about CHF 10 for other currencies), hence withdrawal_fee true; verify. As a bank, client cash is a deposit on the bank's balance sheet (covered by esisuisse up to CHF 100,000) rather than segregated client money; securities are held off balance sheet; segregation and negative balance protection therefore left null. CySEC and DFSA licence numbers and FINMA identifiers not recorded. No FINMA/FCA enforcement and no warnings from the 10 countries' regulators found in the searches run (not exhaustive). Second pass (no web search was available; search budget exhausted): all offer.default fields are from prior knowledge (1,000 USD Standard minimum, outgoing-transfer fee, MT4/MT5/proprietary, Android package, no bonus). local_methods=[] for every country reflects prior knowledge that Swissquote Bank funds accounts by bank wire and card only (no mobile money, PIX, UPI, SPEI, PSE or local e-wallets). EURUSD typical spread, swap-free, inactivity fee, processing time and local-ID acceptance still unknown.",
+  "observed": "2026-12-01"
+}

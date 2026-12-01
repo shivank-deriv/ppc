@@ -1,0 +1,193 @@
+{
+  "id": "saxo",
+  "name": "Saxo",
+  "listing_name": "Saxo Bank",
+  "group_parent": "Saxo Bank A/S",
+  "domains": [
+    "home.saxo"
+  ],
+  "founded": 1992,
+  "parent_status": {
+    "value": "bank",
+    "detail": "Saxo Bank A/S is itself a licensed Danish bank and publishes audited annual reports; a majority stake sale to J. Safra Sarasin Group was announced in 2025",
+    "source": "https://www.home.saxo/en/legal/saxo-bank-licenses/saxo-bank-license-details"
+  },
+  "entities": [
+    {
+      "id": "saxo-dk",
+      "legal_name": "Saxo Bank A/S",
+      "regulator": "EU_OTHER",
+      "licence_no": "1149",
+      "register_url": "https://virksomhedsregister.finanstilsynet.dk/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": true,
+        "detail": "Danish Guarantee Fund (Garantiformuen): deposits up to EUR 100,000, securities up to EUR 20,000",
+        "source": "https://www.home.saxo/en/legal/saxo-bank-licenses/saxo-bank-license-details"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "saxo-sg",
+      "legal_name": "Saxo Capital Markets Pte Ltd",
+      "regulator": "MAS",
+      "licence_no": null,
+      "register_url": "https://eservices.mas.gov.sg/fid",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://saxopartnerconnect.zendesk.com/hc/en-us/articles/19777370892829-Where-do-we-onboard-direct-clients",
+      "note": "Not found among countries where Saxo onboards direct clients (Saxo says it onboards in 42 countries; the full list could not be read this session). Third-party lists say not accepted; unverified."
+    },
+    "KE": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://saxopartnerconnect.zendesk.com/hc/en-us/articles/19777370892829-Where-do-we-onboard-direct-clients",
+      "note": "Not found among countries where Saxo onboards direct clients (Saxo says it onboards in 42 countries; the full list could not be read this session). Third-party lists say not accepted; unverified."
+    },
+    "ZA": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://saxopartnerconnect.zendesk.com/hc/en-us/articles/19777370892829-Where-do-we-onboard-direct-clients",
+      "note": "Not found among countries where Saxo onboards direct clients (Saxo says it onboards in 42 countries; the full list could not be read this session). Third-party lists say not accepted; unverified. Saxo's former South African operation was divested years ago."
+    },
+    "IN": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://fxnewsgroup.com/forex-news/retail-forex/saxo-bank-informs-its-partners-about-changes-to-country-presence/",
+      "note": "Reported that Saxo stopped onboarding new clients from this country from 1 July 2024 (partner notice reported by FX News Group; a third-party country list agrees)."
+    },
+    "ID": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://fxnewsgroup.com/forex-news/retail-forex/saxo-bank-informs-its-partners-about-changes-to-country-presence/",
+      "note": "Reported that Saxo stopped onboarding new clients from this country from 1 July 2024 (partner notice reported by FX News Group; a third-party country list agrees)."
+    },
+    "MY": {
+      "entity": "saxo-sg",
+      "confidence": "low",
+      "evidence": "https://saxopartnerconnect.zendesk.com/hc/en-us/articles/19777370892829-Where-do-we-onboard-direct-clients",
+      "note": "Saxo's Singapore entity (Saxo Capital Markets Pte Ltd, MAS) is the group's hub for South-East Asia; whether residents of this country are onboarded, and by which entity, was not verified."
+    },
+    "VN": {
+      "entity": "saxo-sg",
+      "confidence": "low",
+      "evidence": "https://saxopartnerconnect.zendesk.com/hc/en-us/articles/19777370892829-Where-do-we-onboard-direct-clients",
+      "note": "Saxo's Singapore entity (Saxo Capital Markets Pte Ltd, MAS) is the group's hub for South-East Asia; whether residents of this country are onboarded, and by which entity, was not verified."
+    },
+    "BR": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://fxnewsgroup.com/forex-news/retail-forex/saxo-bank-informs-its-partners-about-changes-to-country-presence/",
+      "note": "Reported that Saxo stopped onboarding new clients from this country from 1 July 2024 (partner notice reported by FX News Group; a third-party country list agrees)."
+    },
+    "MX": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://saxopartnerconnect.zendesk.com/hc/en-us/articles/19777370892829-Where-do-we-onboard-direct-clients",
+      "note": "Not found among countries where Saxo onboards direct clients (Saxo says it onboards in 42 countries; the full list could not be read this session). Third-party lists say not accepted; unverified."
+    },
+    "CO": {
+      "entity": null,
+      "confidence": "low",
+      "evidence": "https://saxopartnerconnect.zendesk.com/hc/en-us/articles/19777370892829-Where-do-we-onboard-direct-clients",
+      "note": "Not found among countries where Saxo onboards direct clients (Saxo says it onboards in 42 countries; the full list could not be read this session). Third-party lists say not accepted; unverified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Classic",
+      "min_deposit_usd": 0,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary",
+        "TradingView"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": null,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "zh"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.home.saxo/rates-and-conditions",
+      "payments": "https://www.home.saxo/",
+      "accounts": "https://www.home.saxo/accounts"
+    }
+  },
+  "signals": [
+    {
+      "type": "fine",
+      "regulator": "Danish Financial Supervisory Authority (Finanstilsynet)",
+      "country": "DK",
+      "date": "2026-01-01",
+      "target": "Saxo Bank A/S",
+      "summary": "Administrative fine of DKK 313 million (about USD 49 million) for anti-money-laundering control failures, mainly relating to white-label partners; Saxo accepted the fine. Announced in January 2026; exact day not confirmed.",
+      "url": "https://www.financemagnates.com/forex/saxo-bank-fined-nearly-50-million-by-danish-watchdog-in-largest-penalty-in-two-years"
+    },
+    {
+      "type": "fine",
+      "regulator": "Hong Kong Securities and Futures Commission",
+      "country": "HK",
+      "date": "2026-01-01",
+      "target": "Saxo Capital Markets HK Limited",
+      "summary": "SFC reprimanded and fined Saxo's Hong Kong unit HKD 4 million for offering crypto-related products meant for professional investors to retail clients. Announced in January 2026; exact day not confirmed.",
+      "url": "https://www.financemagnates.com/forex/saxo-hong-kong-offered-wrong-crypto-products-to-retail-clients-fined-a-year-after-closure"
+    },
+    {
+      "type": "fine",
+      "regulator": "Autorite des marches financiers (France)",
+      "country": "FR",
+      "date": "2025-07-16",
+      "target": "Saxo Bank A/S (as successor to BinckBank N.V.'s French branch)",
+      "summary": "AMF Enforcement Committee fined Saxo Bank A/S EUR 300,000 for breaches of professional obligations committed by the French branch.",
+      "url": "https://www.amf-france.org/en/news-publications/news-releases/enforcement-committee-news-releases/amf-enforcement-committee-fines-danish-investment-bank-breaches-professional-obligations-committed"
+    }
+  ],
+  "notes": "Multi-asset bank/broker; FX and CFDs are leveraged products within a broader investing offer. Saxo Bank A/S is a Danish bank (Danish FSA licence no. 1149, from memory - verify on the Finanstilsynet register); regulator key EU_OTHER. MAS licence number for Saxo Capital Markets Pte Ltd not known (null). Saxo's coverage of the 10 countries appears very limited: India, Indonesia and Brazil were reportedly closed to new clients from 1 July 2024; Nigeria, Kenya, South Africa, Mexico and Colombia could not be confirmed as onboarded; Malaysia and Vietnam are routed to the Singapore entity on a low-confidence assumption. All 'serves' rows should be checked against Saxo's sign-up country selector or the Saxo Partner Connect article 'Where do we onboard direct clients' (42 countries). Offer figures from prior knowledge, not re-verified: no minimum deposit on Classic in most regions since 2024, no deposit/withdrawal fees, inactivity fee abolished in 2024. Typical Classic EURUSD spread (recalled around 0.9-1.1 pips), swap-free, withdrawal timing, app identifiers and live chat not established (null). The two January 2026 signal dates use the first day of the month (2026-01-01) because the exact announcement day was not confirmed. Leads not recorded: Dutch AFM fine of EUR 1.6 million for BinckBank-era breaches (date not established); a separately reported AMF fine of about EUR 1 million over client communications after an IT migration (may be the same or a different decision); an earlier Danish FSA fine of DKK 2 million for transaction reporting (date not established). SECOND PASS (offer data): no web searches were possible (shared search budget exhausted), so nothing was added from a source in this pass; all filled offer.default values are from prior knowledge. Fields left null are ones where recollection was not firm enough to meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

@@ -1,0 +1,293 @@
+{
+  "id": "admirals",
+  "name": "Admirals",
+  "listing_name": "Admirals",
+  "group_parent": "Admirals Group AS (Estonia)",
+  "domains": [
+    "admiralmarkets.com",
+    "admirals.com"
+  ],
+  "founded": 2001,
+  "parent_status": {
+    "value": "audited",
+    "detail": "Admirals Group AS publishes audited consolidated annual reports; group bonds have been listed on Nasdaq Tallinn",
+    "source": "https://www.admirals.group/"
+  },
+  "entities": [
+    {
+      "id": "admirals-sc",
+      "legal_name": "Admirals SC Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD073",
+      "register_url": "https://fsaseychelles.sc/search-business/admirals-sc-ltd",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "admirals-za",
+      "legal_name": "Admirals SA (Pty) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "51311",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "admirals-ke",
+      "legal_name": "Admirals KE Limited",
+      "regulator": "CMA_KE",
+      "licence_no": "178",
+      "register_url": "https://licensees.cma.or.ke/licenses/5",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "admirals-uk",
+      "legal_name": "Admiral Markets UK Ltd",
+      "regulator": "FCA",
+      "licence_no": "595450",
+      "register_url": "https://register.fca.org.uk/s/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "UK FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "admirals-cy",
+      "legal_name": "Admirals Europe Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "201/13",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Cyprus Investor Compensation Fund, up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "admirals-jo",
+      "legal_name": "Admiral Markets AS Jordan Ltd",
+      "regulator": "JSC_JO",
+      "licence_no": null,
+      "register_url": "https://www.jsc.gov.jo/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "admirals-sc",
+      "confidence": "low",
+      "evidence": "https://admiralmarkets.com/about-us/regulation",
+      "note": "Routed to Admirals SC Ltd (Seychelles), the group's entity for clients outside UK/EU; acceptance of residents of this country not verified."
+    },
+    "KE": {
+      "entity": "admirals-sc",
+      "confidence": "high",
+      "evidence": "https://www.financemagnates.com/forex/admirals-is-not-onboarding-cfd-traders-under-its-jordan-and-kenya-licences/",
+      "note": "Admirals holds a Kenyan CMA licence (Admirals KE Limited, no. 178) but, per Finance Magnates (March 2026), is not onboarding CFD clients under it; new Kenyan clients are onboarded under the Seychelles licence."
+    },
+    "ZA": {
+      "entity": "admirals-za",
+      "confidence": "low",
+      "evidence": "https://fxnewsgroup.com/forex-news/retail-forex/admirals-obtains-south-african-brokerage-license/",
+      "note": "Admirals SA (Pty) Ltd is an authorised FSP (51311). Not verified whether South African clients contract with it or are booked with Admirals SC Ltd (Seychelles); check the client agreement."
+    },
+    "IN": {
+      "entity": "admirals-sc",
+      "confidence": "low",
+      "evidence": "https://admiralmarkets.com/about-us/regulation",
+      "note": "Routed to Admirals SC Ltd (Seychelles), the group's entity for clients outside UK/EU; acceptance of residents of this country not verified. 'Admiral Market' (admiralmarkets.com) is on the RBI Alert List of unauthorised forex platforms."
+    },
+    "ID": {
+      "entity": "admirals-sc",
+      "confidence": "low",
+      "evidence": "https://admiralmarkets.com/about-us/regulation",
+      "note": "Routed to Admirals SC Ltd (Seychelles), the group's entity for clients outside UK/EU; acceptance of residents of this country not verified."
+    },
+    "MY": {
+      "entity": "admirals-sc",
+      "confidence": "low",
+      "evidence": "https://admiralmarkets.com/about-us/regulation",
+      "note": "Routed to Admirals SC Ltd (Seychelles), the group's entity for clients outside UK/EU; acceptance of residents of this country not verified."
+    },
+    "VN": {
+      "entity": "admirals-sc",
+      "confidence": "low",
+      "evidence": "https://admiralmarkets.com/about-us/regulation",
+      "note": "Routed to Admirals SC Ltd (Seychelles), the group's entity for clients outside UK/EU; acceptance of residents of this country not verified."
+    },
+    "BR": {
+      "entity": "admirals-sc",
+      "confidence": "low",
+      "evidence": "https://admiralmarkets.com/about-us/regulation",
+      "note": "Routed to Admirals SC Ltd (Seychelles), the group's entity for clients outside UK/EU; acceptance of residents of this country not verified."
+    },
+    "MX": {
+      "entity": "admirals-sc",
+      "confidence": "low",
+      "evidence": "https://admiralmarkets.com/about-us/regulation",
+      "note": "Routed to Admirals SC Ltd (Seychelles), the group's entity for clients outside UK/EU; acceptance of residents of this country not verified."
+    },
+    "CO": {
+      "entity": "admirals-sc",
+      "confidence": "low",
+      "evidence": "https://admiralmarkets.com/about-us/regulation",
+      "note": "Routed to Admirals SC Ltd (Seychelles), the group's entity for clients outside UK/EU; acceptance of residents of this country not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Trade.MT5",
+      "min_deposit_usd": 25,
+      "eurusd_allin_pips": 0.8,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "ru",
+        "vi",
+        "id",
+        "hi",
+        "ar"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": "https://admiralmarkets.com/about-us/regulation"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Reserve Bank of India",
+      "country": "IN",
+      "date": "2023-02-10",
+      "target": "Admiral Market (admiralmarkets.com)",
+      "summary": "RBI's updated Alert List of entities not authorised to deal in forex or operate electronic trading platforms for forex in India includes 'Admiral Market'.",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55201"
+    }
+  ],
+  "notes": "Formerly Admiral Markets. Group restructuring: Admiral Markets AS (Estonia) had its investment-firm licence withdrawn by Finantsinspektsioon effective 28 April 2026 at the company's own request (voluntary; EU clients moved to Admirals Europe Ltd, Cyprus) - not recorded as a sanction (https://fi.ee/en/news/finantsinspektsioon-has-withdrawn-licence-investment-firm-admiral-markets). The Australian subsidiary was sold to PU Prime in 2025 and the ADGM permission cancelled in Nov 2025, so neither is listed. The Cyprus unit paused onboarding for about 10 months in 2024 and resumed in March 2025. Jordan entity stopped onboarding in Q4 2025. Older items outside the 36-month window: EUR 20,000 Estonian misdemeanour fine (2022). No fine or sanction since Dec 2023 was found in search. The RBI Alert List date (10 Feb 2023 update) is from memory of that update plus search snippets confirming the listing; verify the exact release. Offer figures (USD 25 minimum, 0.8 pip typical EURUSD on Trade.MT5, one free withdrawal per month then a fee, inactivity fee only after 24 months of inactivity) are from prior knowledge of the Seychelles entity's terms and were not re-verified on the broker's site. Jordan licence number and app identifiers not established. Web search budget ran out before all checks were finished. SECOND PASS (offer data): no web searches were available in this pass (shared search budget exhausted), so no broker-domain source was seen; offer fields from prior knowledge rather than a source: account_name, min_deposit_usd, eurusd_allin_pips, swap_free, withdrawal_fee, deposit_fee, inactivity_fee_first_12m, platforms, demo_free, products, execution_policy_published, live_chat, digital_onboarding, support_languages. All other offer fields remain null because they did not meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

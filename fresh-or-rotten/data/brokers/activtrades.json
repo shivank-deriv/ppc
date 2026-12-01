@@ -1,0 +1,277 @@
+{
+  "id": "activtrades",
+  "name": "ActivTrades",
+  "listing_name": "ActivTrades",
+  "group_parent": "ActivTrades group (ActivTrades PLC, UK)",
+  "domains": [
+    "activtrades.com",
+    "activtrades.com.br"
+  ],
+  "founded": 2001,
+  "parent_status": {
+    "value": "audited",
+    "detail": "ActivTrades PLC (England & Wales company no. 05367727) files audited annual accounts at Companies House; unlisted",
+    "source": "https://find-and-update.company-information.service.gov.uk/company/05367727"
+  },
+  "entities": [
+    {
+      "id": "activtrades-corp",
+      "legal_name": "ActivTrades Corp",
+      "regulator": "SCB",
+      "licence_no": null,
+      "register_url": "https://www.scb.gov.bs/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Private excess-of-loss insurance advertised by the broker (up to USD 1,000,000); no statutory scheme",
+        "source": "https://www.activtrades.com/en/about-activtrades"
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "activtrades-mu",
+      "legal_name": "ActivTrades Markets Ltd",
+      "regulator": "FSC_MU",
+      "licence_no": "GB24203277",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "activtrades-br",
+      "legal_name": "ActivTrades CCTVM",
+      "regulator": "CVM",
+      "licence_no": null,
+      "register_url": "https://www.gov.br/cvm/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "low"
+    },
+    {
+      "id": "activtrades-plc",
+      "legal_name": "ActivTrades PLC",
+      "regulator": "FCA",
+      "licence_no": "434413",
+      "register_url": "https://register.fca.org.uk/s/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "UK FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "activtrades-eu",
+      "legal_name": "ActivTrades Europe SA",
+      "regulator": "EU_OTHER",
+      "licence_no": null,
+      "register_url": "https://www.cmvm.pt/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "low"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "activtrades-corp",
+      "confidence": "low",
+      "evidence": "https://www.activtrades.com/en/about-activtrades",
+      "note": "Routed to ActivTrades Corp (Bahamas, SCB), the group's long-standing entity for clients outside UK/EU. Since late 2024 the group also has ActivTrades Markets Ltd (Mauritius FSC), which may onboard some regions; entity for this country not verified."
+    },
+    "KE": {
+      "entity": "activtrades-corp",
+      "confidence": "low",
+      "evidence": "https://www.activtrades.com/en/about-activtrades",
+      "note": "Routed to ActivTrades Corp (Bahamas, SCB), the group's long-standing entity for clients outside UK/EU. Since late 2024 the group also has ActivTrades Markets Ltd (Mauritius FSC), which may onboard some regions; entity for this country not verified."
+    },
+    "ZA": {
+      "entity": "activtrades-corp",
+      "confidence": "low",
+      "evidence": "https://www.activtrades.com/en/about-activtrades",
+      "note": "Routed to ActivTrades Corp (Bahamas, SCB), the group's long-standing entity for clients outside UK/EU. Since late 2024 the group also has ActivTrades Markets Ltd (Mauritius FSC), which may onboard some regions; entity for this country not verified. No FSCA licence found for the group."
+    },
+    "IN": {
+      "entity": "activtrades-corp",
+      "confidence": "low",
+      "evidence": "https://www.activtrades.com/en/about-activtrades",
+      "note": "Routed to ActivTrades Corp (Bahamas, SCB), the group's long-standing entity for clients outside UK/EU. Since late 2024 the group also has ActivTrades Markets Ltd (Mauritius FSC), which may onboard some regions; entity for this country not verified."
+    },
+    "ID": {
+      "entity": "activtrades-corp",
+      "confidence": "low",
+      "evidence": "https://www.activtrades.com/en/about-activtrades",
+      "note": "Routed to ActivTrades Corp (Bahamas, SCB), the group's long-standing entity for clients outside UK/EU. Since late 2024 the group also has ActivTrades Markets Ltd (Mauritius FSC), which may onboard some regions; entity for this country not verified."
+    },
+    "MY": {
+      "entity": "activtrades-corp",
+      "confidence": "low",
+      "evidence": "https://www.activtrades.com/en/about-activtrades",
+      "note": "Routed to ActivTrades Corp (Bahamas, SCB), the group's long-standing entity for clients outside UK/EU. Since late 2024 the group also has ActivTrades Markets Ltd (Mauritius FSC), which may onboard some regions; entity for this country not verified."
+    },
+    "VN": {
+      "entity": "activtrades-corp",
+      "confidence": "low",
+      "evidence": "https://www.activtrades.com/en/about-activtrades",
+      "note": "Routed to ActivTrades Corp (Bahamas, SCB), the group's long-standing entity for clients outside UK/EU. Since late 2024 the group also has ActivTrades Markets Ltd (Mauritius FSC), which may onboard some regions; entity for this country not verified."
+    },
+    "BR": {
+      "entity": "activtrades-br",
+      "confidence": "low",
+      "evidence": "https://www.activtrades.com/en/about-activtrades",
+      "note": "The group has a Brazilian securities broker (ActivTrades CCTVM, Florianopolis) which the broker says is authorised by Banco Central do Brasil and supervised by CVM. Reviews report it offers Brazilian residents NDFs and local products rather than CFDs. Not confirmed on the BCB/CVM registers, and not verified whether Brazilian residents can still open the offshore (Bahamas) CFD account."
+    },
+    "MX": {
+      "entity": "activtrades-corp",
+      "confidence": "low",
+      "evidence": "https://www.activtrades.com/en/about-activtrades",
+      "note": "Routed to ActivTrades Corp (Bahamas, SCB), the group's long-standing entity for clients outside UK/EU. Since late 2024 the group also has ActivTrades Markets Ltd (Mauritius FSC), which may onboard some regions; entity for this country not verified."
+    },
+    "CO": {
+      "entity": "activtrades-corp",
+      "confidence": "low",
+      "evidence": "https://www.activtrades.com/en/about-activtrades",
+      "note": "Routed to ActivTrades Corp (Bahamas, SCB), the group's long-standing entity for clients outside UK/EU. Since late 2024 the group also has ActivTrades Markets Ltd (Mauritius FSC), which may onboard some regions; entity for this country not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Individual",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": 24,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "TradingView",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "pt",
+        "es",
+        "it",
+        "de",
+        "fr",
+        "ar",
+        "zh"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": null
+    }
+  },
+  "signals": [
+    {
+      "type": "fine",
+      "regulator": "CSSF",
+      "country": "LU",
+      "date": "2024-12-24",
+      "target": "ActivTrades Europe S.A.",
+      "summary": "Luxembourg's CSSF imposed an administrative fine of EUR 14,000 on ActivTrades Europe S.A. following an on-site inspection; the entity had voluntarily ceased its Luxembourg activities on 1 January 2024.",
+      "url": "https://www.cssf.lu/en/Document/administrative-sanction-of-24-december-2024/"
+    }
+  ],
+  "notes": "ActivTrades Corp's Bahamas company number is 199667 B; the SCB licence number is believed to be SIA-F199 but could not be confirmed in search, so licence_no is null. Mauritius licence GB24203277 is taken from the broker's own platform footer (search snippet). The broker's About page lists FCA, SCB, CMVM (Portugal), FSC (Mauritius) and BACEN/CVM (Brazil); the EU entity (previously CSSF Luxembourg, now under CMVM) is recorded with low confidence and no number. The group also announced a UAE (SCA) licence, not recorded. Brazilian entity legal name and CVM/BCB registration numbers not established. Offer: minimum deposit not established (sources conflict; null); EURUSD is advertised from 0.5 pips commission-free but a typical value was not established (null); inactivity fee applies only after 12 months without activity; withdrawal/deposit fees vary by method and entity (null). Lead not recorded: an IOSCO I-SCAN entry titled 'ActivTrades' (https://www.iosco.org/i-scan/?id=31842) whose issuing regulator and nature (genuine vs clone) could not be read. Web search budget ran out before all checks were finished. SECOND PASS (offer data): no web searches were available in this pass (shared search budget exhausted), so no broker-domain source was seen; offer fields from prior knowledge rather than a source: account_name, swap_free, inactivity_fee_first_12m, withdrawal_processing_hours, platforms, demo_free, products, execution_policy_published, live_chat, digital_onboarding, support_languages. All other offer fields remain null because they did not meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

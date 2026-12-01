@@ -1,0 +1,240 @@
+{
+  "id": "xs",
+  "name": "XS.com",
+  "listing_name": "XS.com",
+  "group_parent": "XS Group",
+  "domains": [
+    "xs.com"
+  ],
+  "founded": 2010,
+  "parent_status": {
+    "value": null,
+    "detail": "Privately held.",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "xs-sc",
+      "legal_name": "XS Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD089",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "xs-za",
+      "legal_name": "XS ZA (Pty) Ltd",
+      "regulator": "FSCA",
+      "licence_no": "53199",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "xs-labuan",
+      "legal_name": "XS Finance Ltd",
+      "regulator": "LFSA",
+      "licence_no": "MB/21/0081",
+      "register_url": "https://www.labuanfsa.gov.my/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "low"
+    },
+    {
+      "id": "xs-mu",
+      "legal_name": "XS Trade Services Ltd",
+      "regulator": "FSC_MU",
+      "licence_no": "GB25204786",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "xs-sc",
+      "confidence": "low",
+      "evidence": "https://www.xs.com/en/company/regulations/",
+      "note": "XS Ltd (Seychelles) is the entity on the published Client Services Agreement (xs.com/docs/Client_Services_Agreement_XS_Ltd.pdf); routing of this country to it, and acceptance of its residents, were not verified."
+    },
+    "KE": {
+      "entity": "xs-sc",
+      "confidence": "low",
+      "evidence": "https://www.xs.com/en/company/regulations/",
+      "note": "XS Ltd (Seychelles) is the entity on the published Client Services Agreement (xs.com/docs/Client_Services_Agreement_XS_Ltd.pdf); routing of this country to it, and acceptance of its residents, were not verified."
+    },
+    "ZA": {
+      "entity": "xs-sc",
+      "confidence": "low",
+      "evidence": "https://www.xs.com/en/company/regulations/",
+      "note": "XS ZA (Pty) Ltd holds FSCA FSP 53199 per xs.com, but it was not verified whether SA retail clients contract with it or with XS Ltd (Seychelles). Routed to XS Ltd pending check of the SA client agreement."
+    },
+    "IN": {
+      "entity": "xs-sc",
+      "confidence": "low",
+      "evidence": "https://www.xs.com/en/company/regulations/",
+      "note": "XS Ltd (Seychelles) is the entity on the published Client Services Agreement (xs.com/docs/Client_Services_Agreement_XS_Ltd.pdf); routing of this country to it, and acceptance of its residents, were not verified. Not authorised in India."
+    },
+    "ID": {
+      "entity": "xs-sc",
+      "confidence": "low",
+      "evidence": "https://www.xs.com/en/company/regulations/",
+      "note": "XS Ltd (Seychelles) is the entity on the published Client Services Agreement (xs.com/docs/Client_Services_Agreement_XS_Ltd.pdf); routing of this country to it, and acceptance of its residents, were not verified."
+    },
+    "MY": {
+      "entity": "xs-sc",
+      "confidence": "low",
+      "evidence": "https://www.xs.com/en/company/regulations/",
+      "note": "XS Ltd (Seychelles) is the entity on the published Client Services Agreement (xs.com/docs/Client_Services_Agreement_XS_Ltd.pdf); routing of this country to it, and acceptance of its residents, were not verified. XS Finance Ltd holds a Labuan FSA licence (MB/21/0081), which does not authorise onshore retail solicitation in Malaysia."
+    },
+    "VN": {
+      "entity": "xs-sc",
+      "confidence": "low",
+      "evidence": "https://www.xs.com/en/company/regulations/",
+      "note": "XS Ltd (Seychelles) is the entity on the published Client Services Agreement (xs.com/docs/Client_Services_Agreement_XS_Ltd.pdf); routing of this country to it, and acceptance of its residents, were not verified."
+    },
+    "BR": {
+      "entity": "xs-sc",
+      "confidence": "low",
+      "evidence": "https://www.xs.com/en/company/regulations/",
+      "note": "XS Ltd (Seychelles) is the entity on the published Client Services Agreement (xs.com/docs/Client_Services_Agreement_XS_Ltd.pdf); routing of this country to it, and acceptance of its residents, were not verified."
+    },
+    "MX": {
+      "entity": "xs-sc",
+      "confidence": "low",
+      "evidence": "https://www.xs.com/en/company/regulations/",
+      "note": "XS Ltd (Seychelles) is the entity on the published Client Services Agreement (xs.com/docs/Client_Services_Agreement_XS_Ltd.pdf); routing of this country to it, and acceptance of its residents, were not verified."
+    },
+    "CO": {
+      "entity": "xs-sc",
+      "confidence": "low",
+      "evidence": "https://www.xs.com/en/company/regulations/",
+      "note": "XS Ltd (Seychelles) is the entity on the published Client Services Agreement (xs.com/docs/Client_Services_Agreement_XS_Ltd.pdf); routing of this country to it, and acceptance of its residents, were not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": null,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": []
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.xs.com/",
+      "payments": "https://www.xs.com/",
+      "accounts": "https://www.xs.com/"
+    }
+  },
+  "signals": [],
+  "notes": "Licence numbers are as reported from xs.com's own regulations pages via search results (SD089, FSP 53199, MB/21/0081, GB25204786); none was checked on the regulator's register. The Labuan entity's name varies between sources (XS Finance Ltd assumed). Other group entities: XS Markets Ltd (CySEC 412/22), XS Prime Ltd (ASIC AFSL 374409), a UAE SCA-licensed consultancy entity (20200000339; name differs between XS pages) and a Kuwait entity. No Kenyan CMA licence found. 'Founded 2010' is the brand's own claim (origin in Australia). Standard-account pricing, minimum deposit, fees, withdrawal terms and local payment methods could NOT be established this session (web-search budget ran out) and are null. No regulator warning or fine found for XS.com in one search; not exhaustively checked. SECOND PASS (offer data): no web searches were possible (shared search budget exhausted), so nothing was added from a source in this pass; platforms, swap_free, demo_free, live_chat and digital_onboarding are from prior knowledge; execution_policy_published is true because an 'Order Execution Policy XS Ltd' PDF on xs.com was seen in search results. Fields left null are ones where recollection was not firm enough to meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

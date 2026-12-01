@@ -1,0 +1,278 @@
+{
+  "id": "windsor-brokers",
+  "name": "Windsor Brokers",
+  "listing_name": "Windsor Brokers",
+  "group_parent": "Windsor Brokers group (privately held, Limassol, Cyprus)",
+  "domains": [
+    "windsorbrokers.com",
+    "windsorbrokers.eu"
+  ],
+  "founded": 1988,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held; no listing, bank parent or published audited group accounts found",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "windsor-sc",
+      "legal_name": "Windsor Brokers International Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD072",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory investor compensation scheme in this jurisdiction",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "windsor-ke",
+      "legal_name": "Windsor Markets (Kenya) Limited",
+      "regulator": "CMA_KE",
+      "licence_no": "156",
+      "register_url": "https://licensees.cma.or.ke/licenses/5",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "windsor-cy",
+      "legal_name": "Windsor Brokers Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "030/04",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Cyprus Investor Compensation Fund, up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "windsor-jo",
+      "legal_name": "Seldon Investments (Jordan) Ltd",
+      "regulator": "JSC_JO",
+      "licence_no": null,
+      "register_url": "https://www.jsc.gov.jo/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "windsor-bz",
+      "legal_name": "Windsor Brokers (BZ) Ltd",
+      "regulator": "FSC_BZ",
+      "licence_no": null,
+      "register_url": "https://www.belizefsc.org.bz/",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "low"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "windsor-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "note": "Routed to the brand's international (non-EU) entity; country-specific acceptance and the entity named in the client agreement were not verified for this country."
+    },
+    "KE": {
+      "entity": "windsor-ke",
+      "confidence": "low",
+      "evidence": "https://licensees.cma.or.ke/licenses/5",
+      "note": "Group holds a Kenyan CMA non-dealing online FX broker licence (Windsor Markets (Kenya) Limited, no. 156 per CMA licensee list). Not verified that Kenyan residents are onboarded by this entity rather than the Seychelles entity."
+    },
+    "ZA": {
+      "entity": "windsor-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "note": "Routed to the brand's international (non-EU) entity; country-specific acceptance and the entity named in the client agreement were not verified for this country. No FSCA licence found for the group."
+    },
+    "IN": {
+      "entity": "windsor-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "note": "Routed to the brand's international (non-EU) entity; country-specific acceptance and the entity named in the client agreement were not verified for this country."
+    },
+    "ID": {
+      "entity": "windsor-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "note": "Routed to the brand's international (non-EU) entity; country-specific acceptance and the entity named in the client agreement were not verified for this country."
+    },
+    "MY": {
+      "entity": "windsor-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "note": "Routed to the brand's international (non-EU) entity; country-specific acceptance and the entity named in the client agreement were not verified for this country. 'Windsor Brokers' appears on the Securities Commission Malaysia Investor Alert List (see signals)."
+    },
+    "VN": {
+      "entity": "windsor-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "note": "Routed to the brand's international (non-EU) entity; country-specific acceptance and the entity named in the client agreement were not verified for this country."
+    },
+    "BR": {
+      "entity": "windsor-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "note": "Routed to the brand's international (non-EU) entity; country-specific acceptance and the entity named in the client agreement were not verified for this country."
+    },
+    "MX": {
+      "entity": "windsor-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "note": "Routed to the brand's international (non-EU) entity; country-specific acceptance and the entity named in the client agreement were not verified for this country."
+    },
+    "CO": {
+      "entity": "windsor-sc",
+      "confidence": "low",
+      "evidence": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "note": "Routed to the brand's international (non-EU) entity; country-specific acceptance and the entity named in the client agreement were not verified for this country."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Prime",
+      "min_deposit_usd": 50,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": null,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "ar"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": null,
+      "payments": null,
+      "accounts": null
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Securities Commission Malaysia",
+      "country": "MY",
+      "date": "2023-05-30",
+      "target": "Windsor Brokers",
+      "summary": "'Windsor Brokers' appears in the SC Malaysia Investor Alert List snapshot dated 30 May 2023 (unlicensed capital market activities). Seen in search snippets only; exact entry wording and website not read.",
+      "url": "https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-3052023"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Ontario Securities Commission",
+      "country": "CA",
+      "date": "2026-03-27",
+      "target": "Windsor Brokers (BZ) Ltd (windsorbrokers.bz)",
+      "summary": "OSC warned that Windsor Brokers (BZ) Ltd is not registered in Ontario to engage in the business of trading in securities.",
+      "url": "https://www.iosco.org/i-scan/index.cfm?id=51020"
+    }
+  ],
+  "notes": "Brand of a Cyprus-based group. Licence numbers SD072 (Seychelles) and 156 (Kenya CMA) come from search results quoting the broker/regulator lists; the registers themselves could not be opened in this environment. Third-party sources also mention Windsor Global Markets Ltd (BVI FSC) and a Belize entity (Windsor Brokers (BZ) Ltd, domain windsorbrokers.bz, named in the 2026 OSC warning); neither licence number could be confirmed, so the Belize record is low confidence with no number and the BVI entity is not recorded. Which entity a client in each of the 10 countries contracts with was NOT verified: all routes are low confidence. Offer: Prime account minimum deposit is reported as USD 50 by most recent sources but USD 100 by others; Prime EURUSD is advertised 'from 1.0 pip' commission-free (typical value not established, left null); Zero account is commission-based with a higher minimum. Withdrawal-fee claims conflict between sources (left null). The offshore entities have run deposit-bonus and loyalty promotions; terms not verified (deposit_bonus_lockin left null). No CySEC fine in the last 36 months was found in a targeted search. Web search budget ran out before all checks were finished. SECOND PASS (offer data): no web searches were available in this pass (shared search budget exhausted), so no broker-domain source was seen; offer fields from prior knowledge rather than a source: account_name, min_deposit_usd, swap_free, platforms, demo_free, products, execution_policy_published, live_chat, digital_onboarding, support_languages. All other offer fields remain null because they did not meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

@@ -1,0 +1,9 @@
+[
+  {"listing_name": "ULTRA Recruitment", "reason": "Recruitment agency, not a broker."},
+  {"listing_name": "Fluent Trade Technologies", "reason": "Trading technology vendor for institutions. It holds no retail client money."},
+  {"listing_name": "Spotware Systems", "reason": "Software company that builds the cTrader platform. Brokers use it; it is not one."},
+  {"listing_name": "FTMO", "reason": "Prop trading firm. You pay a challenge fee rather than deposit money to trade, so the broker checks do not apply."},
+  {"listing_name": "Finalto", "reason": "Liquidity and technology provider to other brokers. It does not take retail clients under this name."},
+  {"listing_name": "LMAX Group", "reason": "Institutional exchange and prime broker. It is not a retail offer in these countries."},
+  {"listing_name": "XTX Markets", "reason": "Market maker. It has no client accounts."}
+]

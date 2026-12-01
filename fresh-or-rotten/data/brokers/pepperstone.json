@@ -1,0 +1,223 @@
+{
+  "id": "pepperstone",
+  "name": "Pepperstone",
+  "listing_name": "Pepperstone",
+  "group_parent": "Pepperstone Group Limited",
+  "domains": [
+    "pepperstone.com"
+  ],
+  "founded": 2010,
+  "parent_status": {
+    "value": null,
+    "detail": "Privately held; not established that group audited accounts are published.",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "pepperstone-bs",
+      "legal_name": "Pepperstone Markets Limited",
+      "regulator": "SCB",
+      "licence_no": "SIA-F217",
+      "register_url": "https://www.scb.gov.bs/",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "pepperstone-ke",
+      "legal_name": "Pepperstone Markets Kenya Limited",
+      "regulator": "CMA_KE",
+      "licence_no": "128",
+      "register_url": "https://licensees.cma.or.ke/licenses/5/",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "pepperstone-ke",
+      "confidence": "low",
+      "evidence": "https://pepperstone.com/en-af/legal-documents/",
+      "note": "pepperstone.com/en-af (the Africa site) is operated by Pepperstone Markets Kenya Limited; a third-party source says non-Kenyan African clients are onboarded through the Kenyan entity, but this was not confirmed in a client agreement. Alternative: Pepperstone Markets Limited (Bahamas)."
+    },
+    "KE": {
+      "entity": "pepperstone-ke",
+      "confidence": "high",
+      "evidence": "https://pepperstone.com/en-af/help-and-support/opening-an-account/is-pepperstone-licensed-and-regulated/",
+      "note": "CMA licence 128, confirmed on the CMA licensee list. Trades are hedged with Pepperstone Group Limited (Australia) per the KE order execution policy."
+    },
+    "ZA": {
+      "entity": "pepperstone-ke",
+      "confidence": "low",
+      "evidence": "https://pepperstone.com/en-af/legal-documents/",
+      "note": "pepperstone.com/en-af (the Africa site) is operated by Pepperstone Markets Kenya Limited; a third-party source says non-Kenyan African clients are onboarded through the Kenyan entity, but this was not confirmed in a client agreement. Alternative: Pepperstone Markets Limited (Bahamas). No Pepperstone FSCA licence could be confirmed; third-party pages quoting FSP numbers contradict each other."
+    },
+    "IN": {
+      "entity": "pepperstone-bs",
+      "confidence": "low",
+      "evidence": "",
+      "note": "Assumed to be served by the Bahamas entity Pepperstone Markets Limited (the group's rest-of-world entity); acceptance of residents of this country and the contracting entity were not verified. Not authorised in India."
+    },
+    "ID": {
+      "entity": "pepperstone-bs",
+      "confidence": "low",
+      "evidence": "",
+      "note": "Assumed to be served by the Bahamas entity Pepperstone Markets Limited (the group's rest-of-world entity); acceptance of residents of this country and the contracting entity were not verified."
+    },
+    "MY": {
+      "entity": "pepperstone-bs",
+      "confidence": "low",
+      "evidence": "",
+      "note": "Assumed to be served by the Bahamas entity Pepperstone Markets Limited (the group's rest-of-world entity); acceptance of residents of this country and the contracting entity were not verified."
+    },
+    "VN": {
+      "entity": "pepperstone-bs",
+      "confidence": "low",
+      "evidence": "",
+      "note": "Assumed to be served by the Bahamas entity Pepperstone Markets Limited (the group's rest-of-world entity); acceptance of residents of this country and the contracting entity were not verified."
+    },
+    "BR": {
+      "entity": "pepperstone-bs",
+      "confidence": "low",
+      "evidence": "",
+      "note": "Assumed to be served by the Bahamas entity Pepperstone Markets Limited (the group's rest-of-world entity); acceptance of residents of this country and the contracting entity were not verified."
+    },
+    "MX": {
+      "entity": "pepperstone-bs",
+      "confidence": "low",
+      "evidence": "",
+      "note": "Assumed to be served by the Bahamas entity Pepperstone Markets Limited (the group's rest-of-world entity); acceptance of residents of this country and the contracting entity were not verified."
+    },
+    "CO": {
+      "entity": "pepperstone-bs",
+      "confidence": "low",
+      "evidence": "",
+      "note": "Assumed to be served by the Bahamas entity Pepperstone Markets Limited (the group's rest-of-world entity); acceptance of residents of this country and the contracting entity were not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 0,
+      "eurusd_allin_pips": 1.1,
+      "swap_free": true,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": 24,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "cTrader",
+        "TradingView",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": false,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "vi",
+        "th",
+        "zh",
+        "ar"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": [
+          "M-Pesa"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://pepperstone.com/en-af/",
+      "payments": "https://pepperstone.com/en-af/",
+      "accounts": "https://pepperstone.com/en-af/"
+    }
+  },
+  "signals": [],
+  "notes": "Other group entities (not serving the 10 countries as far as known): Pepperstone Group Limited (ASIC AFSL 414530), Pepperstone Limited (FCA 684312), Pepperstone EU Limited (CySEC 388/20), Pepperstone Financial Services (DIFC) Limited (DFSA), Pepperstone GmbH (BaFin); an SCA (UAE) Category 5 licence was announced Dec 2025. SIA-F217 seen on Pepperstone's SCB legal documents (files.pepperstone.com/legal/SCB); 128 seen on the CMA licensee list. Offer figures (no minimum deposit, Standard EURUSD about 1.0-1.2 pips all-in, no deposit/withdrawal/inactivity fees, M-Pesa in Kenya) are from prior knowledge and were not re-verified this session; international bank-wire withdrawals may carry a bank fee. No regulator fine or sanction 2024-2026 found in search; no entry on RBI/SC Malaysia/CVM lists surfaced, but those lists were not exhaustively checked. Negative balance protection and country acceptance per entity not verified (web-search budget ran out). SECOND PASS (offer data): no web searches were possible (shared search budget exhausted), so nothing was added from a source in this pass; all offer.default values and the Kenya M-Pesa entry are from prior knowledge. Fields left null are ones where recollection was not firm enough to meet the 'would be surprised to find wrong' standard.",
+  "observed": "2026-12-01"
+}

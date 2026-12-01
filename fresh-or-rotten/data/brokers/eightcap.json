@@ -1,0 +1,290 @@
+{
+  "id": "eightcap",
+  "name": "Eightcap",
+  "listing_name": "Eightcap",
+  "group_parent": "Eightcap Group",
+  "domains": [
+    "eightcap.com"
+  ],
+  "founded": 2009,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held; no listing or bank parent established",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "eightcap-bs",
+      "legal_name": "Eightcap Global Limited",
+      "regulator": "SCB",
+      "licence_no": "SIA-F220",
+      "register_url": "https://www.scb.gov.bs/",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "eightcap-sc",
+      "legal_name": "Eightcap International Ltd",
+      "regulator": "FSA_SC",
+      "licence_no": "SD100",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "eightcap-mu",
+      "legal_name": "Eightcap International Trading",
+      "regulator": "FSC_MU",
+      "licence_no": "GB25204603",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "low"
+    },
+    {
+      "id": "eightcap-au",
+      "legal_name": "Eightcap Pty Ltd",
+      "regulator": "ASIC",
+      "licence_no": "391441",
+      "register_url": "https://connectonline.asic.gov.au/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme for CFD clients in Australia; AFCA dispute resolution only",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "eightcap-uk",
+      "legal_name": "Eightcap Group Ltd",
+      "regulator": "FCA",
+      "licence_no": "921296",
+      "register_url": "https://register.fca.org.uk/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "eightcap-cy",
+      "legal_name": "Eightcap EU Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "246/14",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Cyprus Investor Compensation Fund, up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "eightcap-bs",
+      "confidence": "low",
+      "evidence": "https://shared.assets.eightcap.com/files/agreements/eightcap-global-client-agreement.pdf",
+      "note": "Assumed from the client agreement published on eightcap.com (Eightcap Global Limited, Bahamas). Eightcap also lists Eightcap International Ltd (Seychelles) and a Mauritius entity; the per-country split between them, and whether this country is accepted at all, was not verified."
+    },
+    "KE": {
+      "entity": "eightcap-bs",
+      "confidence": "low",
+      "evidence": "https://shared.assets.eightcap.com/files/agreements/eightcap-global-client-agreement.pdf",
+      "note": "Assumed from the client agreement published on eightcap.com (Eightcap Global Limited, Bahamas). Eightcap also lists Eightcap International Ltd (Seychelles) and a Mauritius entity; the per-country split between them, and whether this country is accepted at all, was not verified."
+    },
+    "ZA": {
+      "entity": "eightcap-bs",
+      "confidence": "low",
+      "evidence": "https://shared.assets.eightcap.com/files/agreements/eightcap-global-client-agreement.pdf",
+      "note": "Assumed from the client agreement published on eightcap.com (Eightcap Global Limited, Bahamas). Eightcap also lists Eightcap International Ltd (Seychelles) and a Mauritius entity; the per-country split between them, and whether this country is accepted at all, was not verified."
+    },
+    "IN": {
+      "entity": "eightcap-bs",
+      "confidence": "low",
+      "evidence": "https://shared.assets.eightcap.com/files/agreements/eightcap-global-client-agreement.pdf",
+      "note": "Assumed from the client agreement published on eightcap.com (Eightcap Global Limited, Bahamas). Eightcap also lists Eightcap International Ltd (Seychelles) and a Mauritius entity; the per-country split between them, and whether this country is accepted at all, was not verified."
+    },
+    "ID": {
+      "entity": "eightcap-bs",
+      "confidence": "low",
+      "evidence": "https://shared.assets.eightcap.com/files/agreements/eightcap-global-client-agreement.pdf",
+      "note": "Assumed from the client agreement published on eightcap.com (Eightcap Global Limited, Bahamas). Eightcap also lists Eightcap International Ltd (Seychelles) and a Mauritius entity; the per-country split between them, and whether this country is accepted at all, was not verified."
+    },
+    "MY": {
+      "entity": "eightcap-bs",
+      "confidence": "low",
+      "evidence": "https://shared.assets.eightcap.com/files/agreements/eightcap-global-client-agreement.pdf",
+      "note": "Assumed from the client agreement published on eightcap.com (Eightcap Global Limited, Bahamas). Eightcap also lists Eightcap International Ltd (Seychelles) and a Mauritius entity; the per-country split between them, and whether this country is accepted at all, was not verified."
+    },
+    "VN": {
+      "entity": "eightcap-bs",
+      "confidence": "low",
+      "evidence": "https://shared.assets.eightcap.com/files/agreements/eightcap-global-client-agreement.pdf",
+      "note": "Assumed from the client agreement published on eightcap.com (Eightcap Global Limited, Bahamas). Eightcap also lists Eightcap International Ltd (Seychelles) and a Mauritius entity; the per-country split between them, and whether this country is accepted at all, was not verified."
+    },
+    "BR": {
+      "entity": "eightcap-bs",
+      "confidence": "low",
+      "evidence": "https://shared.assets.eightcap.com/files/agreements/eightcap-global-client-agreement.pdf",
+      "note": "Assumed from the client agreement published on eightcap.com (Eightcap Global Limited, Bahamas). Eightcap also lists Eightcap International Ltd (Seychelles) and a Mauritius entity; the per-country split between them, and whether this country is accepted at all, was not verified."
+    },
+    "MX": {
+      "entity": "eightcap-bs",
+      "confidence": "low",
+      "evidence": "https://shared.assets.eightcap.com/files/agreements/eightcap-global-client-agreement.pdf",
+      "note": "Assumed from the client agreement published on eightcap.com (Eightcap Global Limited, Bahamas). Eightcap also lists Eightcap International Ltd (Seychelles) and a Mauritius entity; the per-country split between them, and whether this country is accepted at all, was not verified."
+    },
+    "CO": {
+      "entity": "eightcap-bs",
+      "confidence": "low",
+      "evidence": "https://shared.assets.eightcap.com/files/agreements/eightcap-global-client-agreement.pdf",
+      "note": "Assumed from the client agreement published on eightcap.com (Eightcap Global Limited, Bahamas). Eightcap also lists Eightcap International Ltd (Seychelles) and a Mauritius entity; the per-country split between them, and whether this country is accepted at all, was not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard",
+      "min_deposit_usd": 100,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": false,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": false,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "TradingView"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "es",
+        "pt",
+        "th",
+        "zh",
+        "de",
+        "fr",
+        "it"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.eightcap.com/en/legal-documents/",
+      "payments": null,
+      "accounts": "https://www.eightcap.com/en/legal-documents/"
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "Securities Commission Malaysia",
+      "country": "MY",
+      "date": "2025-03-31",
+      "target": "Eightcap",
+      "summary": "Added to the SC Malaysia Investor Alert List for carrying on unlicensed capital market activities of dealing in securities.",
+      "url": "https://www.iosco.org/i-scan/?id=36951"
+    }
+  ],
+  "notes": "eurusd_allin_pips is the null: only the advertised 'from 1.0 pip' figure is known. Swap-free availability, withdrawal processing time and minimum withdrawal not confirmed. Mauritius entity legal name is as shown on eightcap.com legal page (may be truncated). An older Vanuatu entity (Eightcap Global Ltd, VFSC company 40377) appears on a legacy page and looks superseded. A Dubai entity (Eightcap Financial Services MENA, Category 5) was reported as non-operational. The SC Malaysia listing is also at https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-2832025 . Not found on RBI Alert List in search results (not proof of absence). No app identifiers: trading is via MT4/MT5/TradingView. Pass 2 (offer fill, no web searches available: budget exhausted): offer fields from prior knowledge rather than a source seen in this pass: min_deposit_usd, withdrawal_fee, deposit_fee, inactivity_fee_first_12m, platforms, demo_free, products, live_chat, digital_onboarding, support_languages.",
+  "observed": "2026-12-01"
+}

@@ -1,0 +1,259 @@
+{
+  "id": "fxtm",
+  "name": "FXTM",
+  "listing_name": "Exinity",
+  "group_parent": "Exinity Group",
+  "domains": [
+    "fxtm.com",
+    "forextime.com"
+  ],
+  "founded": 2011,
+  "parent_status": {
+    "value": null,
+    "detail": "Privately held Exinity Group; not established whether consolidated audited accounts are published",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "exinity-mu",
+      "legal_name": "Exinity Limited",
+      "regulator": "FSC_MU",
+      "licence_no": "C113012295",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Financial Commission member, up to EUR 20,000 per claim (to be re-verified on financialcommission.org)",
+        "source": "https://fxtm.com/en/about"
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "exinity-ke",
+      "legal_name": "Exinity Capital East Africa Ltd",
+      "regulator": "CMA_KE",
+      "licence_no": "135",
+      "register_url": "https://licensees.cma.or.ke/licenses/5",
+      "segregation": true,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "exinity-uk",
+      "legal_name": "Exinity UK Ltd",
+      "regulator": "FCA",
+      "licence_no": "777911",
+      "register_url": "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10516-777911",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "FSCS, up to GBP 85,000",
+        "source": "https://www.fscs.org.uk/"
+      },
+      "confidence": "medium"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "exinity-mu",
+      "confidence": "high",
+      "evidence": "https://fxtm.com/en/about",
+      "note": "Nigeria is a core FXTM market, served by Exinity Limited (Mauritius); no SEC Nigeria licence."
+    },
+    "KE": {
+      "entity": "exinity-ke",
+      "confidence": "high",
+      "evidence": "https://licensees.cma.or.ke/licenses/5",
+      "note": "Locally licensed non-dealing online forex broker (CMA licence 135)."
+    },
+    "ZA": {
+      "entity": "exinity-mu",
+      "confidence": "high",
+      "evidence": "https://fxtm.com/en/about",
+      "note": "fxtm.com states Exinity Limited is also licensed by the FSCA (FSP No. 50320 on the broker's page; older third-party pages cite FSP 46614, formerly attached to ForexTime Ltd). SA clients contract with the Mauritius company. FSP number not checked on the FSCA register."
+    },
+    "IN": {
+      "entity": "exinity-mu",
+      "confidence": "low",
+      "evidence": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235",
+      "note": "FXTM is on the RBI Alert List of unauthorised forex platforms. Whether new Indian residents are still onboarded was not confirmed."
+    },
+    "ID": {
+      "entity": "exinity-mu",
+      "confidence": "low",
+      "evidence": "https://www.fxstreet.com/press-releases/fxtm-announces-strategic-expansion-across-the-middle-east-and-asia-including-license-category-upgrade-under-uae-cma-and-new-indonesian-strategic-partnership-202604071441",
+      "note": "FXTM announced an Indonesian 'strategic partnership' in April 2026; the partner entity and whether Indonesian clients are booked with a Bappebti-licensed broker were not established."
+    },
+    "MY": {
+      "entity": "exinity-mu",
+      "confidence": "low",
+      "evidence": "https://fxtm.com/en/about",
+      "note": "Global entity Exinity Limited (Mauritius). Country acceptance not confirmed against the current restricted-country list."
+    },
+    "VN": {
+      "entity": "exinity-mu",
+      "confidence": "low",
+      "evidence": "https://fxtm.com/en/about",
+      "note": "Global entity Exinity Limited (Mauritius). Country acceptance not confirmed against the current restricted-country list."
+    },
+    "BR": {
+      "entity": "exinity-mu",
+      "confidence": "low",
+      "evidence": "https://fxtm.com/en/about",
+      "note": "Global entity Exinity Limited (Mauritius). Country acceptance not confirmed against the current restricted-country list."
+    },
+    "MX": {
+      "entity": "exinity-mu",
+      "confidence": "low",
+      "evidence": "https://fxtm.com/en/about",
+      "note": "Global entity Exinity Limited (Mauritius). Country acceptance not confirmed against the current restricted-country list."
+    },
+    "CO": {
+      "entity": "exinity-mu",
+      "confidence": "low",
+      "evidence": "https://fxtm.com/en/about",
+      "note": "Global entity Exinity Limited (Mauritius). Country acceptance not confirmed against the current restricted-country list."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Advantage Plus",
+      "min_deposit_usd": 200,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": true,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5",
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": true,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "ar",
+        "zh",
+        "fr",
+        "id",
+        "vi",
+        "ms",
+        "hi"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": [
+          "Local bank transfer (NGN)"
+        ],
+        "local_currency_account": true,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": [
+          "M-Pesa"
+        ],
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://fxtm.com/en/about",
+      "payments": "",
+      "accounts": ""
+    }
+  },
+  "signals": [
+    {
+      "type": "warning_not_authorised",
+      "regulator": "RBI",
+      "country": "IN",
+      "date": "2022-09-07",
+      "target": "FXTM",
+      "summary": "FXTM is named on the Reserve Bank of India's Alert List of entities not authorised to deal in forex or operate forex trading platforms in India.",
+      "url": "https://rbi.org.in/scripts/bs_viewcontent.aspx?Id=4235"
+    },
+    {
+      "type": "warning_not_authorised",
+      "regulator": "SC Malaysia",
+      "country": "MY",
+      "date": "2021-02-02",
+      "target": "FXTM",
+      "summary": "The name 'FXTM' appears in the Securities Commission Malaysia Investor Alert List update of 2 February 2021 (a separate January 2024 entry concerns a 'potential clone entity – Pelaburan FXTM Broker').",
+      "url": "https://www.sc.com.my/resources/media/investor-alert-updates/investor-alert-list-as-at-222021"
+    }
+  ],
+  "notes": "Brand FXTM (ForexTime); source listing spells the group as Exinity. ForexTime Ltd (CySEC 185/12) stopped retail service in 2021 and renounced its CIF licence (service ended 31 Dec 2023). Finance Magnates reported in April 2026 that FXTM is giving up its FCA licence (FCA firm checker shows Exinity UK Ltd 'authorised - applied to cancel'); a UAE entity is being upgraded to an SCA/CMA Category 1 licence. These are voluntary exits, not sanctions. Bappebti block lists from 2021 include look-alike domains (fxtm-trade.com, indonesiacfds.com), not confirmed as the broker's own domains, so not recorded as a signal. FSC Mauritius has issued alerts about a third party (FXTradeOptions) falsely claiming association with Exinity. Inactivity fee: USD 5/month after 6 months of inactivity (from memory, re-verify). Typical EURUSD cost, withdrawal fees and app identifiers not verified, left null. Web search budget ran out before the offer section could be verified. Second pass (2026-12-01): web search was still unavailable (budget exhausted), so no offer value was sourced in that pass; offer fields held from prior knowledge rather than a seen source: min_deposit_usd, swap_free, deposit_fee, inactivity_fee_first_12m, platforms, demo_free, execution_policy_published, support_languages, NG and KE local methods. All other offer fields remain null.",
+  "observed": "2026-12-01"
+}

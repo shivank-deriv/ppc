@@ -1,0 +1,261 @@
+{
+  "id": "mitrade",
+  "name": "Mitrade",
+  "listing_name": "Mitrade",
+  "group_parent": "Mitrade Group",
+  "domains": [
+    "mitrade.com"
+  ],
+  "founded": 2011,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": null
+  },
+  "entities": [
+    {
+      "id": "mitrade-ky",
+      "legal_name": "Mitrade Holding Ltd",
+      "regulator": "CIMA",
+      "licence_no": "1612446",
+      "register_url": "https://www.cima.ky/search-entities-cima",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "mitrade-mu",
+      "legal_name": "Mitrade International Ltd",
+      "regulator": "FSC_MU",
+      "licence_no": "GB20025791",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "mitrade-za",
+      "legal_name": "Mitrade Markets Pty Ltd",
+      "regulator": "FSCA",
+      "licence_no": "54842",
+      "register_url": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": null
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "mitrade-au",
+      "legal_name": "Mitrade Global Pty Ltd",
+      "regulator": "ASIC",
+      "licence_no": "398528",
+      "register_url": "https://connectonline.asic.gov.au/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme for CFD clients in Australia; AFCA dispute resolution only",
+        "source": null
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "mitrade-cy",
+      "legal_name": "Mitrade EU Ltd",
+      "regulator": "CYSEC",
+      "licence_no": "438/23",
+      "register_url": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/cypriot/",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": true,
+        "detail": "Cyprus Investor Compensation Fund, up to EUR 20,000",
+        "source": "https://www.cysec.gov.cy/en-GB/complaints/tae/"
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "mitrade-ky",
+      "confidence": "low",
+      "evidence": "https://www.mitrade.com/en/about-us/mitrade",
+      "note": "Mitrade publishes client agreements for both Mitrade Holding Ltd (CIMA) and Mitrade International Ltd (FSC Mauritius); which of the two onboards this country, and whether the country is accepted, was not verified."
+    },
+    "KE": {
+      "entity": "mitrade-ky",
+      "confidence": "low",
+      "evidence": "https://www.mitrade.com/en/about-us/mitrade",
+      "note": "Mitrade publishes client agreements for both Mitrade Holding Ltd (CIMA) and Mitrade International Ltd (FSC Mauritius); which of the two onboards this country, and whether the country is accepted, was not verified."
+    },
+    "ZA": {
+      "entity": "mitrade-za",
+      "confidence": "low",
+      "evidence": "https://www.mitrade.com/en/about-us/mitrade",
+      "note": "Mitrade Markets Pty Ltd holds FSCA FSP 54842; not verified that South African clients contract with it rather than an offshore entity."
+    },
+    "IN": {
+      "entity": "mitrade-ky",
+      "confidence": "low",
+      "evidence": "https://www.mitrade.com/en/about-us/mitrade",
+      "note": "Mitrade publishes client agreements for both Mitrade Holding Ltd (CIMA) and Mitrade International Ltd (FSC Mauritius); which of the two onboards this country, and whether the country is accepted, was not verified."
+    },
+    "ID": {
+      "entity": "mitrade-ky",
+      "confidence": "low",
+      "evidence": "https://www.mitrade.com/en/about-us/mitrade",
+      "note": "Mitrade publishes client agreements for both Mitrade Holding Ltd (CIMA) and Mitrade International Ltd (FSC Mauritius); which of the two onboards this country, and whether the country is accepted, was not verified."
+    },
+    "MY": {
+      "entity": "mitrade-ky",
+      "confidence": "low",
+      "evidence": "https://www.mitrade.com/en/about-us/mitrade",
+      "note": "Mitrade publishes client agreements for both Mitrade Holding Ltd (CIMA) and Mitrade International Ltd (FSC Mauritius); which of the two onboards this country, and whether the country is accepted, was not verified."
+    },
+    "VN": {
+      "entity": "mitrade-ky",
+      "confidence": "low",
+      "evidence": "https://www.mitrade.com/en/about-us/mitrade",
+      "note": "Mitrade publishes client agreements for both Mitrade Holding Ltd (CIMA) and Mitrade International Ltd (FSC Mauritius); which of the two onboards this country, and whether the country is accepted, was not verified."
+    },
+    "BR": {
+      "entity": "mitrade-ky",
+      "confidence": "low",
+      "evidence": "https://www.mitrade.com/en/about-us/mitrade",
+      "note": "Mitrade publishes client agreements for both Mitrade Holding Ltd (CIMA) and Mitrade International Ltd (FSC Mauritius); which of the two onboards this country, and whether the country is accepted, was not verified."
+    },
+    "MX": {
+      "entity": "mitrade-ky",
+      "confidence": "low",
+      "evidence": "https://www.mitrade.com/en/about-us/mitrade",
+      "note": "Mitrade publishes client agreements for both Mitrade Holding Ltd (CIMA) and Mitrade International Ltd (FSC Mauritius); which of the two onboards this country, and whether the country is accepted, was not verified."
+    },
+    "CO": {
+      "entity": "mitrade-ky",
+      "confidence": "low",
+      "evidence": "https://www.mitrade.com/en/about-us/mitrade",
+      "note": "Mitrade publishes client agreements for both Mitrade Holding Ltd (CIMA) and Mitrade International Ltd (FSC Mauritius); which of the two onboards this country, and whether the country is accepted, was not verified."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Standard (single live account)",
+      "min_deposit_usd": 50,
+      "eurusd_allin_pips": null,
+      "swap_free": null,
+      "withdrawal_fee": null,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "Proprietary"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "zh",
+        "th",
+        "vi",
+        "es",
+        "pt"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "https://www.mitrade.com/docs/Mitrade_ProductDisclosureStatement-en-US-CIMA.pdf",
+      "payments": null,
+      "accounts": "https://www.mitrade.com/en/about-us/mitrade"
+    }
+  },
+  "signals": [],
+  "notes": "Proprietary web/mobile platform only (no MT4/MT5 confirmed). Client agreements: https://resource.mitrade.com/doc/Mitrade_ClientAgreement-en-US-CIMA.pdf and https://www.mitrade.com/docs/Mitrade_ClientAgreement-en-US-FSC.pdf . Minimum deposit of USD 50 is from memory of the broker's site and varies by method; EURUSD cost, fees, withdrawal terms and app identifiers not confirmed (search budget ran out). A UAE entity (Mitrade Financial Services LLC, CMA 20200000397) exists. There is an in.mitrade.com India-facing site. Lead not recorded as a signal: a Philippines SEC advisory naming Mitrade appears in OpenSanctions (https://www.opensanctions.org/entities/ph-sec-adv-d29ba88964809631689735f32db0ffd341f314bb), date not confirmed. No entries found for Mitrade on RBI, SC Malaysia or CVM lists in search results (not proof of absence). Pass 2 (offer fill, no web searches available: budget exhausted): offer fields from prior knowledge rather than a source seen in this pass: min_deposit_usd, deposit_fee, platforms, demo_free, products, live_chat, digital_onboarding, support_languages.",
+  "observed": "2026-12-01"
+}

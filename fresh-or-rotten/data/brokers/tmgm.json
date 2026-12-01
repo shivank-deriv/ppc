@@ -1,0 +1,259 @@
+{
+  "id": "tmgm",
+  "name": "TMGM",
+  "listing_name": "TMGM",
+  "group_parent": "Trademax Group",
+  "domains": [
+    "tmgm.com"
+  ],
+  "founded": 2013,
+  "parent_status": {
+    "value": "none",
+    "detail": "Privately held",
+    "source": ""
+  },
+  "entities": [
+    {
+      "id": "tmgm-vu",
+      "legal_name": "Trademax Global Limited",
+      "regulator": "VFSC",
+      "licence_no": "40356",
+      "register_url": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "tmgm-mu",
+      "legal_name": "Trademax Global Markets (International) Pty Ltd",
+      "regulator": "FSC_MU",
+      "licence_no": "GB22201012",
+      "register_url": "https://www.fscmauritius.org/en/supervision/register-of-licensees",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "tmgm-sc",
+      "legal_name": "Trademax Global Markets (SE) Limited",
+      "regulator": "FSA_SC",
+      "licence_no": "SD224",
+      "register_url": "https://fsaseychelles.sc/regulated-entities/capital-markets",
+      "segregation": null,
+      "negative_balance_protection": null,
+      "compensation": {
+        "value": null,
+        "detail": "",
+        "source": ""
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "tmgm-au",
+      "legal_name": "Trademax Australia Limited",
+      "regulator": "ASIC",
+      "licence_no": "436416",
+      "register_url": "https://connectonline.asic.gov.au/RegistrySearch/faces/landing/ProfessionalRegisters.jspx",
+      "segregation": true,
+      "negative_balance_protection": true,
+      "compensation": {
+        "value": false,
+        "detail": "No statutory compensation scheme",
+        "source": ""
+      },
+      "confidence": "high"
+    }
+  ],
+  "serves": {
+    "NG": {
+      "entity": "tmgm-vu",
+      "confidence": "low",
+      "evidence": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "note": "tmgm.com names Trademax Global Limited (Vanuatu) as the global entity; the group also has Mauritius and Seychelles licensees and the per-country split was not confirmed."
+    },
+    "KE": {
+      "entity": "tmgm-vu",
+      "confidence": "low",
+      "evidence": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "note": "tmgm.com names Trademax Global Limited (Vanuatu) as the global entity; the group also has Mauritius and Seychelles licensees and the per-country split was not confirmed."
+    },
+    "ZA": {
+      "entity": "tmgm-vu",
+      "confidence": "low",
+      "evidence": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "note": "tmgm.com names Trademax Global Limited (Vanuatu) as the global entity; the group also has Mauritius and Seychelles licensees and the per-country split was not confirmed."
+    },
+    "IN": {
+      "entity": "tmgm-vu",
+      "confidence": "low",
+      "evidence": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "note": "tmgm.com names Trademax Global Limited (Vanuatu) as the global entity; the group also has Mauritius and Seychelles licensees and the per-country split was not confirmed."
+    },
+    "ID": {
+      "entity": "tmgm-vu",
+      "confidence": "low",
+      "evidence": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "note": "tmgm.com names Trademax Global Limited (Vanuatu) as the global entity; the group also has Mauritius and Seychelles licensees and the per-country split was not confirmed."
+    },
+    "MY": {
+      "entity": "tmgm-vu",
+      "confidence": "low",
+      "evidence": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "note": "tmgm.com names Trademax Global Limited (Vanuatu) as the global entity; the group also has Mauritius and Seychelles licensees and the per-country split was not confirmed."
+    },
+    "VN": {
+      "entity": "tmgm-vu",
+      "confidence": "low",
+      "evidence": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "note": "tmgm.com names Trademax Global Limited (Vanuatu) as the global entity; the group also has Mauritius and Seychelles licensees and the per-country split was not confirmed."
+    },
+    "BR": {
+      "entity": "tmgm-vu",
+      "confidence": "low",
+      "evidence": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "note": "tmgm.com names Trademax Global Limited (Vanuatu) as the global entity; the group also has Mauritius and Seychelles licensees and the per-country split was not confirmed."
+    },
+    "MX": {
+      "entity": "tmgm-vu",
+      "confidence": "low",
+      "evidence": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "note": "tmgm.com names Trademax Global Limited (Vanuatu) as the global entity; the group also has Mauritius and Seychelles licensees and the per-country split was not confirmed."
+    },
+    "CO": {
+      "entity": "tmgm-vu",
+      "confidence": "low",
+      "evidence": "https://www.tmgm.com/en/about/regulatory-supervision",
+      "note": "tmgm.com names Trademax Global Limited (Vanuatu) as the global entity; the group also has Mauritius and Seychelles licensees and the per-country split was not confirmed."
+    }
+  },
+  "offer": {
+    "default": {
+      "account_name": "Classic",
+      "min_deposit_usd": 100,
+      "eurusd_allin_pips": null,
+      "swap_free": true,
+      "withdrawal_fee": null,
+      "deposit_fee": false,
+      "inactivity_fee_first_12m": null,
+      "withdrawal_processing_hours": null,
+      "min_withdrawal_usd": null,
+      "platforms": [
+        "MT4",
+        "MT5"
+      ],
+      "ios_app_id": null,
+      "android_package": null,
+      "demo_free": true,
+      "products": {
+        "fx_majors": true,
+        "indices": true,
+        "gold": true
+      },
+      "execution_policy_published": null,
+      "deposit_bonus_lockin": null,
+      "live_chat": true,
+      "digital_onboarding": true,
+      "support_languages": [
+        "en",
+        "zh",
+        "vi",
+        "th",
+        "id",
+        "ms",
+        "es",
+        "pt"
+      ]
+    },
+    "by_entity": {},
+    "by_country": {
+      "NG": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "KE": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ZA": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "IN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "ID": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MY": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "VN": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "BR": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "MX": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      },
+      "CO": {
+        "local_methods": null,
+        "local_currency_account": null,
+        "conversion_markup_pct": null,
+        "accepts_local_id": null
+      }
+    },
+    "sources": {
+      "fees": "",
+      "payments": "",
+      "accounts": ""
+    }
+  },
+  "signals": [
+    {
+      "type": "sanction",
+      "regulator": "ASIC",
+      "country": "AU",
+      "date": "2024-05-23",
+      "target": "Trademax Australia Limited",
+      "summary": "ASIC issued two interim DDO stop orders halting retail CFD and margin FX onboarding over deficient target-market controls and client questionnaire; the orders were later revoked (broker announcement 26 June 2024).",
+      "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-109mr-asic-issues-ddo-stop-orders-against-trademax-australia/"
+    }
+  ],
+  "notes": "The ASIC stop orders concerned the Australian entity, which does not serve the ten countries. Date used is the ASIC media release (24-109MR, May 2024); TMGM's own page cites 13 June 2024. NZ FMA and Chile CMF notices found concern impostor sites (tmgmltd.com and similar), not recorded. Classic account minimum deposit USD 100 is from memory; spreads, fees and payment methods not verified (web search budget ran out). Second pass (2026-12-01): web search was still unavailable (budget exhausted), so no offer value was sourced in that pass; offer fields held from prior knowledge rather than a seen source: min_deposit_usd, swap_free, deposit_fee, platforms, demo_free, support_languages. All other offer fields remain null.",
+  "observed": "2026-12-01"
+}
