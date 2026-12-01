@@ -1,0 +1,227 @@
+{
+ "runs": [
+  {
+   "n": 1,
+   "at": "2026-12-01",
+   "note": "Baseline before the first crawl-and-extract round",
+   "tally": {
+    "fresh": 6,
+    "certified": 0,
+    "rotten": 84,
+    "unrated": 376,
+    "unavailable": 34
+   },
+   "checkedShare": 56.6
+  }
+ ],
+ "brokers": {
+  "xm": {
+   "pages": {
+    "https://www.xm.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "error",
+     "status": 0,
+     "error": "page.goto: Timeout 30000ms exceeded.",
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://xm.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "error",
+     "status": 0,
+     "error": "page.goto: Timeout 30000ms exceeded.",
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://www.xmza.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "error",
+     "status": 0,
+     "error": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://www.xmza.com/",
+     "fails": 1,
+     "at": "2026-12-01"
+    },
+    "https://xmza.com/": {
+     "yielded": [],
+     "topic": "home",
+     "state": "error",
+     "status": 0,
+     "error": "page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://xmza.com/",
+     "fails": 1,
+     "at": "2026-12-01"
+    }
+   },
+   "fields": {},
+   "lastCrawl": {
+    "at": "2026-12-01",
+    "home": false,
+    "tried": 0,
+    "ok": 0,
+    "digestBytes": 44
+   }
+  },
+  "pepperstone": {
+   "pages": {
+    "https://pepperstone.com/en-au": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "home",
+     "state": "ok",
+     "status": 200,
+     "bytes": 11034,
+     "file": "b48431aa211e.txt",
+     "title": "Australia's leading online forex and CFD broker | Pepperstone",
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-au/create-account": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 3686,
+     "file": "b9066cee141f.txt",
+     "title": "Open a CFD trading account in Australia | Pepperstone",
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-au/trading/trading-accounts": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 13389,
+     "file": "6a319bd5648b.txt",
+     "title": "CFD trading accounts: Standard & Razor | Pepperstone",
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-au/trading/demo-account": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "accounts",
+     "state": "ok",
+     "status": 200,
+     "bytes": 7817,
+     "file": "0c3315f979f0.txt",
+     "title": "Open a Pepperstone demo account and explore the markets risk-free | Pepperstone",
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-au/trading/costs-and-fees": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "fees",
+     "state": "ok",
+     "status": 200,
+     "bytes": 16067,
+     "file": "fd5e7e375dca.txt",
+     "title": "CFD trading costs & fees: Spreads, commissions | Pepperstone",
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-au/trading/funding-methods": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "payments",
+     "state": "ok",
+     "status": 200,
+     "bytes": 9735,
+     "file": "a965b8db7605.txt",
+     "title": "Funding methods: How to deposit | Pepperstone",
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-au/trading/withdrawals": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "payments",
+     "state": "ok",
+     "status": 200,
+     "bytes": 9805,
+     "file": "d59cacd22b39.txt",
+     "title": "How to withdraw funds from your trading account | Pepperstone",
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-au/support/legal-entity-identifier": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 4436,
+     "file": "b5d2e7bd95e3.txt",
+     "title": "Legal entity identifier | Pepperstone",
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-au/about-us/policies/legal": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "legal",
+     "state": "ok",
+     "status": 200,
+     "bytes": 6374,
+     "file": "b319417cb5b8.txt",
+     "title": "Legal documents | Pepperstone",
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-au/insights/market-analysis/equities/trading-week-ahead-nvidia-earnings-anthropic-ipo-pricing-risk": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "fees",
+     "state": "ok",
+     "status": 200,
+     "bytes": 13646,
+     "file": "3bdb7f35d108.txt",
+     "title": "The trading week ahead: Do Nvidia’s earnings even matter? Anthropic’s IPO and the battle to price risk | Pepperstone",
+     "at": "2026-12-01"
+    },
+    "https://pepperstone.com/en-au/insights/market-analysis/equities/nvidia-leadership-crisis-ai-stocks-anthropic-pre-ipo-pricing-holds": {
+     "fails": 0,
+     "yielded": [],
+     "topic": "fees",
+     "state": "ok",
+     "status": 200,
+     "bytes": 12570,
+     "file": "29a38d4aa2a4.txt",
+     "title": "Nvidia leadership crisis rattles AI stocks as Anthropic pre-IPO pricing holds firm | Pepperstone",
+     "at": "2026-12-01"
+    }
+   },
+   "fields": {},
+   "lastCrawl": {
+    "at": "2026-12-01",
+    "home": true,
+    "tried": 10,
+    "ok": 10,
+    "digestBytes": 43475
+   }
+  }
+ },
+ "tokens": {},
+ "blockedHosts": {
+  "www.xm.com": {
+   "reason": "navigation failed",
+   "brokers": [
+    "xm"
+   ]
+  },
+  "xm.com": {
+   "reason": "navigation failed",
+   "brokers": [
+    "xm"
+   ]
+  },
+  "www.xmza.com": {
+   "reason": "navigation failed",
+   "brokers": [
+    "xm"
+   ]
+  },
+  "xmza.com": {
+   "reason": "navigation failed",
+   "brokers": [
+    "xm"
+   ]
+  }
+ }
+}
