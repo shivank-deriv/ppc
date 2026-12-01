@@ -1,6 +1,6 @@
 # BrokerFresh
 
-A broker comparison site that gives every broker one verdict: **Top Pick**, **Fresh**, **Rotten** or **Not rated**. It then tells each visitor whether a broker is Fresh *for them*. This is Phase 1 of the spec: one country (UK), with First-timer and Long-term profiles.
+A broker comparison site that gives every broker one verdict: **Fresh**, **Rotten** or **Not tested recently**. It then tells each visitor whether a broker is Fresh *for them*. This is Phase 1 of the spec: one country (UK), with First-timer and Long-term profiles.
 
 > **Sample data.** Every broker in `data.js` is fictional. Scores, fees and reviews are illustrative and describe no real firm. Replace them with real test results before launch.
 
@@ -30,37 +30,37 @@ Scores are never typed in. Each broker in `data.js` lists how many tests it fail
 - **Test Score**: the share of the 100 tests passed.
 - **Investor Score**: verified "would recommend" answers divided by verified reviews. It is hidden below 50 reviews.
 - **Verdict**:
-  - Not rated if the last test is more than 365 days old.
+  - Not tested recently if the last test is more than 365 days old.
   - Rotten on any trigger, any safety-gate failure, or a Test Score under 60%.
-  - Top Pick at 80%+ on tests with 70%+ of at least 200 verified reviews.
   - Otherwise Fresh.
 - **Fit verdict per profile**: category weights from `profiles`, with trader-only tests ignored. A broker is also Rotten for a profile if it fails one of that profile's required tests or sells leveraged products.
 
 With real data, replace the `fails` counts with an explicit list of failed test IDs per broker. The engine's `computeFailures` is the only function that changes.
 
+## Design (v2)
+
+Four rules: one question, one answer, one number, one button.
+
+- **Home is the product.** Three questions sit beside a live answer card. The answer shows one broker, its yearly fee in pounds, one button, and two alternatives framed as trade-offs ("Want a phone line that a person answers?"). Below that are a broker search and every broker we tested, grouped Fresh, Rotten and Not tested recently.
+- **Two verdicts.** Fresh or Rotten (plus "Not tested recently"). Top Pick, Fit score and the two named scores are gone from the interface. Proof reads as a sentence: "Passed 91 of 100 tests · 83% of customers recommend it".
+- **Pounds before percentages.** Every broker shows what it would cost you a year, for your answers.
+- **Broker page:** verdict, name, one line, cost, button. A Rotten broker says "Don't open an account". A Fresh broker that doesn't fit you says "Not the one for you". Next come "should you move?", good and not so good, and folded-away details.
+- **Ranking:** test results weighted for your profile. Brokers within 5 points of the top score count as equally good, and the cheapest for your amounts goes first. Commission is never an input.
+
+Spec rules the code enforces: Rotten brokers have no sign-up button; every button says whether we're paid; verdicts expire after 12 months; when tests and customers disagree by 25 points or more, the broker page says so; if moving would save under £50 a year, it says to stay. The spec's Top Pick verdict was removed in v2.
+
 ## Pages
 
 | Hash | Page |
 | --- | --- |
-| `#home` | Hero, broker search, recent verdict changes, top 3 for long-term investors, verdict legend |
-| `#match` | The 5-question match quiz |
-| `#result` | Start-here pick, two alternatives, switching advice, after-opening checklist, "left out and why" |
-| `#broker-<id>` | Verdict, both scores, Fit verdicts, yearly cost, Rotten evidence, fee traps, cost calculator, all 100 test results, reviews, broker reply, history |
-| `#best-long-term`, `#best-first-timer` | Ranked lists, Fresh only, by score alone |
-| `#compare-<id>-<id>[-<id>]` | Side by side, showing only the rows that differ by default |
-| `#calculator` | Yearly and 10-year cost at every tested broker |
-| `#rotten` | Rotten brokers with reasons, plus regulator warning-list firms |
+| `#home` | Questions, live answer, broker search, every broker |
+| `#check` | Home, scrolled to the broker search |
+| `#broker-<id>` | Verdict and details for one broker |
+| `#compare-<id>-<id>[-<id>]` | Nine rows that matter |
+| `#rotten` | Scam warnings and Rotten brokers |
 | `#methodology`, `#money`, `#corrections` | Trust pages |
 
-## Spec rules enforced in code
-
-- Rotten brokers have no outbound button, only "See Fresh alternatives".
-- Every outbound button sits next to a line saying whether we are paid.
-- Commission plays no part in any ranking. `rankFor` sorts by Fit score only.
-- Scores expire to Not rated after 12 months.
-- When Test Score and Investor Score differ by 25 points or more, the broker page shows a split-verdict note.
-- The quiz refuses non-UK residents rather than guess, and active traders are shown as "not covered yet".
-- If switching would save less than £50 a year, the result says "Stay where you are".
+Old v1 links (`#match`, `#result`, `#best-*`, `#calculator`) open the home page.
 
 ## Not built yet (Phase 2+)
 

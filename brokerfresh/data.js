@@ -162,7 +162,7 @@ window.BF = {
       phrase: "first-time investors",
       ask: "Start investing for the first time",
       weights: { costs: 1, safety: 1.5, opening: 2, withdraw: 1, products: 1, platform: 2, support: 2, honesty: 1 },
-      required: [{ test: "O05", reason: "Minimum deposit is over £100" }],
+      required: [{ test: "O05", reason: "Its minimum deposit is over £100" }],
       excludeLeveraged: true
     },
     "long-term": {
@@ -170,7 +170,7 @@ window.BF = {
       phrase: "long-term investors",
       ask: "Invest a set amount every month for the long term",
       weights: { costs: 2, safety: 1.5, opening: 1, withdraw: 1, products: 1.5, platform: 0.5, support: 1, honesty: 1 },
-      required: [{ test: "P02", reason: "No recurring monthly investment plan" }],
+      required: [{ test: "P02", reason: "It has no monthly investing plan" }],
       excludeLeveraged: true
     }
   },
@@ -450,4 +450,51 @@ window.BF = {
     clicksToUnpaid: 23,
     unlinked: ["zenvoro"]
   }
+};
+
+/*
+  Plain-language copy for the redesigned pages.
+  good / bad: the three things a customer should know, each way.
+  alt: the trade-off question shown when this broker is an alternative.
+*/
+window.BF.copy = {
+  oakfield:    { alt: "Want the lowest cost as your pot grows?",
+                 good: ["Costs £60 a year at most, however much you invest", "Monthly investing is free", "Moving an ISA in or out costs nothing"],
+                 bad: ["No fractional shares", "No support at weekends", "The app looks dated"] },
+  larchway:    { alt: "Want a phone line that a person answers?",
+                 good: ["A person answered the phone in under 4 minutes", "Every fee is shown before you press buy", "Free monthly investing and fund trades"],
+                 bad: ["The 0.20% fee has no cap, so large pots pay more", "Few investment trusts", "Adverts make it look cheaper than it is"] },
+  brightwater: { alt: "Want someone to walk you through each step?",
+                 good: ["The best support we tested", "Free fund trades and monthly investing", "Junior ISA available"],
+                 bad: ["0.35% a year with no cap: £175 on £50,000", "0.75% to convert currency", "Slow to send money out"] },
+  tollgate:    { alt: "Want to pay almost nothing in fees?",
+                 good: ["No platform fee and no trading fees", "Low 0.45% currency conversion", "Fractional shares"],
+                 bad: ["No phone line. Our complaint took 9 days to be acknowledged", "55% of verified customers would not recommend it", "No pension (SIPP)"] },
+  nimbusvest:  { alt: "Prefer one flat monthly fee?",
+                 good: ["£3 a month, whatever you invest", "Withdrawals now arrive next day", "A clean, simple app"],
+                 bad: ["£36 a year is a lot on a small pot", "Only 5 years old", "Slow email support"] },
+  hollowbrook: { alt: "Want a named person you can call?",
+                 good: ["A real person on the phone, every time", "Strong on bonds and investment trusts", "Fast ISA transfers in"],
+                 bad: ["£30 a year minimum fee", "£9.95 a trade", "No proper app"] },
+  kestrel:     { alt: "",
+                 good: ["Free US share trades", "Advanced charts and order types", "Fast transfers in"],
+                 bad: ["Sells CFDs in the same app, one tap from your shares", "No monthly investing plan", "The app nudges you to trade"] },
+  ardwyn:      { alt: "",
+                 good: [],
+                 bad: ["Refused to let us move our ISA out", "Leaving means selling everything to cash", "£6.95 a trade"] },
+  zenvoro:     { alt: "",
+                 good: [],
+                 bad: ["Our withdrawal took 14 business days", "£5 a month if you don't trade for a year", "0.99% to convert currency"] },
+  saltmarsh:   { alt: "",
+                 good: [],
+                 bad: ["0.45% a year, with no cap", "£25 per holding to leave", "£4.95 for every monthly purchase"] },
+  glimmertrade:{ alt: "",
+                 good: [],
+                 bad: ["Charged us £4.99 a month that isn't on its fee page", "1.5% to convert currency", "Failed 49 of our 100 tests"] },
+  quintavo:    { alt: "",
+                 good: [],
+                 bad: ["Not authorised in the UK", "No FSCS protection for your money", "£25 every time you withdraw"] },
+  rookery:     { alt: "",
+                 good: [],
+                 bad: ["We haven't tested it in over a year"] }
 };
