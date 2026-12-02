@@ -131,3 +131,27 @@ footer p{max-width:46em}
 @media(max-width:520px){.card div{grid-template-columns:1fr}}
 .pickme .go{font-size:26px;color:var(--ink)}
 @media(max-width:600px){.pickme{flex-direction:row;align-items:center}}
+/* v3: say how sure we are */
+.sure{font-size:15px;line-height:1.5;max-width:34em;margin:22px 0 0;padding:12px 14px;border-radius:12px;background:#ffffff1f}
+.sure b{display:block;font-size:15px}
+.s-guess{background:transparent;border:1.5px dashed #ffffffb3}
+.stamp{margin-top:14px}
+.takes{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.takes li{position:relative;padding:14px 0 14px 34px;border-bottom:1px solid var(--rule);font-size:18px;line-height:1.45}
+.takes li::before{position:absolute;left:2px;top:13px;font:800 20px 'Inter Tight',sans-serif}
+.takes.good li::before{content:'+';color:var(--ft)}
+.takes.bad li::before{content:'–';color:var(--rt)}
+.callout{border-left:4px solid var(--ink);padding:4px 0 4px 18px;margin:0 0 40px;font-size:18px;line-height:1.5}
+.callout b{display:block;font:800 22px 'Inter Tight',sans-serif;letter-spacing:-.02em;margin-bottom:4px}
+.guess{border:1.5px dashed var(--et);border-radius:16px;padding:22px 22px 8px;margin:44px 0 0}
+.guess h2{font-size:clamp(20px,2.6vw,24px)}
+.guess ol{padding-left:1.3em;margin:0 0 1em}
+.guess li{margin-bottom:6px}
+.grade{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.01em;padding:1px 8px;border-radius:999px;margin:4px 6px 0 0;vertical-align:middle}
+.ev small .grade{display:table;margin:6px 0 0}
+.g-quoted{background:var(--ink);color:var(--bg)}
+.g-research{border:1px solid var(--et);color:var(--mute)}
+.ev q{display:block;margin:6px 0 0;padding-left:10px;border-left:2px solid var(--rule);font-style:italic;quotes:'“' '”'}
+.creed{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:10px}
+.creed li{padding-left:16px;border-left:3px solid var(--ink);font-size:16px}
+.creed b{display:block}

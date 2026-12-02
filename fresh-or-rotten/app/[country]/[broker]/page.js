@@ -6,6 +6,7 @@ import { WORD } from '@/lib/words';
 import { reason, facts, licence } from '@/lib/copy';
 import Mark from '@/components/Mark';
 import CountrySwitch from '@/components/CountrySwitch';
+import { confidence, bait, takes, selfCheck, basis } from '@/lib/opinion';
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -29,10 +30,13 @@ const fd = (d) => { const [y, m, dd] = d.split('-'); return `${+dd} ${MO[m - 1]}
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return null; } };
 function Src({ url }) { const h = url && host(url); return h ? <> · <a href={url} rel="nofollow noopener noreferrer" target="_blank">{h}</a></> : null; }
 
-function Check({ k }) {
+function Check({ k, b, v }) {
+  const e = basis(b, v, k);
   return (
     <li><Mark ok={k.counted ? k.scored === 'pass' : null} size={20} /><span>{k.text}</span><span className="pts">{k.points}</span>
-      <small>{k.value}{k.status === 'unknown' && k.counted ? '. Unknown safety checks count as failed' : ''}<Src url={k.source} /></small></li>
+      <small>{k.value}{k.status === 'unknown' && k.counted ? '. We count unknown safety facts as failures' : ''}{e && !e.quote ? <Src url={k.source} /> : null}
+        {e ? <span className={`grade g-${e.grade}`}>{e.label}</span> : null}
+        {e?.quote ? <q>{e.quote}</q> : null}{e?.quote ? <Src url={e.url} /> : null}</small></li>
   );
 }
 
@@ -50,6 +54,7 @@ export default async function Page({ params }) {
   const passed = scored ? v.checks.filter((k) => k.scored === 'pass') : [];
   const out = scored ? v.checks.filter((k) => !k.counted) : [];
   const rated = scored && v.verdict !== 'unrated' && !v.byGate;
+  const conf = confidence(b, v, country), trick = bait(b, v, country), op = takes(b, v, country), sc = selfCheck(b, v, country);
   const differs = elsewhere.some((e) => e.v.verdict !== v.verdict && e.v.verdict !== 'unavailable');
   return (
     <>
@@ -71,7 +76,7 @@ export default async function Page({ params }) {
               <p><b>{Math.round(v.completeness * 100)}%</b> checked so far. We give a verdict at {THRESHOLDS.completeness * 100}%.</p>
             </div>
           ) : null}
-          {v.verdict === 'rotten' ? <p className="vsay">Don&apos;t send them your money.</p> : null}
+          {v.verdict === 'rotten' ? <p className="vsay">{conf?.level === 'guess' ? `If ${v.entity.legal_name} is the name on your sign-up form, don't send them your money.` : "Don't send them your money."}</p> : null}
           {good && site ? (
             <>
               <a className="cta" href={`https://${site}`} rel="nofollow noopener noreferrer" target="_blank">Go to {b.name}<small>Start small. Deposit a little, withdraw some, then decide.</small></a>
@@ -84,6 +89,7 @@ export default async function Page({ params }) {
               {v.verdict === 'unavailable' ? <Link className="cta" href={`/${country.slug}`}>See who does in {country.name}<small>Every broker we check there.</small></Link> : null}
             </>
           )}
+          {conf ? <p className={`sure s-${conf.level}`}><b>How sure are we? {conf.label}.</b> {conf.why}</p> : null}
           <p className="stamp">Checked {fd(v.dataDate)}{differs ? ` · The answer is different in other countries` : ''}</p>
         </div>
       </section>
@@ -99,7 +105,25 @@ export default async function Page({ params }) {
 
           {scored ? (
             <>
-              <h2>{v.verdict === 'unrated' ? 'What we know so far' : 'The questions that matter'}</h2>
+              {trick ? <div className="callout"><b>Don&apos;t be fooled by the logos.</b> {trick}</div> : null}
+              {op.likes.length ? (<><h2>What we like</h2><ul className="takes good">{op.likes.map((t) => <li key={t.id}>{t.text}</li>)}</ul></>) : null}
+              {op.dislikes.length ? (<><h2 style={{ marginTop: op.likes.length ? 36 : 0 }}>What we don&apos;t</h2><ul className="takes bad">{op.dislikes.map((t) => <li key={t.id}>{t.text}</li>)}</ul></>) : null}
+              {op.unknown.length ? (<p className="mute" style={{ marginTop: 14 }}>We couldn&apos;t establish {op.unknown.length} safety fact{op.unknown.length === 1 ? '' : 's'} ({op.unknown.map((k) => k.text.toLowerCase()).join('; ')}). We score those as failures. &quot;We couldn&apos;t find it&quot; is not reassurance.</p>) : null}
+              {sc ? (
+                <div className="guess">
+                  <h2>Where we&apos;re guessing, and how to check us</h2>
+                  <p>{b.name} runs {b.entities.length} companies that we know of and doesn&apos;t say plainly which one takes clients from {country.name}. We think it&apos;s <b>{sc.entity}</b>.{v.resolution.note ? ` Our reasoning: ${v.resolution.note}` : ''}</p>
+                  <p><b>You can settle it in two minutes:</b></p>
+                  <ol>
+                    <li>Start signing up{sc.site ? <> at {sc.site}</> : null} and choose {country.name} as your country. Stop before you pay.</li>
+                    <li>Open the client agreement, or read the small print at the bottom of the page.</li>
+                    <li>Find the company name. If it says {sc.entity}, this page applies to you.</li>
+                  </ol>
+                  {sc.others.length ? <p>If it names a different company, this page doesn&apos;t apply. The others we know of: {sc.others.map((e, i) => <span key={e.id}>{i ? '; ' : ''}{e.legal_name} ({d.regulators[e.regulator]?.tier ? d.regulators[e.regulator].name : 'no licence'})</span>)}.</p> : null}
+                </div>
+              ) : null}
+
+              <h2 style={{ marginTop: 44 }}>{v.verdict === 'unrated' ? 'What we know so far' : 'The questions that matter'}</h2>
               <ul className="facts">{facts(b, v, country).map((f) => <li key={f.q}><Mark ok={f.ok} /><b>{f.q}</b><span>{f.a}</span></li>)}</ul>
 
               <h2 style={{ marginTop: 44 }}>Who would hold your money</h2>
@@ -112,15 +136,15 @@ export default async function Page({ params }) {
 
               <details>
                 <summary>All 30 checks, with receipts</summary>
-                <p className="mute" style={{ fontSize: 15 }}>Each check is pass or fail and worth the points shown. Score = points passed ÷ points we could check: {v.passed} of {v.evaluated}.</p>
+                <p className="mute" style={{ fontSize: 15 }}>Each line says where the fact came from. <span className="grade g-quoted">Quoted</span> means we hold the exact words from the source. <span className="grade g-research">Our research</span> means we read it but you should treat it as our reading, not proof. Each check is pass or fail and worth the points shown. Score = points passed ÷ points we could check: {v.passed} of {v.evaluated}.</p>
                 {Object.entries(CATEGORIES).map(([key, cat]) => {
                   const ks = v.checks.filter((k) => k.category === key);
                   const got = ks.filter((k) => k.scored === 'pass').reduce((s, k) => s + k.points, 0);
                   return (<div className="bar" key={key}><span>{cat.name}</span><i><b style={{ width: `${(100 * got) / cat.points}%` }} /></i><span className="mute">{got} / {cat.points}</span></div>);
                 })}
-                {failed.length ? <><p className="evh">Failed ({failed.length})</p><ul className="ev">{failed.map((k) => <Check key={k.id} k={k} />)}</ul></> : null}
-                {passed.length ? <><p className="evh">Passed ({passed.length})</p><ul className="ev">{passed.map((k) => <Check key={k.id} k={k} />)}</ul></> : null}
-                {out.length ? <><p className="evh">Not checked yet ({out.length})</p><p className="mute" style={{ fontSize: 15 }}>These leave the sum. They neither help nor hurt.</p><ul className="ev">{out.map((k) => <Check key={k.id} k={k} />)}</ul></> : null}
+                {failed.length ? <><p className="evh">Failed ({failed.length})</p><ul className="ev">{failed.map((k) => <Check key={k.id} k={k} b={b} v={v} />)}</ul></> : null}
+                {passed.length ? <><p className="evh">Passed ({passed.length})</p><ul className="ev">{passed.map((k) => <Check key={k.id} k={k} b={b} v={v} />)}</ul></> : null}
+                {out.length ? <><p className="evh">Not checked yet ({out.length})</p><p className="mute" style={{ fontSize: 15 }}>These leave the sum. They neither help nor hurt.</p><ul className="ev">{out.map((k) => <Check key={k.id} k={k} b={b} v={v} />)}</ul></> : null}
                 {v.resolution.note ? <p className="mute" style={{ fontSize: 14 }}>Research note on the company: {v.resolution.note}<Src url={v.resolution.evidence} /></p> : null}
               </details>
             </>

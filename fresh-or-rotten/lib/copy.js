@@ -48,6 +48,6 @@ export function facts(b, v, country) {
     { ok: tri(s1), q: 'Is anyone serious watching them?', a: s1.status === 'pass' ? `Yes. ${v.regulator.name} licenses the company you'd sign with.` : v.regulator.tier === 3 ? `Only an offshore regulator: ${v.regulator.name}. If there's a dispute, you'd be arguing it far from ${country.name}.` : `No. The company you'd sign with has no brokerage licence.` },
     { ok: warned ? false : tri(s7), q: 'Has a regulator warned about it?', a: warned ? `Yes. ${v.gates.find((g) => g.id === 'G1' || g.id === 'G2').detail}` : s7.status === 'fail' ? `Not in ${country.name}, but elsewhere: ${s7.value}.` : `None that we found${country.home_list ? `, and it isn't on the ${country.name} regulator's warning list` : ''}.` },
     { ok: tri(m1), q: 'Can I pay in and out the local way?', a: m1.status === 'pass' ? `Yes: ${m1.value}.` : m1.status === 'fail' ? 'No local bank, mobile money or e-wallet option found.' : "We haven't confirmed this yet." },
-    { ok: tri(c1), q: 'Is it cheap to trade?', a: c1.status === 'unknown' ? "We haven't confirmed its typical cost yet." : `${c1.status === 'pass' ? 'Yes' : 'No'}. EURUSD costs about ${c1.value.replace(' pips on', ' pips on the')}. Our line is 1.2.` },
+    { ok: tri(c1), q: 'Is it cheap to trade?', a: c1.status === 'unknown' ? "We haven't confirmed its typical cost yet." : `${c1.status === 'pass' ? 'Yes' : 'No'}. EURUSD costs about ${c1.value.replace(' pips on', ' pips on the').replace(/^1 pips/, '1 pip')}. Our line is 1.2.` },
   ];
 }

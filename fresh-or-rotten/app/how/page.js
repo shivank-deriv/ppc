@@ -23,6 +23,16 @@ export default function How() {
       </ul>
       <p className="mute">Right now: {total} broker-and-country verdicts. {(tally.fresh || 0) + (tally.certified || 0)} Fresh, {tally.rotten || 0} Rotten, {tally.unrated || 0} not yet rated, {tally.unavailable || 0} where the broker doesn&apos;t take clients.</p>
 
+      <h2 style={{ marginTop: 40 }}>How sure we are, and how we tell you</h2>
+      <p>Not everything on this site is equally solid, and we won&apos;t dress a guess up as a fact. Every verdict carries one of three labels:</p>
+      <ul className="rules">
+        <li><b>Confirmed</b><span>We read it at the source: the regulator&apos;s own list, or the broker&apos;s own documents naming the company for your country.</span></li>
+        <li><b>Our research</b><span>We read public pages and reports and this is our honest reading. Brokers change terms without notice, and we can misread. Treat it as informed, not final.</span></li>
+        <li><b>Our best guess</b><span>The broker doesn&apos;t say plainly which of its companies serves your country, so we reasoned our way to one. We show the reasoning and a two-minute way to check it yourself. If the guess is wrong, the verdict is wrong.</span></li>
+      </ul>
+      <p>The same goes for single facts. In the list of checks, &quot;Quoted&quot; means we hold the exact words from the source and show them. &quot;Our research&quot; means we don&apos;t, yet.</p>
+      <p>Where we can&apos;t establish a safety fact, we score it as a failure. That is deliberate and it is harsh. A broker that makes it hard to find out whether your money is protected has told you something.</p>
+
       <h2 style={{ marginTop: 40 }}>We judge the company, not the logo</h2>
       <p>A big brand is usually several companies. One may be licensed in London while the one that takes clients from Lagos or Jakarta is registered on an island. Each verdict is for one broker in one country, and it describes the company you would actually sign with there. A licence the group holds somewhere else earns nothing.</p>
       <p>We find that company in this order: the broker&apos;s own &quot;which entity serves you&quot; page or legal documents, then the client agreement shown at sign-up. If neither settles it, we assume the weakest company in the group that might serve the country, and say so on the page.</p>
